@@ -1,0 +1,133 @@
+table	rec	field	jp	en
+city	0	name	襄平	Xiangping
+city	1	name	北平	Beiping
+city	2	name	薊	Ji
+city	3	name	南皮	Nanpi
+city	4	name	鄴	Ye
+city	5	name	晋陽	Jinyang
+city	6	name	平原	Pingyuan
+city	7	name	北海	Beihai
+city	8	name	下邳	Xiapi
+city	9	name	小沛	Xiaopei
+city	10	name	濮陽	Puyang
+city	11	name	陳留	Chenliu
+city	12	name	許昌	Xuchang
+city	13	name	汝南	Runan
+city	14	name	洛陽	Luoyang
+city	15	name	長安	Chang'an
+city	16	name	天水	Tianshui
+city	17	name	西涼	Xiliang
+city	18	name	寿春	Shouchun
+city	19	name	廬江	Lujiang
+city	20	name	建業	Jianye
+city	21	name	呉	Wu
+city	22	name	会稽	Kuaiji
+city	23	name	柴桑	Chaisang
+city	24	name	宛	Wan
+city	25	name	新野	Xinye
+city	26	name	襄陽	Xiangyang
+city	27	name	江夏	Jiangxia
+city	28	name	上庸	Shangyong
+city	29	name	江陵	Jiangling
+city	30	name	長沙	Changsha
+city	31	name	武陵	Wuling
+city	32	name	桂陽	Guiyang
+city	33	name	零陵	Lingling
+city	34	name	永安	Yong'an
+city	35	name	漢中	Hanzhong
+city	36	name	梓潼	Zitong
+city	37	name	江州	Jiangzhou
+city	38	name	成都	Chengdu
+city	39	name	雲南	Yunnan
+trait	0	name	大都市	Major City
+trait	0	desc	兵舎基本募兵量1.2倍	Barracks base recruitment x1.2
+trait	1	name	農業都市	Agricultural City
+trait	1	desc	農園　基本収入1.5倍	Farm base income x1.5
+trait	2	name	商業都市	Commercial City
+trait	2	desc	市場　基本収入1.5倍	Market base income x1.5
+trait	3	name	学術都市	Academic City
+trait	3	desc	技法研究　期間%2dターン短縮	Research %2d turn(s) faster
+trait	4	name	通常都市	Normal City
+trait	4	desc	特殊効果なし	No special effect
+trait	5	name	医療都市	Medical City
+trait	5	desc	近隣での戦闘による重傷者を傷兵として保護	Badly wounded from nearby battles are taken in as wounded troops
+skill	0	name	商才	Commerce
+skill	0	desc	【市場】金収入が増加する	[Market] Increases gold income
+skill	1	name	耕作	Farming
+skill	1	desc	【農園】兵糧収入が増加する	[Farm] Increases food income
+skill	2	name	名士	Renown
+skill	2	desc	【市場】【農園】名声が上昇する	[Market][Farm] Increases fame
+skill	3	name	兵心	Morale
+skill	3	desc	【兵舎】傷兵の回復速度が上昇する	[Barracks] Wounded troops recover faster
+skill	4	name	練兵	Drill
+skill	4	desc	【兵舎】募兵量が増加する	[Barracks] Recruits more troops
+skill	5	name	収集	Collect
+skill	5	desc	【求人所】名品を探索する	[Recruiting Office] Searches for items
+skill	6	name	人脈	Contacts
+skill	6	desc	【求人所】隣接都市の在野・捕虜武将も登用できる	[Recruiting Office] Can also employ free and captive officers in adjacent cities
+skill	7	name	監視	Vigilance
+skill	7	desc	【巡察局】捕虜の脱走を阻止する	[Patrol Office] Prevents captives from escaping
+skill	8	name	補修	Repair
+skill	8	desc	【巡察局】都市防御の回復速度が上昇する	[Patrol Office] City defense recovers faster
+skill	9	name	弁舌	Eloquence
+skill	9	desc	【外交】交渉の場において2回要求を提示できる	[Diplomacy] Can make two demands in negotiations
+skill	10	name	豪傑	Champion
+skill	10	desc	同兵科に対しても特殊攻撃が発動する	Special attacks also trigger against the same unit type
+skill	11	name	一騎	Duelist
+skill	11	desc	一騎討ちで必殺や弾返が手に入る確率が上昇する	Higher chance of getting Deathblow or Deflect in duels
+skill	12	name	神速	Swiftness
+skill	12	desc	部隊の機動力が上昇する	Increases the unit's mobility
+skill	13	name	水練	Naval
+skill	13	desc	浅瀬にいるとき、機動力が低下しない	Mobility does not drop in shallow water
+skill	14	name	遠射	Long Shot
+skill	14	desc	遠距離攻撃の射程が上昇する	Increases the range of ranged attacks
+skill	15	name	攻城	Siege
+skill	15	desc	部隊が敵本陣や城門に与えるダメージが上昇する	Increases damage the unit deals to enemy headquarters and gates
+skill	16	name	兵器	Siegecraft
+skill	16	desc	攻城兵器の攻撃力・防御力・破壊力が上昇する	Increases the attack, defense and destructive power of siege weapons
+skill	17	name	冷静	Calm
+skill	17	desc	戦闘中、部隊が動揺した際の影響が小さくなる	Lessens the effect of Shaken on the unit in battle
+skill	18	name	軍師	Strategist
+skill	18	desc	【計略府】隣接都市の防御を下げる【戦闘】秘策効果を延長する	[Plot Office] Lowers adjacent cities' defense [Battle] Extends gambit effects
+skill	19	name	鬼謀	Schemer
+skill	19	desc	【計略府】敵の軍師効果を防ぐ　【戦闘】伏兵、参軍時采配獲得	[Plot Office] Blocks enemy Strategist effects [Battle] Ambush; gains Command as Adviser
+city@11	0	name	襄平	Xiangping
+city@11	1	name	令支	Lingzhi
+city@11	2	name	薊	Ji
+city@11	3	name	河間	Hejian
+city@11	4	name	邯鄲	Handan
+city@11	5	name	晋陽	Jinyang
+city@11	6	name	平原	Pingyuan
+city@11	7	name	臨淄	Linzi
+city@11	8	name	莒	Ju
+city@11	9	name	曲阜	Qufu
+city@11	10	name	帝丘	Diqiu
+city@11	11	name	大梁	Daliang
+city@11	12	name	許	Xu
+city@11	13	name	陳	Chen
+city@11	14	name	洛邑	Luoyi
+city@11	15	name	咸陽	Xianyang
+city@11	16	name	綿諸	Mianzhu
+city@11	17	name	西涼	Xiliang
+city@11	18	name	寿春	Shouchun
+city@11	19	name	廬江	Lujiang
+city@11	20	name	金陵	Jinling
+city@11	21	name	呉	Wu
+city@11	22	name	会稽	Kuaiji
+city@11	23	name	柴桑	Chaisang
+city@11	24	name	陽翟	Yangzhai
+city@11	25	name	穰	Rang
+city@11	26	name	鄧	Deng
+city@11	27	name	鄂	E
+city@11	28	name	上庸	Shangyong
+city@11	29	name	郢	Ying
+city@11	30	name	長沙	Changsha
+city@11	31	name	武陵	Wuling
+city@11	32	name	桂陽	Guiyang
+city@11	33	name	零陵	Lingling
+city@11	34	name	巫	Wuxian
+city@11	35	name	南鄭	Nanzheng
+city@11	36	name	梓潼	Zitong
+city@11	37	name	巴	Ba
+city@11	38	name	成都	Chengdu
+city@11	39	name	雲南	Yunnan

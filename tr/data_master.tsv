@@ -1,0 +1,898 @@
+table	jp	en
+tech	神速技能	Swiftness Skill
+tech	水練技能	Naval Skill
+tech	遠射技能	Long Shot Skill
+tech	攻城技能	Siege Skill
+tech	兵器技能	Siegecraft Skill
+tech	防災技術	Disaster Prevention
+tech	市場活性	Market Boost
+tech	農園開発	Farm Development
+tech	保安強化	Security Up
+tech	栄誉	Honor
+tech	量産技術	Mass Production
+tech	道路開発	Road Development
+tech	戦車研究	Chariot Research
+tech	連弩研究	Crossbow Research
+tech	大盾研究	Shield Research
+tech	虎豹騎育成	Tiger Cavalry Training
+tech	築城術	Fortification
+tech	築城術・極	Master Fortification
+tech	軍医育成	Train Physicians
+tech	治療施設	Medical Facility
+tech	軍楽台	Drum Tower
+tech	築城妨害	Hinder Building
+tech	築城大妨害	Hinder Building+
+tech	兵法陣看破	See Through Camps
+tech	製造妨害	Hinder Production
+tech	出陣妨害	Hinder Sorties
+tech	出陣大妨害	Hinder Sorties+
+tech	都市にいる全武将が特技「神速」を所持した状態になる	All officers in the city gain the skill "Swiftness"
+tech	都市にいる全武将が特技「水練」を所持した状態になる	All officers in the city gain the skill "Naval"
+tech	都市にいる全武将が特技「遠射」を所持した状態になる	All officers in the city gain the skill "Long Shot"
+tech	都市にいる全武将が特技「攻城」を所持した状態になる	All officers in the city gain the skill "Siege"
+tech	都市にいる全武将が特技「兵器」を所持した状態になる	All officers in the city gain the skill "Siegecraft"
+tech	災害による被害が軽減される	Reduces damage from disasters
+tech	市場の金収入が増加する	Increases the gold income of Markets
+tech	農園の兵糧収入が増加する	Increases the food income of Farms
+tech	巡察局の治安上昇量が増加する	Patrol Offices raise order more
+tech	名声が上昇する	Increases fame
+tech	兵装（衝車・投石を除く）の製造量が増加する	Increases arms production (except Rams and Catapults)
+tech	隣接する都市への移動にかかる期間が短くなる	Shortens travel time to adjacent cities
+tech	戦車の編制に必要な兵装「戦車」が製造できるようになる	Allows manufacturing "Chariot" arms, needed to field Chariots
+tech	連弩の編制に必要な兵装「連弩」が製造できるようになる	Allows manufacturing "Crossbow" arms, needed to field Crossbows
+tech	大盾の編制に必要な兵装「大盾」が製造できるようになる	Allows manufacturing "Great Shield" arms, needed to field Great Shields
+tech	虎豹騎の編制に必要な兵装「虎鎧」が製造できるようになる	Allows manufacturing "Tiger Armor", needed to field Tiger Cavalry
+tech	城門・関の最大防御値が上昇する	Raises the maximum defense of gates and passes
+tech	城門・関・陣の最大防御値が大きく上昇する	Greatly raises the maximum defense of gates, passes and camps
+tech	潰走して本陣に戻った武将が即座に再出撃できるようになる	Routed officers back at HQ can sortie again at once
+tech	本陣の傷兵が徐々に回復して予備兵になる	Wounded at HQ gradually recover and become reserves
+tech	自都市での戦闘で、采配ポイントのたまる速度が上昇する	Command Points build up faster in battles at your own city
+tech	隣接する敵都市の城門・関の最大防御値が低下する	Lowers the maximum defense of gates and passes in adjacent enemy cities
+tech	隣接する敵都市の城門・関・陣の最大防御値が大きく低下する	Greatly lowers the maximum defense of gates, passes and camps in adjacent enemy cities
+tech	隣接する敵都市の兵法陣の攻撃・防御上昇の効果を無効にする	Cancels the attack and defense bonus of tactics camps in adjacent enemy cities
+tech	隣接する敵都市の兵装（衝車・投石を除く）の製造量が減少する	Reduces arms production (except Rams and Catapults) in adjacent enemy cities
+tech	敵軍勢の編制できる予備兵最大数が減少する	Lowers the maximum reserves enemy armies can field
+tech	敵軍勢の編制できる予備兵最大数が大きく減少する	Greatly lowers the maximum reserves enemy armies can field
+facility	市場	Market
+facility	農園	Farm
+facility	兵舎	Barracks
+facility	製造所	Workshop
+facility	計略府	Plot Office
+facility	技法所	Academy
+facility	求人所	Recruiting Office
+facility	巡察局	Patrol Office
+facility	金収入が増加します	Increases gold income
+facility	兵糧収入が増加します	Increases food income
+facility	募兵量が増加します	Increases recruitment
+facility	兵装を製造します	Manufactures arms
+facility	敵からの引抜登用を阻止します	Prevents enemies from poaching officers
+facility	技法を研究します	Researches techniques
+facility	武将を探索・登用します	Searches for and employs officers
+facility	名声が増加し、治安が上昇します	Increases fame and raises order
+unit	軽槍	Light Spear
+unit	軽騎	Light Cavalry
+unit	軽弓	Light Bow
+unit	衝車	Ram
+unit	投石	Catapult
+unit	重槍	Heavy Spear
+unit	重騎	Heavy Cavalry
+unit	重弓	Heavy Bow
+unit	大盾	Great Shield
+unit	虎豹騎	Tiger Cavalry
+unit	戦車	Chariot
+unit	連弩	Crossbow
+unit	山越	Shanyue
+unit	藤甲	Rattan Armor
+unit	鉄車	Iron Chariot
+unit	戦象	Elephants
+unit	烏丸	Wuhuan
+unit	匈奴	Xiongnu
+unit	破壊力が高い、槍兵の基本的な兵科	Basic spearman type with high demolition
+unit	機動力が高い、騎兵の基本的な兵科	Basic cavalry type with high mobility
+unit	遠距離攻撃できる、弓兵の基本的な兵科	Basic archer type that attacks from range
+unit	防御力・破壊力が高いが、機動力が低い兵科	High defense and demolition, but low mobility
+unit	破壊が高く遠距離攻撃できるが、機動力が低い兵科	High demolition and ranged attacks, but low mobility
+unit	軽槍と比べて、攻撃力・防御力・破壊力が高いが、機動力が低い兵科	Higher attack, defense and demolition than Light Spear, but lower mobility
+unit	軽騎と比べて、攻撃力・防御力・破壊力が高いが、機動力が低い兵科	Higher attack, defense and demolition than Light Cavalry, but lower mobility
+unit	軽弓と比べて、攻撃力・防御力・破壊力が高いが、機動力が低い兵科	Higher attack, defense and demolition than Light Bow, but lower mobility
+unit	軽槍と比べて、防御力・破壊力が高い兵科	Higher defense and demolition than Light Spear
+unit	攻撃力・防御力・破壊力・機動力が高い兵科	High attack, defense, demolition and mobility
+unit	攻撃力・防御力・機動力が高く範囲攻撃できるが、攻撃間隔が長い兵科	High attack, defense and mobility with area attacks, but slow to attack
+unit	遠距離攻撃できる、攻撃間隔が短い兵科	Ranged attacks in quick succession
+unit	防御力・破壊力が高く、遠距離攻撃できる異民族の兵科	Tribal unit with high defense and demolition and ranged attacks
+unit	防御力・破壊力が高いが、「火計」「神火計」に弱い異民族の兵科	Tribal unit with high defense and demolition, but weak to Fire Attack and Divine Fire
+unit	攻撃力・防御力・機動力が高く範囲攻撃できるが、攻撃間隔が長い異民族の兵科	Tribal unit with high attack, defense and mobility and area attacks, but slow to attack
+unit	攻撃力・破壊力が高く範囲攻撃できるが、機動力が低く攻撃間隔が長い異民族の兵科	Tribal unit with high attack and demolition and area attacks, but slow to move and attack
+unit	攻撃力・機動力が高く、遠距離攻撃できる異民族の兵科	Tribal unit with high attack and mobility and ranged attacks
+unit	防御力・機動力が高く、遠距離攻撃できる異民族の兵科	Tribal unit with high defense and mobility and ranged attacks
+title	皇帝	Emperor
+title	王	King
+title	公	Duke
+title	丞相	Chancellor
+title	大司馬	Grand Marshal
+title	大将軍	General-in-Chief
+title	太尉	Grand Commandant
+title	司徒	Minister of the Masses
+title	司空	Minister of Works
+title	大都督	Grand Viceroy
+title	驃騎将軍	General of Swift Cavalry
+title	車騎将軍	General of Chariots & Cavalry
+title	衛将軍	General of the Guard
+title	太常	Minister of Ceremonies
+title	光禄勲	Minister of the Household
+title	衛尉	Commandant of the Guards
+title	太僕	Minister Coachman
+title	廷尉	Minister of Justice
+title	大鴻臚	Minister Herald
+title	宗正	Director of the Imperial Clan
+title	大司農	Minister of Agriculture
+title	少府	Privy Treasurer
+title	執金吾	Bearer of the Golden Mace
+title	将作大匠	Court Architect
+title	光禄大夫	Imperial Grand Master
+title	尚書令	Prefect of the Secretariat
+title	中書令	Prefect of the Palace Writers
+title	太子太傅	Crown Prince's Tutor
+title	大長秋	Empress's Chamberlain
+title	中常侍	Regular Palace Attendant
+title	侍中	Palace Attendant
+title	秘書監	Director of the Archives
+title	前将軍	General of the Van
+title	後将軍	General of the Rear
+title	左将軍	General of the Left
+title	右将軍	General of the Right
+title	御史中丞	Palace Assistant Censor
+title	謁者僕射	Chief of Internuncios
+title	太学博士	Imperial Academician
+title	黄門侍郎	Gentleman of the Yellow Gate
+title	州牧	Governor
+title	軍師将軍	Strategist General
+title	安国将軍	General Who Pacifies the State
+title	破虜将軍	General Who Smashes Caitiffs
+title	討逆将軍	General Who Suppresses Rebels
+title	長史	Chief Clerk
+title	司馬	Major
+title	太史令	Grand Astrologer
+title	太中大夫	Grand Palace Master
+title	州刺史	Inspector
+title	牙門将軍	General of the Gate
+title	護軍	Army Protector
+title	偏将軍	Lieutenant General
+title	裨将軍	Assistant General
+title	諫議大夫	Remonstrance Counselor
+title	太楽令	Prefect of Music
+title	大倉令	Prefect of the Granary
+title	武庫令	Prefect of the Arsenal
+title	別駕	Attendant Officer
+title	功曹	Merit Officer
+title	主簿	Registrar
+title	治中	Headquarters Officer
+title	征東将軍	General Who Conquers the East
+title	征南将軍	General Who Conquers the South
+title	征西将軍	General Who Conquers the West
+title	征北将軍	General Who Conquers the North
+title	鎮東将軍	General Who Guards the East
+title	鎮南将軍	General Who Guards the South
+title	鎮西将軍	General Who Guards the West
+title	鎮北将軍	General Who Guards the North
+title	安東将軍	General Who Pacifies the East
+title	安南将軍	General Who Pacifies the South
+title	安西将軍	General Who Pacifies the West
+title	安北将軍	General Who Pacifies the North
+title	平東将軍	General Who Subdues the East
+title	平南将軍	General Who Subdues the South
+title	平西将軍	General Who Subdues the West
+title	平北将軍	General Who Subdues the North
+title	威東将軍	General Who Awes the East
+title	威南将軍	General Who Awes the South
+title	威西将軍	General Who Awes the West
+title	威北将軍	General Who Awes the North
+title	位階3の官爵に就いた状態で名声1000以上	Hold a rank 3 title, with fame 1000+
+title	位階4の官爵に就いた状態で名声1500以上	Hold a rank 4 title, with fame 1500+
+title	位階5の官爵に就いた状態で名声2000以上	Hold a rank 5 title, with fame 2000+
+title	位階6の官爵に就いた状態で名声2500以上	Hold a rank 6 title, with fame 2500+
+title	位階7の官爵に就いた状態で名声3000以上	Hold a rank 7 title, with fame 3000+
+title	位階8の官爵に就いた状態で名声3500以上	Hold a rank 8 title, with fame 3500+
+title	位階9の官爵に就いた状態で名声4000以上	Hold a rank 9 title, with fame 4000+
+title	王の官爵に就いた状態で名声5000以上	Hold the title of King, with fame 5000+
+title	公の官爵に就いた状態で名声4500以上	Hold the title of Duke, with fame 4500+
+title	州刺史の官爵に就いた状態で勢力の兵力10万以上	Hold the title of Inspector, with 100,000+ troops in your force
+title	州都の都市を支配	Control a provincial capital
+tactic	攻撃強化	Attack Up
+tactic	全攻撃強化	All Attack Up
+tactic	槍攻撃強化	Spear Attack Up
+tactic	弓攻撃強化	Bow Attack Up
+tactic	馬攻撃強化	Horse Attack Up
+tactic	攻撃弱化	Attack Weakened
+tactic	防御強化	Defense Up
+tactic	全防御強化	All Defense Up
+tactic	槍防御強化	Spear Defense Up
+tactic	弓防御強化	Bow Defense Up
+tactic	馬防御強化	Horse Defense Up
+tactic	防御弱化	Defense Weakened
+tactic	攻城強化	Siege Up
+tactic	全攻城強化	All Siege Up
+tactic	破壊力弱化	Demolition Weakened
+tactic	速攻	Blitz
+tactic	全軍速攻	Army Blitz
+tactic	機動力弱化	Mobility Weakened
+tactic	射程強化	Range Up
+tactic	全軍遠射	Army Long Shot
+tactic	射程弱化	Range Weakened
+tactic	武力上昇	WAR Up
+tactic	武力低下	WAR Down
+tactic	知力上昇	INT Up
+tactic	知力低下	INT Down
+tactic	索敵	Scouting
+tactic	全軍索敵	Army Scouting
+tactic	挑発	Provoke
+tactic	伏兵	Ambush
+tactic	火計	Fire Attack
+tactic	大打撃	Heavy Blow
+tactic	鎮静	Calm
+tactic	槍軍兵撃	Spear Army Strike
+tactic	弓軍兵撃	Bow Army Strike
+tactic	騎軍兵撃	Horse Army Strike
+tactic	猛攻	Onslaught
+tactic	伏兵神速	Swift Ambush
+tactic	剛勇	Valiant
+tactic	鉄壁	Iron Wall
+tactic	遠射兵撃	Long Shot Strike
+tactic	老当益壮	Old but Bold
+tactic	槍軍堅守	Spear Army Hold
+tactic	弓軍強射	Bow Army Power Shot
+tactic	騎軍神速	Horse Army Swiftness
+tactic	全軍兵撃	Army Strike
+tactic	虚誘掩殺	Feint and Strike
+tactic	槍兵撃封印	Spearman Strike Seal
+tactic	弓兵撃封印	Archer Strike Seal
+tactic	騎兵撃封印	Cavalry Strike Seal
+tactic	文武低下	Skills Down
+tactic	埋伏の毒	Poisoned Ambush
+tactic	攻防一体	Attack and Defense
+tactic	突破	Breakthrough
+tactic	全軍猛攻	Army Onslaught
+tactic	強襲	Assault
+tactic	神火計	Divine Fire
+tactic	連環の計	Chain Stratagem
+tactic	魏武の強	Might of Wei
+tactic	義勇兵	Volunteers
+tactic	千里行	Thousand-Li Ride
+tactic	万人敵	Army of One
+tactic	八陣の法	Eight Trigrams Art
+tactic	速戦固守	Strike & Hold
+tactic	単騎駆	Lone Rider
+tactic	全軍防護	Army Guard
+tactic	美女連環	Beauty Trap
+tactic	人中の呂布	Lu Bu among Men
+tactic	戦法封印	Tactic Seal
+tactic	兵撃封印	Strike Seal
+tactic	雲体風身	Body of Wind
+tactic	竜の知恵	Dragon's Wisdom
+tactic	蛮声恫喝	Barbarian Roar
+tactic	粉砕打撃	Crushing Blow
+tactic	神速猛射	Swift Barrage
+tactic	戦意高揚	Raise Morale
+tactic	匈奴乱射	Xiongnu Volley
+tactic	群狼猛進	Wolf Pack Rush
+tactic	凶猛	Ferocity
+tactic	全軍凶猛	Army Ferocity
+tactic	鉄壁突撃	Iron Wall Charge
+tactic	勇猛果敢	Daring
+tactic	統率９０	LDR 90
+tactic	知力９０	INT 90
+tactic	攻撃大上昇	Attack Large Up
+tactic	攻撃中上昇	Attack Medium Up
+tactic	攻撃小上昇	Attack Small Up
+tactic	攻撃中低下	Attack Medium Down
+tactic	攻撃大低下	Attack Large Down
+tactic	防御大上昇	Defense Large Up
+tactic	防御中上昇	Defense Medium Up
+tactic	防御小上昇	Defense Small Up
+tactic	防御中低下	Defense Medium Down
+tactic	防御大低下	Defense Large Down
+tactic	機動大上昇	Mobility Large Up
+tactic	機動中上昇	Mobility Medium Up
+tactic	機動小上昇	Mobility Small Up
+tactic	機動中低下	Mobility Medium Down
+tactic	機動大低下	Mobility Large Down
+tactic	武力大上昇	WAR Large Up
+tactic	武力中上昇	WAR Medium Up
+tactic	武力小上昇	WAR Small Up
+tactic	武力中低下	WAR Medium Down
+tactic	武力大低下	WAR Large Down
+tactic	知力大上昇	INT Large Up
+tactic	知力中上昇	INT Medium Up
+tactic	知力小上昇	INT Small Up
+tactic	知力中低下	INT Medium Down
+tactic	知力大低下	INT Large Down
+tactic	攻大上昇2	Attack Large Up 2
+tactic	攻中上昇2	Attack Medium Up 2
+tactic	攻小上昇2	Attack Small Up 2
+tactic	攻中低下2	Attack Medium Down 2
+tactic	攻大低下2	Attack Large Down 2
+tactic	防大上昇2	Defense Large Up 2
+tactic	防中上昇2	Defense Medium Up 2
+tactic	防小上昇2	Defense Small Up 2
+tactic	防中低下2	Defense Medium Down 2
+tactic	防大低下2	Defense Large Down 2
+tactic	機大上昇2	Mobility Large Up 2
+tactic	機中上昇2	Mobility Medium Up 2
+tactic	機小上昇2	Mobility Small Up 2
+tactic	機中低下2	Mobility Medium Down 2
+tactic	機大低下2	Mobility Large Down 2
+tactic	武大上昇2	WAR Large Up 2
+tactic	武中上昇2	WAR Medium Up 2
+tactic	武小上昇2	WAR Small Up 2
+tactic	武中低下2	WAR Medium Down 2
+tactic	武大低下2	WAR Large Down 2
+tactic	知大上昇2	INT Large Up 2
+tactic	知中上昇2	INT Medium Up 2
+tactic	知小上昇2	INT Small Up 2
+tactic	知中低下2	INT Medium Down 2
+tactic	知大低下2	INT Large Down 2
+tactic	自身の攻撃が上昇	Raises own attack
+tactic	範囲内の味方の攻撃が上昇	Raises attack of allies in range
+tactic	範囲内の味方槍兵の攻撃が上昇	Raises attack of allied spearmen in range
+tactic	範囲内の味方弓兵の攻撃が上昇	Raises attack of allied archers in range
+tactic	範囲内の味方騎兵の攻撃が上昇	Raises attack of allied cavalry in range
+tactic	範囲内の敵の攻撃が低下	Lowers attack of enemies in range
+tactic	自身の防御が上昇	Raises own defense
+tactic	範囲内の味方の防御が上昇	Raises defense of allies in range
+tactic	範囲内の味方槍兵の防御が上昇	Raises defense of allied spearmen in range
+tactic	範囲内の味方弓兵の防御が上昇	Raises defense of allied archers in range
+tactic	範囲内の味方騎兵の防御が上昇	Raises defense of allied cavalry in range
+tactic	範囲内の敵の防御が低下	Lowers defense of enemies in range
+tactic	自身の破壊が上昇	Raises own demolition
+tactic	範囲内の味方の破壊が上昇	Raises demolition of allies in range
+tactic	範囲内の敵の破壊が低下	Lowers demolition of enemies in range
+tactic	自身の機動力が上昇	Raises own mobility
+tactic	範囲内の味方の機動力が上昇	Raises mobility of allies in range
+tactic	範囲内の敵の機動力が低下	Lowers mobility of enemies in range
+tactic	自身の攻撃と射程が上昇	Raises own attack and range
+tactic	範囲内の味方弓兵と投石の攻撃と射程が上昇	Raises attack and range of allied archers and catapults in range
+tactic	範囲内の敵弓兵と投石の攻撃と射程が低下	Lowers attack and range of enemy archers and catapults in range
+tactic	範囲内の味方の武力が上昇	Raises WAR of allies in range
+tactic	範囲内の敵の武力が低下	Lowers WAR of enemies in range
+tactic	範囲内の味方の知力が上昇	Raises INT of allies in range
+tactic	範囲内の敵の知力が低下	Lowers INT of enemies in range
+tactic	自身の視界と機動力が上昇	Raises own vision and mobility
+tactic	範囲内の味方の視界と機動力が上昇	Raises vision and mobility of allies in range
+tactic	範囲内の敵が発動部隊に向かう	Draws enemies in range toward this unit
+tactic	自身の部隊が伏兵になる	Own unit becomes an ambush
+tactic	範囲内の敵に知力差ダメージ	Damages enemies in range based on INT difference
+tactic	範囲内の敵に武力差ダメージ	Damages enemies in range based on WAR difference
+tactic	範囲内の味方の動揺と挑発が回復	Cures Shaken and Provoke for allies in range
+tactic	範囲内の味方槍兵が全兵科に特殊攻撃	Allied spearmen in range special-attack all unit types
+tactic	範囲内の味方弓兵が全兵科に特殊攻撃	Allied archers in range special-attack all unit types
+tactic	範囲内の味方騎兵が全兵科に特殊攻撃	Allied cavalry in range special-attack all unit types
+tactic	自身の攻撃・破壊が上昇	Raises own attack and demolition
+tactic	自身の攻撃・機動力が上昇、伏兵になる	Raises own attack and mobility; becomes an ambush
+tactic	自身の攻撃・武力が上昇、動揺と挑発が回復	Raises own attack and WAR; cures Shaken and Provoke
+tactic	自身の防御・武力が上昇、動揺と挑発が回復	Raises own defense and WAR; cures Shaken and Provoke
+tactic	自身の攻撃・射程・視界が上昇、全兵科に特殊攻撃	Raises own attack, range and vision; special-attacks all unit types
+tactic	自身の戦闘力が長時間上昇	Raises own combat power for a long time
+tactic	範囲内の味方槍兵の防御・武力・知力が上昇	Raises defense, WAR and INT of allied spearmen in range
+tactic	範囲内の味方弓兵の視界・攻撃・防御・射程が上昇	Raises vision, attack, defense and range of allied archers in range
+tactic	範囲内の味方騎兵の攻撃・機動力が上昇	Raises attack and mobility of allied cavalry in range
+tactic	範囲内の味方が全兵科に特殊攻撃可能	Allies in range can special-attack all unit types
+tactic	範囲内の敵の攻撃が低下、発動部隊に向かう	Lowers attack of enemies in range and draws them to this unit
+tactic	範囲内の敵の槍兵が特殊攻撃を発動できなくなる	Enemy spearmen in range cannot use special attacks
+tactic	範囲内の敵の弓兵が特殊攻撃を発動できなくなる	Enemy archers in range cannot use special attacks
+tactic	範囲内の敵の騎兵が特殊攻撃を発動できなくなる	Enemy cavalry in range cannot use special attacks
+tactic	範囲内の敵の統率・武力・知力が低下	Lowers LDR, WAR and INT of enemies in range
+tactic	範囲内の敵に知力差ダメージ、戦闘力が低下	Damages enemies in range by INT difference and lowers their combat power
+tactic	自身の攻撃・防御・武力・知力が上昇	Raises own attack, defense, WAR and INT
+tactic	自身の攻撃・破壊・機動力が上昇	Raises own attack, demolition and mobility
+tactic	範囲内の味方の攻撃・破壊が上昇	Raises attack and demolition of allies in range
+tactic	自身の攻撃・機動力が上昇、全兵科に特殊攻撃	Raises own attack and mobility; special-attacks all unit types
+tactic	範囲内の敵に知力差ダメージ、攻撃・防御が低下	Damages enemies in range by INT difference and lowers attack and defense
+tactic	範囲内の敵の機動力・知力が低下	Lowers mobility and INT of enemies in range
+tactic	範囲内の味方の攻撃・防御・武力・知力が上昇	Raises attack, defense, WAR and INT of allies in range
+tactic	範囲内の味方の攻撃・防御が上昇、傷兵が回復	Raises attack and defense of allies in range; heals wounded
+tactic	自身の攻撃・破壊・武力が上昇、全兵科に特殊攻撃	Raises own attack, demolition and WAR; special-attacks all unit types
+tactic	自身の攻撃・防御・武力が上昇、全兵科に特殊攻撃	Raises own attack, defense and WAR; special-attacks all unit types
+tactic	範囲内の味方の戦闘力が上昇、伏兵になる	Raises combat power of allies in range; they become ambushes
+tactic	範囲内の味方の防御・機動力・武力・知力が上昇	Raises defense, mobility, WAR and INT of allies in range
+tactic	自身の攻撃・防御・機動力が上昇	Raises own attack, defense and mobility
+tactic	範囲内の味方の防御・視界が上昇、動揺と挑発が回復	Raises defense and vision of allies in range; cures Shaken and Provoke
+tactic	範囲内の敵の機動力・武力が低下	Lowers mobility and WAR of enemies in range
+tactic	範囲内の敵に武力差ダメージ、動揺させる	Damages enemies in range by WAR difference and leaves them Shaken
+tactic	範囲内の敵が戦法を使えなくなる	Enemies in range cannot use tactics
+tactic	範囲内の敵が特殊攻撃を発動できなくなる	Enemies in range cannot use special attacks
+tactic	自身の戦闘力・武力・機動力上昇、動揺と挑発が回復	Raises own combat power, WAR and mobility; cures Shaken and Provoke
+tactic	範囲内の味方の動揺・挑発・傷兵を回復	Cures Shaken and Provoke, and heals wounded, for allies in range
+tactic	範囲内の敵の戦闘力・機動力が低下	Lowers combat power and mobility of enemies in range
+tactic	範囲内の敵に武力差ダメージ、防御力が低下	Damages enemies in range by WAR difference and lowers defense
+tactic	範囲内の味方の武力・攻撃力が上昇	Raises WAR and attack of allies in range
+tactic	範囲内の敵に武力差ダメージ、機動力が低下	Damages enemies in range by WAR difference and lowers mobility
+tactic	範囲内の味方の武力・攻撃・機動力が上昇	Raises WAR, attack and mobility of allies in range
+tactic	自身の武力・破壊力・機動力が上昇	Raises own WAR, demolition and mobility
+tactic	範囲内の味方の武力・破壊力・機動力が上昇	Raises WAR, demolition and mobility of allies in range
+tactic	自身の防御・武力が上昇、全兵科に特殊攻撃	Raises own defense and WAR; special-attacks all unit types
+tactic	自身の武力・破壊力が上昇	Raises own WAR and demolition
+tactic	統率が９０以上のボーナス用	Bonus for LDR 90+
+tactic	知力が９０以上のボーナス用	Bonus for INT 90+
+tactic	コンボ用	For combos
+tactic	コンボ（参軍含む）用	For combos (incl. Adviser)
+stratagem	求賢の策	Seek Talent Plan
+stratagem	離間の策	Sow Discord
+stratagem	収奪の策	Plunder Plan
+stratagem	用衆の策	Rally Plan
+stratagem	縮地の策	Shrink Earth Plan
+stratagem	占糧の策	Seize Food Plan
+stratagem	絶道の策	Cut Roads Plan
+stratagem	折衝の策	Mediation Plan
+stratagem	封印の策	Seal Plan
+stratagem	求財の策	Seek Wealth Plan
+stratagem	無策の策	Null Plan
+stratagem	遠望の策	Far Sight Plan
+stratagem	伏兵の策	Ambush Plan
+stratagem	空城の策	Empty Fort Plan
+stratagem	援兵の策	Reinforcement Plan
+stratagem	帰陣の策	Return Plan
+stratagem	禁出の策	No Sortie Plan
+stratagem	鼓舞の策	Inspire Plan
+stratagem	連環の策	Chain Plan
+stratagem	禁帰の策	No Return Plan
+stratagem	毒泉の策	Poison Spring Plan
+stratagem	名工の策	Master Craftsman Plan
+stratagem	烏合の策	Rabble Plan
+stratagem	忘技の策	Forget Tactic Plan
+stratagem	封都の策	City Lock Plan
+stratagem	偽報の策	False Report Plan
+stratagem	穴攻の策	Tunnel Plan
+stratagem	采配の策	Command Plan
+stratagem	治癒の策	Healing Plan
+stratagem	捕縛の策	Capture Plan
+stratagem	求賢防策	Seek Talent Guard
+stratagem	状況に応じた確率で、敵勢力の求賢の策を防ぐ	May block enemy Seek Talent Plan (chance depends on the situation)
+stratagem	離間防策	Sow Discord Guard
+stratagem	状況に応じた確率で、敵勢力の離間の策を防ぐ	May block enemy Sow Discord (chance depends on the situation)
+stratagem	収奪防策	Plunder Guard
+stratagem	状況に応じた確率で、敵勢力の収奪の策を防ぐ	May block enemy Plunder Plan (chance depends on the situation)
+stratagem	用衆防策	Rally Guard
+stratagem	状況に応じた確率で、敵勢力の用衆の策を防ぐ	May block enemy Rally Plan (chance depends on the situation)
+stratagem	縮地防策	Shrink Earth Guard
+stratagem	状況に応じた確率で、敵勢力の縮地の策を防ぐ	May block enemy Shrink Earth Plan (chance depends on the situation)
+stratagem	占糧防策	Seize Food Guard
+stratagem	状況に応じた確率で、敵勢力の占糧の策を防ぐ	May block enemy Seize Food Plan (chance depends on the situation)
+stratagem	絶道防策	Cut Roads Guard
+stratagem	状況に応じた確率で、敵勢力の絶道の策を防ぐ	May block enemy Cut Roads Plan (chance depends on the situation)
+stratagem	折衝防策	Mediation Guard
+stratagem	状況に応じた確率で、敵勢力の折衝の策を防ぐ	May block enemy Mediation Plan (chance depends on the situation)
+stratagem	封印防策	Seal Guard
+stratagem	状況に応じた確率で、敵勢力の封印の策を防ぐ	May block enemy Seal Plan (chance depends on the situation)
+stratagem	求財防策	Seek Wealth Guard
+stratagem	状況に応じた確率で、敵勢力の求財の策を防ぐ	May block enemy Seek Wealth Plan (chance depends on the situation)
+stratagem	毒泉防策	Poison Spring Guard
+stratagem	状況に応じた確率で、敵勢力の毒泉の策を防ぐ	May block enemy Poison Spring Plan (chance depends on the situation)
+stratagem	名工防策	Master Craftsman Guard
+stratagem	状況に応じた確率で、敵勢力の名工の策を防ぐ	May block enemy Master Craftsman Plan (chance depends on the situation)
+stratagem	烏合防策	Rabble Guard
+stratagem	状況に応じた確率で、敵勢力の烏合の策を防ぐ	May block enemy Rabble Plan (chance depends on the situation)
+stratagem	忘技防策	Forget Tactic Guard
+stratagem	状況に応じた確率で、敵勢力の忘技の策を防ぐ	May block enemy Forget Tactic Plan (chance depends on the situation)
+stratagem	封都防策	City Lock Guard
+stratagem	状況に応じた確率で、敵勢力の封都の策を防ぐ	May block enemy City Lock Plan (chance depends on the situation)
+stratagem	登用範囲を中国全土に広げ、登用確率を上げる	Employment reaches all of China, with a higher success rate
+stratagem	敵勢力都市の収入と武将の忠誠を下げる	Lowers income and officer loyalty in enemy cities
+stratagem	敵勢力都市の金・兵糧・兵力収入を奪う	Steals gold, food and troop income from enemy cities
+stratagem	武将の指揮兵力を増やす（上限30000）	Increases officers' command troops (max 30000)
+stratagem	輸送・移動を全て1ターンで到着させる	All transports and moves arrive in 1 turn
+stratagem	俸禄が必要なくなり、その金で兵糧を得る	No salaries are paid; the gold is turned into food
+stratagem	敵勢力都市への援軍と遠征兵力を減らす	Reduces reinforcements and expedition troops for enemy cities
+stratagem	期間中、全勢力の自勢力への心証が最高になる	All forces' favor toward you is at maximum while active
+stratagem	敵勢力の秘策効果を無効化し、秘策発動を封じる	Cancels enemy gambit effects and blocks their gambits
+stratagem	名声に応じた金・兵糧・兵力を毎ターン得る	Gain gold, food and troops each turn based on fame
+stratagem	一定時間、敵が秘策と戦法を使えなくなる	For a time, enemies cannot use gambits or tactics
+stratagem	一定時間、戦場全体に視界が広がる	For a time, vision covers the whole battlefield
+stratagem	一定時間、全ての味方部隊が伏兵になる	For a time, all allied units become ambushes
+stratagem	一定時間、味方の本陣と城門を強化し、陣を維持	For a time, strengthens your HQ and gates and holds your camps
+stratagem	出陣中の味方主軍部隊に予備兵から兵力を配分	Sends reserve troops to your main army units in the field
+stratagem	全ての味方部隊を本陣に戻す	Returns all allied units to HQ
+stratagem	一定時間、本陣内の敵部隊が出撃できなくなる	For a time, enemy units in their HQ cannot sortie
+stratagem	一定時間、全ての味方部隊の戦闘力が上昇する	For a time, raises combat power of all allied units
+stratagem	一定時間、全ての敵部隊の機動力が低下する	For a time, lowers mobility of all enemy units
+stratagem	一定時間、全ての敵部隊が本陣に入れなくなる	For a time, enemy units cannot enter their HQ
+stratagem	敵勢力の傷兵回復を封じ傷兵を減らす	Stops enemy wounded from recovering and reduces them
+stratagem	建設・増築期間を短縮し費用を軽減する	Shortens building and expansion time and lowers costs
+stratagem	敵勢力における配下武将の統率と募兵量を下げる	Lowers enemy officers' LDR and recruitment
+stratagem	敵勢力の技法を弱体化する	Weakens enemy techniques
+stratagem	敵勢力に所属する都市の都市技術を封じる	Seals the city technologies of enemy cities
+stratagem	ダミー秘策です	Dummy gambit
+stratagem	出陣中の敵主軍部隊の一部兵力を本陣に戻す	Sends part of the enemy main army's troops back to their HQ
+stratagem	一定時間、全ての味方部隊の破壊力が上昇する	For a time, raises demolition of all allied units
+stratagem	采配ポイントが、味方は増加し、敵は減少する	Your Command Points rise and the enemy's fall
+stratagem	全ての味方部隊と味方本陣の一部傷兵を回復する	Heals some wounded in all allied units and your HQ
+stratagem	一定時間、機動力上昇、潰走部隊を攻撃で捕縛	For a time, raises mobility; routed units hit are captured
+technique	槍兵攻撃	Spearman Attack
+technique	槍兵防御	Spearman Defense
+technique	槍兵破壊	Spearman Demolition
+technique	騎兵攻撃	Cavalry Attack
+technique	騎兵防御	Cavalry Defense
+technique	騎兵機動	Cavalry Mobility
+technique	弓兵攻撃	Archer Attack
+technique	弓兵防御	Archer Defense
+technique	弓兵射程	Archer Range
+technique	兵器製造	Build Siege
+technique	運搬術	Logistics
+technique	医療術	Medicine
+technique	歳入改善	Better Revenue
+technique	建築術	Construction Art
+technique	義兵募集	Raise Volunteers
+technique	民間支援	Civil Support
+technique	交渉術	Negotiation Skill
+technique	猛襲突撃	Fierce Charge
+technique	動員術	Mobilization
+technique	本陣強化	HQ Reinforcement
+technique	屯田制	Military Farms
+technique	漢室復興	Restore the Han
+technique	槍兵攻撃力上昇	Raises spearman attack
+technique	槍兵防御力上昇	Raises spearman defense
+technique	槍兵破壊力上昇	Raises spearman demolition
+technique	騎兵攻撃力上昇	Raises cavalry attack
+technique	騎兵防御力上昇	Raises cavalry defense
+technique	騎兵機動力上昇	Raises cavalry mobility
+technique	弓兵攻撃力上昇	Raises archer attack
+technique	弓兵防御力上昇	Raises archer defense
+technique	弓兵の遠距離攻撃時における射程距離が増加	Increases archers' ranged attack range
+technique	Lv1で衝車、Lv3で投石を製造可能。Lvごとに兵器性能向上	Rams at Lv1, Catapults at Lv3; siege weapons improve each Lv
+technique	出陣および輸送時の消費兵糧軽減	Less food used for sorties and transports
+technique	傷兵の回復速度上昇	Wounded recover faster
+technique	武将配属に影響を受けない、施設に依存した収入の増加	Raises facility income regardless of assigned officers
+technique	建設・増築費用軽減。Lvと同じ数値までの増築期間が1ターン短縮	Lower building costs; expansions up to the Lv take 1 turn less
+technique	名声に応じて、毎季節支配下の都市に兵が集まる	Troops gather in your cities each season based on fame
+technique	名声に応じた金・兵糧収入の発生	Gold and food income based on fame
+technique	外交の交渉力向上	Better diplomatic negotiation
+technique	騎兵における突撃威力の強化	Stronger cavalry charges
+technique	募兵量増加	More recruits
+technique	戦場における本陣防御力の増加	Stronger HQ defense in battle
+technique	兵糧収入増加	More food income
+technique	毎季節名声上昇、外交・技法・秘策における名声効果の上昇	Fame rises each season; fame counts more in diplomacy, techniques and gambits
+technique	槍兵攻撃 毎Lv+%d	Spear ATK +%d/Lv
+technique	槍兵防御 毎Lv+%d	Spear DEF +%d/Lv
+technique	騎兵攻撃 毎Lv+%d	Cav. ATK +%d/Lv
+technique	騎兵防御 毎Lv+%d	Cav. DEF +%d/Lv
+technique	弓兵攻撃 毎Lv+%d	Bow ATK +%d/Lv
+technique	弓兵防御 毎Lv+%d	Bow DEF +%d/Lv
+technique	募兵量 毎Lv+%d%%	Recruit +%d%%/Lv
+technique	兵糧収入 毎Lv+%d%%	Food +%d%%/Lv
+technique	槍兵破壊↑	Spear demolition up
+technique	騎兵機動↑	Cav. mobility up
+technique	弓兵射程距離↑	Bow range up
+technique	衝車製造・兵器性能↑	Rams; siege power up
+technique	兵器性能↑	Siege power up
+technique	投石製造・兵器性能↑	Catapults; siege power up
+technique	出陣・輸送消費兵糧↓	Less food on the march
+technique	傷兵回復速度↑	Faster recovery
+technique	施設依存収入↑	Facility income up
+technique	建築費用↓	Building costs down
+technique	建築費用・増築期間↓	Costs and build time down
+technique	名声依存募兵↑	Fame recruits up
+technique	名声依存金兵糧収入↑	Fame income up
+technique	外交交渉力↑	Negotiation up
+technique	騎兵突撃威力↑	Cav. charge up
+technique	本陣防御力↑	HQ defense up
+technique	名声↑ 名声効果↑	Fame up, fame effect up
+item	赤兎馬	Red Hare
+item	的盧	Hexmark
+item	爪黄飛電	Gray Lightning
+item	絶影	Shadow Runner
+item	白龍	White Dragon
+item	大宛馬	Akhal-Teke
+item	果下馬	Chinese Pony
+item	白馬	White Horse
+item	涼州馬	Liang Horse
+item	四輪車	Wheeled Chair
+item	斬蛇の剣	Sword of Sovereignty
+item	七星宝刀	Seven Star Sword
+item	倚天の剣	Sword of Heaven
+item	青釭の剣	Sword of Light
+item	雌雄一対の剣	Swords of Fate
+item	古錠刀	Gu-ding Blade
+item	神刀	Godblade
+item	百辟刀	Sword of a Hundred Laws
+item	呉鉤	Wugou
+item	鋸歯刀	Sawblade
+item	環首刀	Ringblade
+item	青龍偃月刀	Blue Dragon
+item	三尖刀	War Trident
+item	鳳嘴刀	Firebird Beak
+item	眉尖刀	Naginata
+item	大桿刀	Great Guandao
+item	大刀	Greatsword
+item	蛇矛	Serpent Blade
+item	鉄脊蛇矛	Steel Serpent
+item	金馬槊	Golden Shuo
+item	棗木槊	Jujube Shuo
+item	三丈矛	Ten Meter Spear
+item	方天画戟	Crescent Halberd
+item	双鉄戟	Twin Bladed Halberd
+item	大斧	Greataxe
+item	鉄鞭	Iron Whip
+item	鉄藜骨朶	Iron Porcupine
+item	鉄鎖	Iron Flail
+item	流星鎚	Shooting Star
+item	鉄瓜鎚	Iron Gourd
+item	銅鎚	Bronze Club
+item	梅花袖箭	Sleeve Blossom
+item	袖箭	Sleeve Petal
+item	飛刀	Flying Swords
+item	短戟	Shortspear
+item	手戟	Hand Spear
+item	養由基の弓	Yang's Bow
+item	李広の弓	Li's Bow
+item	東胡飛弓	Donghu Bow
+item	貊弓	Leopard Bow
+item	檀弓	Sandalwood Bow
+item	孫子の兵法書	The Art of War
+item	六韜	Six Secret Teachings
+item	三略	Three Strategies
+item	司馬法	War Minister's Methods
+item	呉子	Wuzi
+item	孫兵法	Strategies of Sun Bin
+item	尉繚子	Wei Liaozi
+item	墨子	Mozi
+item	魏公子兵法	Strategies of Wei
+item	孟徳新書	Mengde's War Manual
+item	兵法二十四篇	24 Chapters of War
+item	韓非子	Han Feizi
+item	管子	Guanzi
+item	商君書	The Book of Lord Shang
+item	晏子春秋	Annals of Master Yan
+item	周書陰符	Zhou Book of Shadows
+item	四民月令	Record of the Classes
+item	塩鉄論	Discourses on Salt and Iron
+item	春秋左氏伝	Zuo Zhuan
+item	史記	Records of the Grand Historian
+item	漢書	Book of Han
+item	戦国策	Warring States Strategy
+item	呂氏春秋	Chronicles of Lushi
+item	呉越春秋	Chronicles of Wu-Yue
+item	列女伝	Lienu Zhuan
+item	淮南子	Huainanzi
+item	老子	Tao Te Ching
+item	荘子	Zhuangzi
+item	論語	Analects
+item	詩経	Classic of Poetry
+item	書経	Book of Documents
+item	易経	I Ching
+item	礼記	Book of Rites
+item	論語集解	Commentary on the Analects
+item	典論	Critiques
+item	博奕論	Treatise on Gambling
+item	時要論	Shi Yao Lun
+item	治論	Treatise on Laws
+item	弁道論	On the Way of Discernment
+item	乾象暦注	Revised Almanac of the Heavens
+item	孝経伝	Treatise on Piety
+item	仇国論	On the Benefits of Enemies
+item	青嚢書	Blue Pouch Book
+item	太平清領道	Taiping Qingling Dao
+item	傷寒雑病論	Shanghan Lun
+item	遁甲天書	Book of Heavenly Evasions
+item	太平要術の書	Way of Peace
+item	山海経	Shanhaijing
+item	西蜀地形図	Map of Western Shu
+item	平蛮指掌図	Map of Nanzhong
+item	袵露	Ceremonial Robe
+item	金耳墜	Gold Earrings
+item	耳墜	Earrings
+item	瑪瑙	Agate
+item	翡翠	Jadeite
+item	真珠	Pearl
+item	羅綺香嚢	Embroidered Incense Pouch
+item	香嚢	Incense Pouch
+item	黄玉	Topaz
+item	碧玉	Jasper
+item	青玉	Sapphire
+item	紅玉	Ruby
+item	麻沸散	Mafei Powder
+item	漆葉青黏散	Lacquer Leaf Powder
+item	亭暦犬血散	Tingli Powder
+item	五石散	Five Minerals Powder
+item	武侯行軍散	Wuhou Field Powder
+item	屠蘇延命散	Tusu Longevity Powder
+item	和氏の璧	He's Jade
+item	白玉環	White Jade Disc
+item	玉龍紋璧	Dragon Disc
+item	玉璧	Jade Disc
+item	龍の方壷	Dragon Vase
+item	金象嵌の壷	Gold-inlay Vase
+item	大克鼎	Da Ke Cauldron
+item	毛公鼎	Mao Gong Cauldron
+item	大盂鼎	Da Yu Cauldron
+item	饕餮紋鼎	Taotie Cauldron
+item	漆塗りの鼎	Lacquered Cauldron
+item	鑞金博山炉	Gilt Boshan Brazier
+item	加彩博山炉	Porcelain Boshan Brazier
+item	青銅博山炉	Bronze Boshan Brazier
+item	父己角	Filial Jue
+item	祖乙尊	Ancestral Zun
+item	服方尊	Fufang Zun
+item	羊尊	Sheep Zun
+item	酒盃	Wine Cup
+item	呂氏鏡	Lu's Mirror
+item	長生鏡	Longevity Mirror
+item	四霊文鏡	Four Spirits Mirror
+item	羽人獣文鏡	Mirror of Legends
+item	龍子鏡	Mirror of Dragons
+item	智君子鑑	Master Zhi's Looking Bowl
+item	獣帯紋鑑	Looking Bowl of Beasts
+item	太玄生符	Talisman of Eternity
+item	老君入山符	Talisman of the Practitioner
+item	五岳真形図	Chart of Five Peaks
+item	三皇内文	Writings of the Three Emperors
+item	鬼帯符	Talisman of Ogres
+item	浮屠経	Book of Buddha
+item	霊宝経	Book of Lingbao
+item	九鼎神丹経	Scripture of the Nine Elixirs
+item	黄帝四経	Yellow Emperor's Four Classics
+item	琴	Qin
+item	瑟	Se
+item	筑	Zhu
+item	士父鐘	Shifu Bells
+item	編鐘	Bianzhong
+item	貂裘	Sableskin Coat
+item	狐裘	Foxskin Coat
+item	羊裘	Sheepskin Coat
+item	白羽扇	White Feather Fan
+item	羽扇	Feather Fan
+item	朝鮮人参	Korean Ginseng
+item	酪乳	Buttermilk
+item	茶	Tea
+item	象鞭	Elephant Whip
+item	毛氈	Sheepskin Rug
+item	神獣の硯	Stone of Beasts
+item	長信宮燈	Flame of the Believer
+item	牛灯	Cowlamp
+item	青釉穀倉罐	Celadon Grain Urn
+item	銅馬車	Bronze Chariot
+item	銅馬	Bronze Horse
+item	漆	Lacquerware
+item	算盤	Abacus
+item	陶器	Pottery
+item	玉璽	Imperial Seal
+item	猛将の美酒	Warrior's Wine
+item	知将の美酒	Strategist's Wine
+item	名将の心得	Great General's Precepts
+item	英雄の心得	Hero's Precepts
+item	100万人の書	Book of a Million
+item	壮健水	Vigor Water
+item	熟練の仙水	Mastery Elixir
+item	伏兵の計略書	Book of Ambush
+item	技巧璧	Disc of Skill
+item	勝利祈願符	Victory Talisman
+item	烏丸馬	Wuhuan Horse
+item	匈奴馬	Xiongnu Horse
+item	巻毛赤兎馬	Curly-Haired Red Hare
+item	赤毛牛	Red Ox
+item	白象	White Elephant
+item	干将の剣	Ganjiang Sword
+item	莫耶の剣	Moye Sword
+item	蚩尤の斧	Chiyou Axe
+item	宝雕弓	Jeweled Bow
+item	藜棒	Spiked Club
+item	飛鎚	Flying Hammer
+item	鉄鎚	Iron Hammers
+item	鷹頂金冠	Golden Eagle Crown
+item	青銅馬首剣	Bronze Horse Sword
+item	鹿形飾り板	Golden Deer Ornament
+item	馬面飾り	Horse Barding
+training	軍規暗唱	Recite Military Code
+training	徒手格闘訓練	Unarmed Combat
+training	得物点検	Weapon Inspection
+training	斥候運用演習	Scouting Drill
+training	兵科特性学習	Unit Type Study
+training	水軍訓練	Naval Training
+training	組打特訓	Grappling Training
+training	狩猟	Hunting
+training	陣形訓練	Formation Drill
+training	墨子研究	Study the Mozi
+training	部隊指揮演習	Unit Command Drill
+training	騎兵指揮演習	Cavalry Command Drill
+training	攻城演習	Siege Drill
+training	奇襲訓練	Ambush Training
+training	孫子研究	Study Sunzi
+training	物資手配	Arrange Supplies
+training	古書筆写	Copy Old Texts
+training	法令暗記	Memorize Laws
+training	書簡整理	Sort Letters
+training	兵站管理	Manage Logistics
+training	農園視察	Inspect Farms
+training	五経研究	Study Five Classics
+training	市場視察	Inspect Markets
+training	政治討論	Political Debate
+training	論語研究	Study the Analects
+training	民情視察	Survey the People
+training	論戦訓練	Debate Training
+training	相場監督	Oversee Prices
+training	城壁普請	Repair Walls
+training	史記通読	Read the Shiji
+state	魏	Wei
+state	・冀州を中心とする国。戦国七雄の１つで、三晋の１つ	State centered on Bing and Ji. One of the Seven Warring States and of the Three Jin
+state	呉	Wu
+state	揚州東部を中心とする国。周・文王の叔父・太白を開祖とする	State in eastern Yang, founded by Taibo, uncle of King Wen of Zhou
+state	蜀	Shu
+state	益州南部を中心とする国。古来より巴蜀は天府の地と呼ばれる	State in southern Yi. Ba-Shu has long been called the Land of Abundance
+state	晋	Jin
+state	華北一体を中心とする超大国。後に韓・魏・趙に三分した	Great power of North China, later split into Han, Wei and Zhao
+state	仲	Zhong
+state	袁術が興したとされる国	State said to have been founded by Yuan Shu
+state	夏	Xia
+state	中国史上最古とされる統一王朝。伝説上の王・禹を開祖とする	China's oldest dynasty, founded by the legendary King Yu
+state	商	Shang
+state	湯王が夏を倒して興した統一王朝。「殷」とも呼ばれる	Dynasty founded by King Tang after toppling Xia. Also called Yin
+state	周	Zhou
+state	武王・姫発が商を倒して興した統一王朝。東西で八百年続いた	Dynasty founded by King Wu (Ji Fa) after toppling Shang. Lasted 800 years
+state	秦	Qin
+state	始皇帝が興した統一王朝。春秋戦国を終らせ、諸制度を統一した	Dynasty founded by the First Emperor. Ended the Warring States and unified China
+state	新	Xin
+state	王莽が漢を簒奪して興した王朝。光武帝・劉秀らに倒された	Dynasty of Wang Mang, who usurped Han. Overthrown by Emperor Guangwu (Liu Xiu)
+state	燕	Yan
+state	幽・冀州を中心とする国。戦国七雄の１つで、召公を開祖とする	State centered on You and Ji. One of the Seven Warring States, founded by Duke Shao
+state	趙	Zhao
+state	并・冀州を中心とする国。戦国七雄の１つで、三晋の１つ	State centered on Bing and Ji. One of the Seven Warring States and of the Three Jin
+state	斉	Qi
+state	青・徐州を中心とする国。戦国七雄の１つで、太公望を開祖とする	State centered on Qing and Xu. One of the Seven Warring States, founded by Jiang Ziya
+state	紀	Ji
+state	青州を中心とする小国。春秋時代に斉に滅ぼされた	Small state in Qing, conquered by Qi in the Spring and Autumn era
+state	魯	Lu
+state	・徐州を中心とする国。周公旦を開祖とし、孔子もこの国の出自	State centered on Yan and Xu, founded by the Duke of Zhou. Home of Confucius
+state	曹	Cao
+state	州北部を中心とする国。周・武王の弟・曹叔振鐸を開祖とする	State in northern Yan, founded by Cao Shu Zhenduo, brother of King Wu
+state	薛	Xue
+state	徐州中部を中心とする小国。戦国四君の一人・孟嘗君が封じられた	Small state in central Xu, fief of Lord Mengchang
+state	徐	Xu
+state	徐州南部を中心とする小国。春秋時代に呉に滅ぼされた	Small state in southern Xu, conquered by Wu in the Spring and Autumn era
+state	宋	Song
+state	豫州を中心とする国。微子啓を開祖とする、商王朝の遺民による国	State in Yu founded by Weizi Qi for the people of Shang
+state	陳	Chen
+state	豫州西部を中心とする国。舜の末裔が建てた国とされる	State in western Yu, said to be founded by descendants of Shun
+state	蘇	Su
+state	司隷を中心とする小国。商朝末期の傾国・妲己はこの国の出自	Small state in Sili. Home of Daji, who ruined the last Shang king
+state	韓	Han
+state	司隷を中心とする国。戦国七雄の１つで、三晋の１つ	State in Sili. One of the Seven Warring States and of the Three Jin
+state	衛	Wei
+state	司隷北部を中心とする国。周・武王の弟・康叔封を開祖とする	State in northern Sili, founded by Kangshu Feng, brother of King Wu
+state	鄭	Zheng
+state	司隷南部を中心とする国。周・宣王の庶弟・姫友を開祖とする	State in southern Sili, founded by Ji You, half-brother of King Xuan
+state	許	Xu
+state	豫州西部を中心とする国。伯夷の末裔が建てた国とされる	State in western Yu, said to be founded by descendants of Boyi
+state	虞	Yu
+state	司隷西部を中心とする国。周・文王の伯父・虞仲雍の末とされる	State in western Sili, said to descend from Yu Zhongyong, uncle of King Wen
+state	梁	Liang
+state	司隷北西部を中心とする小国。春秋時代に秦に滅ぼされた	Small state in northwest Sili, conquered by Qin in the Spring and Autumn era
+state	涼	Liang
+state	涼州を中心とする国。後の五胡十六国時代によく国号とされる	State in Liang. A favorite state name in the later Sixteen Kingdoms era
+state	蔡	Cai
+state	淮南を中心とする小国。周・武王の弟・蔡叔度を開祖とする	Small state in Huainan, founded by Caishu Du, brother of King Wu
+state	唐	Tang
+state	荊州北東部を中心とする小国。堯の末裔が建てた国とされる	Small state in northeast Jing, said to be founded by descendants of Yao
+state	鄧	Deng
+state	荊州北部を中心とする小国。春秋時代に楚に滅ぼされた	Small state in northern Jing, conquered by Chu in the Spring and Autumn era
+state	申	Shen
+state	荊州北部を中心とする小国。伯夷の末裔が建てた国とされる	Small state in northern Jing, said to be founded by descendants of Boyi
+state	随	Sui
+state	荊州北東部を中心とする小国。春秋時代に楚に滅ぼされた	Small state in northeast Jing, conquered by Chu in the Spring and Autumn era
+state	楚	Chu
+state	荊・揚州を中心とする大国。戦国七雄の一つで、後に項羽も号した	Great state of Jing and Yang. One of the Seven Warring States; later Xiang Yu's title
+state	越	Yue
+state	揚州南部を中心とする国。禹の末裔が建てた国とされる	State in southern Yang, said to be founded by descendants of Yu
+state	漢	Han
+state	高祖・劉邦が秦・楚を倒して興した統一王朝。前後で四百年続いた	Dynasty founded by Emperor Gao (Liu Bang) after toppling Qin and Chu. Lasted 400 years
+state	黄巾	Yellow Turbans
+state	張角が結成した反乱軍。頭に黄色の巾を巻いたことに由来する	Rebel army formed by Zhang Jiao, named for the yellow scarves its men wore
+state	山賊	Bandits
+state	山賊の国号です	State name of the bandits
+state	南蛮	Nanman
+state	南蛮の国号です	State name of the Nanman
+state	烏丸	Wuhuan
+state	烏丸の国号です	State name of the Wuhuan
+state	匈奴	Xiongnu
+state	匈奴の国号です	State name of the Xiongnu
+state	山越	Shanyue
+state	山越の国号です	State name of the Shanyue
+state	羌	Qiang
+state	羌の国号です	State name of the Qiang

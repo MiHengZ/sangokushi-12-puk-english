@@ -1,0 +1,13486 @@
+[
+{
+"grp": "special",
+"kanji": "厳白虎父",
+"fam": "厳白",
+"giv": "虎父",
+"kana": "",
+"az": "",
+"ef": "Yan Baihu's",
+"eg": "Father",
+"ea": "",
+"show": "Yan Baihu's Father",
+"note": "family placeholder (probably never shown); my romanization (new)",
+"refs": [
+"T1421"
+]
+},
+{
+"grp": "special",
+"kanji": "呉国の父",
+"fam": "呉国",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Wu Guotai's",
+"eg": "Father",
+"ea": "",
+"show": "Wu Guotai's Father",
+"note": "family placeholder (probably never shown); my romanization (new)",
+"refs": [
+"T1469"
+]
+},
+{
+"grp": "special",
+"kanji": "呉国太",
+"fam": "呉",
+"giv": "国太",
+"kana": "",
+"az": "",
+"ef": "Wu",
+"eg": "Guotai",
+"ea": "",
+"show": "Wu Guotai",
+"note": "RTK8R; I had Lady Wu",
+"refs": [
+"T1472"
+]
+},
+{
+"grp": "special",
+"kanji": "阿会喃",
+"fam": "阿会",
+"giv": "喃",
+"kana": "ｱｶｲﾅﾝ",
+"az": "",
+"ef": "Ahui",
+"eg": "Nan",
+"ea": "",
+"show": "Ahui Nan",
+"note": "RTK8R",
+"refs": [
+"M394",
+"T0"
+]
+},
+{
+"grp": "special",
+"kanji": "天地志狼",
+"fam": "天地",
+"giv": "志狼",
+"kana": "ｱﾏﾁｼﾛｳ",
+"az": "",
+"ef": "Amachi",
+"eg": "Shiro",
+"ea": "",
+"show": "Amachi Shiro",
+"note": "Not in RTK8R; my romanization. Ryuroden protagonist (Japanese)",
+"refs": [
+"T1298"
+]
+},
+{
+"grp": "special",
+"kanji": "嬴政",
+"fam": "嬴",
+"giv": "政",
+"kana": "ｴｲｾｲ",
+"az": "",
+"ef": "Ying",
+"eg": "Zheng",
+"ea": "",
+"show": "Ying Zheng",
+"note": "RTK8R",
+"refs": [
+"M547",
+"T1159"
+]
+},
+{
+"grp": "special",
+"kanji": "郭氏",
+"fam": "郭",
+"giv": "氏",
+"kana": "ｶｸｼ",
+"az": "",
+"ef": "Guo",
+"eg": "Nuwang",
+"ea": "",
+"show": "Guo Nuwang",
+"note": "RTK8R (as 郭女王)",
+"refs": [
+"M391",
+"T802"
+]
+},
+{
+"grp": "special",
+"kanji": "夏侯氏",
+"fam": "夏侯",
+"giv": "氏",
+"kana": "ｶｺｳｼ",
+"az": "",
+"ef": "Xiahoushi",
+"eg": "",
+"ea": "",
+"show": "Xiahoushi",
+"note": "RTK8R; I had Xiahou Ji",
+"refs": [
+"M260",
+"T803"
+]
+},
+{
+"grp": "special",
+"kanji": "何氏",
+"fam": "何",
+"giv": "氏",
+"kana": "ｶｼ",
+"az": "",
+"ef": "Heshi",
+"eg": "",
+"ea": "",
+"show": "Heshi",
+"note": "RTK8R; I had Empress He",
+"refs": [
+"M187",
+"T805"
+]
+},
+{
+"grp": "special",
+"kanji": "軻比能",
+"fam": "軻",
+"giv": "比能",
+"kana": "ｶﾋﾉｳ",
+"az": "",
+"ef": "Kebineng",
+"eg": "",
+"ea": "",
+"show": "Kebineng",
+"note": "my romanization (new)",
+"refs": [
+"T523"
+]
+},
+{
+"grp": "special",
+"kanji": "花鬘",
+"fam": "花",
+"giv": "鬘",
+"kana": "ｶﾏﾝ",
+"az": "",
+"ef": "Hua",
+"eg": "Man",
+"ea": "",
+"show": "Hua Man",
+"note": "RTK8R",
+"refs": [
+"M592",
+"T830"
+]
+},
+{
+"grp": "special",
+"kanji": "甘氏",
+"fam": "甘",
+"giv": "氏",
+"kana": "ｶﾝｼ",
+"az": "",
+"ef": "Ganshi",
+"eg": "",
+"ea": "",
+"show": "Ganshi",
+"note": "RTK8R; I had Lady Gan",
+"refs": [
+"M188",
+"T807"
+]
+},
+{
+"grp": "special",
+"kanji": "俄何焼戈",
+"fam": "俄何",
+"giv": "焼戈",
+"kana": "ｶﾞｶｼｮｳｶ",
+"az": "",
+"ef": "Ehe",
+"eg": "Shaoge",
+"ea": "",
+"show": "Ehe Shaoge",
+"note": "RTK8R",
+"refs": [
+"T522"
+]
+},
+{
+"grp": "special",
+"kanji": "雅丹",
+"fam": "雅",
+"giv": "丹",
+"kana": "ｶﾞﾀﾝ",
+"az": "",
+"ef": "Ya",
+"eg": "Dan",
+"ea": "",
+"show": "Ya Dan",
+"note": "RTK8R",
+"refs": [
+"T546"
+]
+},
+{
+"grp": "special",
+"kanji": "丘力居",
+"fam": "丘",
+"giv": "力居",
+"kana": "ｷｭｳﾘｷｷｮ",
+"az": "",
+"ef": "Qiu",
+"eg": "Liju",
+"ea": "",
+"show": "Qiu Liju",
+"note": "RTK8R",
+"refs": [
+"T524"
+]
+},
+{
+"grp": "special",
+"kanji": "媯覽",
+"fam": "□",
+"giv": "覽",
+"kana": "ｷﾗﾝ",
+"az": "",
+"ef": "Gui",
+"eg": "Lan",
+"ea": "",
+"show": "Gui Lan",
+"note": "RTK8R; I had □ Lan",
+"refs": [
+"M265",
+"T446"
+]
+},
+{
+"grp": "special",
+"kanji": "金環三結",
+"fam": "金環",
+"giv": "三結",
+"kana": "ｷﾝｶﾝｻﾝｹﾂ",
+"az": "",
+"ef": "Jinhuan",
+"eg": "Sanjie",
+"ea": "",
+"show": "Jinhuan Sanjie",
+"note": "RTK8R",
+"refs": [
+"M398",
+"T105"
+]
+},
+{
+"grp": "special",
+"kanji": "献帝",
+"fam": "献",
+"giv": "帝",
+"kana": "ｹﾝﾃｲ",
+"az": "",
+"ef": "Emperor Xian",
+"eg": "",
+"ea": "",
+"show": "Emperor Xian",
+"note": "RTK8R",
+"refs": [
+"T1304"
+]
+},
+{
+"grp": "special",
+"kanji": "項籍",
+"fam": "項",
+"giv": "籍",
+"kana": "ｺｳｾｷ",
+"az": "羽",
+"ef": "Xiang",
+"eg": "Ji",
+"ea": "Yu",
+"show": "Xiang Ji",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M545",
+"T1157"
+]
+},
+{
+"grp": "special",
+"kanji": "胡車児",
+"fam": "胡",
+"giv": "車児",
+"kana": "ｺｼｬｼﾞ",
+"az": "",
+"ef": "Hu",
+"eg": "Che'er",
+"ea": "",
+"show": "Hu Che'er",
+"note": "Usual spelling, not RTK8R",
+"refs": [
+"M74",
+"T141"
+]
+},
+{
+"grp": "special",
+"kanji": "兀突骨",
+"fam": "兀",
+"giv": "突骨",
+"kana": "ｺﾞﾂﾄﾂｺﾂ",
+"az": "",
+"ef": "Wu",
+"eg": "Tugu",
+"ea": "",
+"show": "Wu Tugu",
+"note": "RTK8R",
+"refs": [
+"M400",
+"T143"
+]
+},
+{
+"grp": "special",
+"kanji": "蔡氏",
+"fam": "蔡",
+"giv": "氏",
+"kana": "ｻｲｼ",
+"az": "",
+"ef": "Caishi",
+"eg": "",
+"ea": "",
+"show": "Caishi",
+"note": "RTK8R; I had Lady Cai",
+"refs": [
+"M306",
+"T810"
+]
+},
+{
+"grp": "special",
+"kanji": "沙摩柯",
+"fam": "沙",
+"giv": "摩柯",
+"kana": "ｼｬﾏｶ",
+"az": "",
+"ef": "Sha",
+"eg": "Moke",
+"ea": "",
+"show": "Sha Moke",
+"note": "RTK8R",
+"refs": [
+"M361",
+"T158"
+]
+},
+{
+"grp": "special",
+"kanji": "甄氏",
+"fam": "甄",
+"giv": "氏",
+"kana": "ｼﾝｼ",
+"az": "",
+"ef": "Zhenshi",
+"eg": "",
+"ea": "",
+"show": "Zhenshi",
+"note": "RTK8R; I had Zhen Ji",
+"refs": [
+"M237",
+"T814"
+]
+},
+{
+"grp": "special",
+"kanji": "徐氏",
+"fam": "徐",
+"giv": "氏",
+"kana": "ｼﾞｮｼ",
+"az": "",
+"ef": "Xushi",
+"eg": "",
+"ea": "",
+"show": "Xushi",
+"note": "RTK8R; I had Lady Xu",
+"refs": [
+"M261",
+"T812"
+]
+},
+{
+"grp": "special",
+"kanji": "鄒氏",
+"fam": "鄒",
+"giv": "氏",
+"kana": "ｽｳｼ",
+"az": "",
+"ef": "Zoushi",
+"eg": "",
+"ea": "",
+"show": "Zoushi",
+"note": "RTK8R; I had Lady Zou",
+"refs": [
+"M190",
+"T815"
+]
+},
+{
+"grp": "special",
+"kanji": "孫氏",
+"fam": "孫",
+"giv": "氏",
+"kana": "ｿﾝｼ",
+"az": "",
+"ef": "Sunshi",
+"eg": "",
+"ea": "",
+"show": "Sunshi",
+"note": "RTK8R; I had Lady Sun",
+"refs": [
+"M393",
+"T817"
+]
+},
+{
+"grp": "special",
+"kanji": "帯来洞主",
+"fam": "帯来",
+"giv": "洞主",
+"kana": "ﾀｲﾗｲﾄﾞｳｼｭ",
+"az": "",
+"ef": "Dailai",
+"eg": "Dongzhu",
+"ea": "",
+"show": "Dailai Dongzhu",
+"note": "RTK8R",
+"refs": [
+"M403",
+"T246"
+]
+},
+{
+"grp": "special",
+"kanji": "朶思大王",
+"fam": "朶思",
+"giv": "大王",
+"kana": "ﾀﾞｼﾀﾞｲｵｳ",
+"az": "",
+"ef": "Duosi",
+"eg": "Dawang",
+"ea": "",
+"show": "Duosi Dawang",
+"note": "RTK8R; I had King Duosi",
+"refs": [
+"M404",
+"T248"
+]
+},
+{
+"grp": "special",
+"kanji": "張氏",
+"fam": "張",
+"giv": "氏",
+"kana": "ﾁｮｳｼ",
+"az": "",
+"ef": "Zhangshi",
+"eg": "",
+"ea": "",
+"show": "Zhangshi",
+"note": "RTK8R; I had Empress Zhang",
+"refs": [
+"M262",
+"T822"
+]
+},
+{
+"grp": "special",
+"kanji": "董荼那",
+"fam": "董",
+"giv": "荼那",
+"kana": "ﾄｳﾄﾅ",
+"az": "",
+"ef": "Dong",
+"eg": "Tuna",
+"ea": "",
+"show": "Dong Tuna",
+"note": "RTK8R",
+"refs": [
+"M405",
+"T319"
+]
+},
+{
+"grp": "special",
+"kanji": "蹋頓",
+"fam": "蹋",
+"giv": "頓",
+"kana": "ﾄｳﾄﾝ",
+"az": "",
+"ef": "Ta",
+"eg": "Dun",
+"ea": "",
+"show": "Ta Dun",
+"note": "RTK8R",
+"refs": [
+"T530"
+]
+},
+{
+"grp": "special",
+"kanji": "樊氏",
+"fam": "樊",
+"giv": "氏",
+"kana": "ﾊﾝｼ",
+"az": "",
+"ef": "Fanshi",
+"eg": "",
+"ea": "",
+"show": "Fanshi",
+"note": "RTK8R; I had Lady Fan",
+"refs": [
+"M339",
+"T825"
+]
+},
+{
+"grp": "special",
+"kanji": "糜氏",
+"fam": "糜",
+"giv": "氏",
+"kana": "ﾋﾞｼ",
+"az": "",
+"ef": "Mishi",
+"eg": "",
+"ea": "",
+"show": "Mishi",
+"note": "RTK8R; I had Lady Mi",
+"refs": [
+"M212",
+"T826"
+]
+},
+{
+"grp": "special",
+"kanji": "傅士仁",
+"fam": "傅士",
+"giv": "仁",
+"kana": "ﾌｼｼﾞﾝ",
+"az": "君義",
+"ef": "Fu",
+"eg": "Shiren",
+"ea": "Junyi",
+"show": "Fu Shiren",
+"note": "Usual spelling, not RTK8R; courtesy name is my pinyin",
+"refs": [
+"M370",
+"T349"
+]
+},
+{
+"grp": "special",
+"kanji": "卞氏",
+"fam": "卞",
+"giv": "氏",
+"kana": "ﾍﾞﾝｼ",
+"az": "",
+"ef": "Bianshi",
+"eg": "",
+"ea": "",
+"show": "Bianshi",
+"note": "RTK8R; I had Lady Bian",
+"refs": [
+"M193",
+"T827"
+]
+},
+{
+"grp": "special",
+"kanji": "歩度根",
+"fam": "歩",
+"giv": "度根",
+"kana": "ﾎﾄﾞｺﾝ",
+"az": "",
+"ef": "Bu",
+"eg": "Dugen",
+"ea": "",
+"show": "Bu Dugen",
+"note": "RTK8R",
+"refs": [
+"T532"
+]
+},
+{
+"grp": "special",
+"kanji": "忙牙長",
+"fam": "忙",
+"giv": "牙長",
+"kana": "ﾎﾞｳｶﾞﾁｮｳ",
+"az": "",
+"ef": "Mang",
+"eg": "Yachang",
+"ea": "",
+"show": "Mang Yachang",
+"note": "RTK8R",
+"refs": [
+"M406",
+"T357"
+]
+},
+{
+"grp": "special",
+"kanji": "木鹿大王",
+"fam": "木鹿",
+"giv": "大王",
+"kana": "ﾎﾞｸﾛｸﾀﾞｲｵｳ",
+"az": "",
+"ef": "Mulu",
+"eg": "Dawang",
+"ea": "",
+"show": "Mulu Dawang",
+"note": "RTK8R; I had King Mulu",
+"refs": [
+"M407",
+"T365"
+]
+},
+{
+"grp": "special",
+"kanji": "劉氏",
+"fam": "劉",
+"giv": "氏",
+"kana": "ﾘｭｳｼ",
+"az": "",
+"ef": "Liushi",
+"eg": "",
+"ea": "",
+"show": "Liushi",
+"note": "RTK8R; I had Lady Liu",
+"refs": [
+"M194",
+"T829"
+]
+},
+{
+"grp": "special",
+"kanji": "霊帝",
+"fam": "霊",
+"giv": "帝",
+"kana": "ﾚｲﾃｲ",
+"az": "",
+"ef": "Emperor Ling",
+"eg": "",
+"ea": "",
+"show": "Emperor Ling",
+"note": "RTK8R",
+"refs": [
+"T1302"
+]
+},
+{
+"grp": "officer",
+"kanji": "橋玄",
+"fam": "橋",
+"giv": "玄",
+"kana": "",
+"az": "",
+"ef": "Qiao",
+"eg": "Xuan",
+"ea": "",
+"show": "Qiao Xuan",
+"note": "Not in RTK8R; my romanization (new)",
+"refs": [
+"T1471"
+]
+},
+{
+"grp": "officer",
+"kanji": "何真",
+"fam": "何",
+"giv": "真",
+"kana": "",
+"az": "",
+"ef": "He",
+"eg": "Zhen",
+"ea": "",
+"show": "He Zhen",
+"note": "Not in RTK8R; my romanization (new)",
+"refs": [
+"T1473"
+]
+},
+{
+"grp": "officer",
+"kanji": "項超",
+"fam": "項",
+"giv": "超",
+"kana": "",
+"az": "",
+"ef": "Xiang",
+"eg": "Chao",
+"ea": "",
+"show": "Xiang Chao",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T1474"
+]
+},
+{
+"grp": "officer",
+"kanji": "田嬰",
+"fam": "田",
+"giv": "嬰",
+"kana": "",
+"az": "",
+"ef": "Tian",
+"eg": "Ying",
+"ea": "",
+"show": "Tian Ying",
+"note": "Not in RTK8R; my romanization (new)",
+"refs": [
+"T1475"
+]
+},
+{
+"grp": "officer",
+"kanji": "伊籍",
+"fam": "伊",
+"giv": "籍",
+"kana": "ｲｾｷ",
+"az": "機伯",
+"ef": "Yi",
+"eg": "Ji",
+"ea": "Jibo",
+"show": "Yi Ji",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M208",
+"T1"
+]
+},
+{
+"grp": "officer",
+"kanji": "尹賞",
+"fam": "尹",
+"giv": "賞",
+"kana": "ｲﾝｼｮｳ",
+"az": "",
+"ef": "Yin",
+"eg": "Shang",
+"ea": "",
+"show": "Yin Shang",
+"note": "RTK8R",
+"refs": [
+"M459",
+"T2"
+]
+},
+{
+"grp": "officer",
+"kanji": "尹黙",
+"fam": "尹",
+"giv": "黙",
+"kana": "ｲﾝﾓｸ",
+"az": "思潜",
+"ef": "Yin",
+"eg": "Mo",
+"ea": "Siqian",
+"show": "Yin Mo",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M430",
+"T3"
+]
+},
+{
+"grp": "officer",
+"kanji": "于禁",
+"fam": "于",
+"giv": "禁",
+"kana": "ｳｷﾝ",
+"az": "文則",
+"ef": "Yu",
+"eg": "Jin",
+"ea": "Wenze",
+"show": "Yu Jin",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M11",
+"T4"
+]
+},
+{
+"grp": "officer",
+"kanji": "衛瓘",
+"fam": "衛",
+"giv": "瓘",
+"kana": "ｴｲｶﾝ",
+"az": "伯玉",
+"ef": "Wei",
+"eg": "Guan",
+"ea": "Boyu",
+"show": "Wei Guan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M470",
+"T5"
+]
+},
+{
+"grp": "officer",
+"kanji": "英布",
+"fam": "英",
+"giv": "布",
+"kana": "ｴｲﾌ",
+"az": "",
+"ef": "Ying",
+"eg": "Bu",
+"ea": "",
+"show": "Ying Bu",
+"note": "RTK8R",
+"refs": [
+"M538",
+"T1150"
+]
+},
+{
+"grp": "officer",
+"kanji": "越吉",
+"fam": "越",
+"giv": "吉",
+"kana": "ｴﾂｷﾂ",
+"az": "",
+"ef": "Yue",
+"eg": "Ji",
+"ea": "",
+"show": "Yue Ji",
+"note": "RTK8R (new)",
+"refs": [
+"T545"
+]
+},
+{
+"grp": "officer",
+"kanji": "袁胤",
+"fam": "袁",
+"giv": "胤",
+"kana": "ｴﾝｲﾝ",
+"az": "",
+"ef": "Yuan",
+"eg": "Yin",
+"ea": "",
+"show": "Yuan Yin",
+"note": "RTK8R",
+"refs": [
+"M12",
+"T6"
+]
+},
+{
+"grp": "officer",
+"kanji": "閻宇",
+"fam": "閻",
+"giv": "宇",
+"kana": "ｴﾝｳ",
+"az": "文平",
+"ef": "Yan",
+"eg": "Yu",
+"ea": "Wenping",
+"show": "Yan Yu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"T500"
+]
+},
+{
+"grp": "officer",
+"kanji": "袁煕",
+"fam": "袁",
+"giv": "煕",
+"kana": "ｴﾝｷ",
+"az": "顕奕",
+"ef": "Yuan",
+"eg": "Xi",
+"ea": "Xianyi",
+"show": "Yuan Xi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M222",
+"T7"
+]
+},
+{
+"grp": "officer",
+"kanji": "閻行",
+"fam": "閻",
+"giv": "行",
+"kana": "ｴﾝｺｳ",
+"az": "彦明",
+"ef": "Yan",
+"eg": "Xing",
+"ea": "Yanming",
+"show": "Yan Xing",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M13",
+"T8"
+]
+},
+{
+"grp": "officer",
+"kanji": "袁紹",
+"fam": "袁",
+"giv": "紹",
+"kana": "ｴﾝｼｮｳ",
+"az": "本初",
+"ef": "Yuan",
+"eg": "Shao",
+"ea": "Benchu",
+"show": "Yuan Shao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M15",
+"M204",
+"T12"
+]
+},
+{
+"grp": "officer",
+"kanji": "閻象",
+"fam": "閻",
+"giv": "象",
+"kana": "ｴﾝｼｮｳ",
+"az": "",
+"ef": "Yan",
+"eg": "Xiang",
+"ea": "",
+"show": "Yan Xiang",
+"note": "RTK8R",
+"refs": [
+"M16",
+"T13"
+]
+},
+{
+"grp": "officer",
+"kanji": "袁尚",
+"fam": "袁",
+"giv": "尚",
+"kana": "ｴﾝｼｮｳ",
+"az": "顕甫",
+"ef": "Yuan",
+"eg": "Shang",
+"ea": "Xianfu",
+"show": "Yuan Shang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M223",
+"T11"
+]
+},
+{
+"grp": "officer",
+"kanji": "閻柔",
+"fam": "閻",
+"giv": "柔",
+"kana": "ｴﾝｼﾞｭｳ",
+"az": "",
+"ef": "Yan",
+"eg": "Rou",
+"ea": "",
+"show": "Yan Rou",
+"note": "RTK8R",
+"refs": [
+"M483",
+"T9"
+]
+},
+{
+"grp": "officer",
+"kanji": "袁術",
+"fam": "袁",
+"giv": "術",
+"kana": "ｴﾝｼﾞｭﾂ",
+"az": "公路",
+"ef": "Yuan",
+"eg": "Shu",
+"ea": "Gonglu",
+"show": "Yuan Shu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M14",
+"T10"
+]
+},
+{
+"grp": "officer",
+"kanji": "袁譚",
+"fam": "袁",
+"giv": "譚",
+"kana": "ｴﾝﾀﾝ",
+"az": "顕思",
+"ef": "Yuan",
+"eg": "Tan",
+"ea": "Xiansi",
+"show": "Yuan Tan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M224",
+"T14"
+]
+},
+{
+"grp": "officer",
+"kanji": "閻圃",
+"fam": "閻",
+"giv": "圃",
+"kana": "ｴﾝﾎ",
+"az": "",
+"ef": "Yan",
+"eg": "Pu",
+"ea": "",
+"show": "Yan Pu",
+"note": "RTK8R",
+"refs": [
+"M279",
+"T15"
+]
+},
+{
+"grp": "officer",
+"kanji": "王威",
+"fam": "王",
+"giv": "威",
+"kana": "ｵｳｲ",
+"az": "",
+"ef": "Wang",
+"eg": "Wei",
+"ea": "",
+"show": "Wang Wei",
+"note": "RTK8R",
+"refs": [
+"M285",
+"T16"
+]
+},
+{
+"grp": "officer",
+"kanji": "王異",
+"fam": "王",
+"giv": "異",
+"kana": "ｵｳｲ",
+"az": "",
+"ef": "Wang",
+"eg": "Yi",
+"ea": "",
+"show": "Wang Yi",
+"note": "RTK8R",
+"refs": [
+"M496",
+"T800"
+]
+},
+{
+"grp": "officer",
+"kanji": "王允",
+"fam": "王",
+"giv": "允",
+"kana": "ｵｳｲﾝ",
+"az": "子師",
+"ef": "Wang",
+"eg": "Yun",
+"ea": "Zishi",
+"show": "Wang Yun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M17",
+"T17"
+]
+},
+{
+"grp": "officer",
+"kanji": "王基",
+"fam": "王",
+"giv": "基",
+"kana": "ｵｳｷ",
+"az": "伯輿",
+"ef": "Wang",
+"eg": "Ji",
+"ea": "Boyu",
+"show": "Wang Ji",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M498",
+"T448"
+]
+},
+{
+"grp": "officer",
+"kanji": "王経",
+"fam": "王",
+"giv": "経",
+"kana": "ｵｳｹｲ",
+"az": "彦緯",
+"ef": "Wang",
+"eg": "Jing",
+"ea": "Yanwei",
+"show": "Wang Jing",
+"note": "RTK8R (new)",
+"refs": [
+"T501"
+]
+},
+{
+"grp": "officer",
+"kanji": "王元姫",
+"fam": "王",
+"giv": "元姫",
+"kana": "ｵｳｹﾞﾝｷ",
+"az": "",
+"ef": "Wang",
+"eg": "Yuanji",
+"ea": "",
+"show": "Wang Yuanji",
+"note": "RTK8R",
+"refs": [
+"M9",
+"T801"
+]
+},
+{
+"grp": "officer",
+"kanji": "王伉",
+"fam": "王",
+"giv": "伉",
+"kana": "ｵｳｺｳ",
+"az": "",
+"ef": "Wang",
+"eg": "Kang",
+"ea": "",
+"show": "Wang Kang",
+"note": "RTK8R",
+"refs": [
+"M395",
+"T18"
+]
+},
+{
+"grp": "officer",
+"kanji": "王渾",
+"fam": "王",
+"giv": "渾",
+"kana": "ｵｳｺﾝ",
+"az": "玄沖",
+"ef": "Wang",
+"eg": "Hun",
+"ea": "Xuanchong",
+"show": "Wang Hun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"T502"
+]
+},
+{
+"grp": "officer",
+"kanji": "王粲",
+"fam": "王",
+"giv": "粲",
+"kana": "ｵｳｻﾝ",
+"az": "仲宣",
+"ef": "Wang",
+"eg": "Can",
+"ea": "Zhongxuan",
+"show": "Wang Can",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M18",
+"T19"
+]
+},
+{
+"grp": "officer",
+"kanji": "王脩",
+"fam": "王",
+"giv": "脩",
+"kana": "ｵｳｼｭｳ",
+"az": "叔治",
+"ef": "Wang",
+"eg": "Xiu",
+"ea": "Shuzhi",
+"show": "Wang Xiu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M19",
+"T20"
+]
+},
+{
+"grp": "officer",
+"kanji": "王粛",
+"fam": "王",
+"giv": "粛",
+"kana": "ｵｳｼｭｸ",
+"az": "子雍",
+"ef": "Wang",
+"eg": "Su",
+"ea": "Ziyong",
+"show": "Wang Su",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M443",
+"T21"
+]
+},
+{
+"grp": "officer",
+"kanji": "王濬",
+"fam": "王",
+"giv": "濬",
+"kana": "ｵｳｼｭﾝ",
+"az": "士治",
+"ef": "Wang",
+"eg": "Jun",
+"ea": "Shizhi",
+"show": "Wang Jun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M471",
+"T22"
+]
+},
+{
+"grp": "officer",
+"kanji": "王祥",
+"fam": "王",
+"giv": "祥",
+"kana": "ｵｳｼｮｳ",
+"az": "休徴",
+"ef": "Wang",
+"eg": "Xiang",
+"ea": "Xiuzheng",
+"show": "Wang Xiang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M499",
+"T449"
+]
+},
+{
+"grp": "officer",
+"kanji": "区星",
+"fam": "区",
+"giv": "星",
+"kana": "ｵｳｾｲ",
+"az": "",
+"ef": "Ou",
+"eg": "Xing",
+"ea": "",
+"show": "Ou Xing",
+"note": "RTK8R",
+"refs": [
+"T520"
+]
+},
+{
+"grp": "officer",
+"kanji": "王翦",
+"fam": "王",
+"giv": "翦",
+"kana": "ｵｳｾﾝ",
+"az": "",
+"ef": "Wang",
+"eg": "Jian",
+"ea": "",
+"show": "Wang Jian",
+"note": "RTK8R",
+"refs": [
+"M585",
+"T1230"
+]
+},
+{
+"grp": "officer",
+"kanji": "王双",
+"fam": "王",
+"giv": "双",
+"kana": "ｵｳｿｳ",
+"az": "子全",
+"ef": "Wang",
+"eg": "Shuang",
+"ea": "Ziquan",
+"show": "Wang Shuang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M431",
+"T23"
+]
+},
+{
+"grp": "officer",
+"kanji": "王昶",
+"fam": "王",
+"giv": "昶",
+"kana": "ｵｳﾁｮｳ",
+"az": "文舒",
+"ef": "Wang",
+"eg": "Chang",
+"ea": "Wenshu",
+"show": "Wang Chang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M444",
+"T24"
+]
+},
+{
+"grp": "officer",
+"kanji": "王惇",
+"fam": "王",
+"giv": "惇",
+"kana": "ｵｳﾄﾝ",
+"az": "",
+"ef": "Wang",
+"eg": "Dun",
+"ea": "",
+"show": "Wang Dun",
+"note": "RTK8R",
+"refs": [
+"M500",
+"T450"
+]
+},
+{
+"grp": "officer",
+"kanji": "王平",
+"fam": "王",
+"giv": "平",
+"kana": "ｵｳﾍｲ",
+"az": "子均",
+"ef": "Wang",
+"eg": "Ping",
+"ea": "Zijun",
+"show": "Wang Ping",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M413",
+"T25"
+]
+},
+{
+"grp": "officer",
+"kanji": "王甫",
+"fam": "王",
+"giv": "甫",
+"kana": "ｵｳﾎ",
+"az": "国山",
+"ef": "Wang",
+"eg": "Fu",
+"ea": "Guoshan",
+"show": "Wang Fu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M358",
+"T26"
+]
+},
+{
+"grp": "officer",
+"kanji": "王門",
+"fam": "王",
+"giv": "門",
+"kana": "ｵｳﾓﾝ",
+"az": "",
+"ef": "Wang",
+"eg": "Men",
+"ea": "",
+"show": "Wang Men",
+"note": "RTK8R",
+"refs": [
+"M20",
+"T27"
+]
+},
+{
+"grp": "officer",
+"kanji": "王淩",
+"fam": "王",
+"giv": "淩",
+"kana": "ｵｳﾘｮｳ",
+"az": "彦雲",
+"ef": "Wang",
+"eg": "Ling",
+"ea": "Yanyun",
+"show": "Wang Ling",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M21",
+"T28"
+]
+},
+{
+"grp": "officer",
+"kanji": "王累",
+"fam": "王",
+"giv": "累",
+"kana": "ｵｳﾙｲ",
+"az": "",
+"ef": "Wang",
+"eg": "Lei",
+"ea": "",
+"show": "Wang Lei",
+"note": "RTK8R",
+"refs": [
+"M340",
+"T29"
+]
+},
+{
+"grp": "officer",
+"kanji": "王朗",
+"fam": "王",
+"giv": "朗",
+"kana": "ｵｳﾛｳ",
+"az": "景興",
+"ef": "Wang",
+"eg": "Lang",
+"ea": "Jingxing",
+"show": "Wang Lang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M22",
+"T30"
+]
+},
+{
+"grp": "officer",
+"kanji": "於夫羅",
+"fam": "於",
+"giv": "夫羅",
+"kana": "ｵﾌﾗ",
+"az": "",
+"ef": "Yu",
+"eg": "Fuluo",
+"ea": "",
+"show": "Yu Fuluo",
+"note": "RTK8R (new)",
+"refs": [
+"T521"
+]
+},
+{
+"grp": "officer",
+"kanji": "温恢",
+"fam": "温",
+"giv": "恢",
+"kana": "ｵﾝｶｲ",
+"az": "曼基",
+"ef": "Wen",
+"eg": "Hui",
+"ea": "Manji",
+"show": "Wen Hui",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M359",
+"T31"
+]
+},
+{
+"grp": "officer",
+"kanji": "何晏",
+"fam": "何",
+"giv": "晏",
+"kana": "ｶｱﾝ",
+"az": "平叔",
+"ef": "He",
+"eg": "Yan",
+"ea": "Pingshu",
+"show": "He Yan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M445",
+"T32"
+]
+},
+{
+"grp": "officer",
+"kanji": "蒯越",
+"fam": "蒯",
+"giv": "越",
+"kana": "ｶｲｴﾂ",
+"az": "異度",
+"ef": "Kuai",
+"eg": "Yue",
+"ea": "Yidu",
+"show": "Kuai Yue",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M286",
+"T33"
+]
+},
+{
+"grp": "officer",
+"kanji": "蒯良",
+"fam": "蒯",
+"giv": "良",
+"kana": "ｶｲﾘｮｳ",
+"az": "子柔",
+"ef": "Kuai",
+"eg": "Liang",
+"ea": "Zirou",
+"show": "Kuai Liang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M287",
+"T34"
+]
+},
+{
+"grp": "officer",
+"kanji": "賈華",
+"fam": "賈",
+"giv": "華",
+"kana": "ｶｶ",
+"az": "",
+"ef": "Jia",
+"eg": "Hua",
+"ea": "",
+"show": "Jia Hua",
+"note": "RTK8R",
+"refs": [
+"M238",
+"T35"
+]
+},
+{
+"grp": "officer",
+"kanji": "華覈",
+"fam": "華",
+"giv": "覈",
+"kana": "ｶｶｸ",
+"az": "永先",
+"ef": "Hua",
+"eg": "He",
+"ea": "Yongxian",
+"show": "Hua He",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"T514"
+]
+},
+{
+"grp": "officer",
+"kanji": "賈逵",
+"fam": "賈",
+"giv": "逵",
+"kana": "ｶｷ",
+"az": "梁道",
+"ef": "Jia",
+"eg": "Kui",
+"ea": "Liangdao",
+"show": "Jia Kui",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M414",
+"T36"
+]
+},
+{
+"grp": "officer",
+"kanji": "華歆",
+"fam": "華",
+"giv": "歆",
+"kana": "ｶｷﾝ",
+"az": "子魚",
+"ef": "Hua",
+"eg": "Xin",
+"ea": "Ziyu",
+"show": "Hua Xin",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M24",
+"T38"
+]
+},
+{
+"grp": "officer",
+"kanji": "何儀",
+"fam": "何",
+"giv": "儀",
+"kana": "ｶｷﾞ",
+"az": "",
+"ef": "He",
+"eg": "Yi",
+"ea": "",
+"show": "He Yi",
+"note": "RTK8R",
+"refs": [
+"M23",
+"T37"
+]
+},
+{
+"grp": "officer",
+"kanji": "賈詡",
+"fam": "賈",
+"giv": "詡",
+"kana": "ｶｸ",
+"az": "文和",
+"ef": "Jia",
+"eg": "Xu",
+"ea": "Wenhe",
+"show": "Jia Xu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M25",
+"T39"
+]
+},
+{
+"grp": "officer",
+"kanji": "郭奕",
+"fam": "郭",
+"giv": "奕",
+"kana": "ｶｸｴｷ",
+"az": "伯益",
+"ef": "Guo",
+"eg": "Yi",
+"ea": "Boyi",
+"show": "Guo Yi",
+"note": "RTK8R (new)",
+"refs": [
+"T503"
+]
+},
+{
+"grp": "officer",
+"kanji": "郭嘉",
+"fam": "郭",
+"giv": "嘉",
+"kana": "ｶｸｶ",
+"az": "奉孝",
+"ef": "Guo",
+"eg": "Jia",
+"ea": "Fengxiao",
+"show": "Guo Jia",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M26",
+"T40"
+]
+},
+{
+"grp": "officer",
+"kanji": "郭隗",
+"fam": "郭",
+"giv": "隗",
+"kana": "ｶｸｶｲ",
+"az": "",
+"ef": "Guo",
+"eg": "Kui",
+"ea": "",
+"show": "Guo Kui",
+"note": "Usual spelling, not RTK8R",
+"refs": [
+"M574",
+"T1186"
+]
+},
+{
+"grp": "officer",
+"kanji": "霍去病",
+"fam": "霍",
+"giv": "去病",
+"kana": "ｶｸｷｮﾍｲ",
+"az": "",
+"ef": "Huo",
+"eg": "Qubing",
+"ea": "",
+"show": "Huo Qubing",
+"note": "RTK8R",
+"refs": [
+"M550",
+"T1162"
+]
+},
+{
+"grp": "officer",
+"kanji": "郭汜",
+"fam": "郭",
+"giv": "汜",
+"kana": "ｶｸｼ",
+"az": "",
+"ef": "Guo",
+"eg": "Si",
+"ea": "",
+"show": "Guo Si",
+"note": "RTK8R",
+"refs": [
+"M27",
+"T42"
+]
+},
+{
+"grp": "officer",
+"kanji": "霍峻",
+"fam": "霍",
+"giv": "峻",
+"kana": "ｶｸｼｭﾝ",
+"az": "仲邈",
+"ef": "Huo",
+"eg": "Jun",
+"ea": "Zhongmiao",
+"show": "Huo Jun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M288",
+"T44"
+]
+},
+{
+"grp": "officer",
+"kanji": "郝昭",
+"fam": "郝",
+"giv": "昭",
+"kana": "ｶｸｼｮｳ",
+"az": "伯道",
+"ef": "Hao",
+"eg": "Zhao",
+"ea": "Bodao",
+"show": "Hao Zhao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M415",
+"T45"
+]
+},
+{
+"grp": "officer",
+"kanji": "郭石",
+"fam": "郭",
+"giv": "石",
+"kana": "ｶｸｾｷ",
+"az": "",
+"ef": "Guo",
+"eg": "Shi",
+"ea": "",
+"show": "Guo Shi",
+"note": "RTK8R (new)",
+"refs": [
+"T537"
+]
+},
+{
+"grp": "officer",
+"kanji": "郭図",
+"fam": "郭",
+"giv": "図",
+"kana": "ｶｸﾄ",
+"az": "公則",
+"ef": "Guo",
+"eg": "Tu",
+"ea": "Gongze",
+"show": "Guo Tu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M225",
+"T47"
+]
+},
+{
+"grp": "officer",
+"kanji": "郝萌",
+"fam": "郝",
+"giv": "萌",
+"kana": "ｶｸﾎﾞｳ",
+"az": "",
+"ef": "Hao",
+"eg": "Meng",
+"ea": "",
+"show": "Hao Meng",
+"note": "RTK8R",
+"refs": [
+"M214",
+"T48"
+]
+},
+{
+"grp": "officer",
+"kanji": "郭攸之",
+"fam": "郭",
+"giv": "攸之",
+"kana": "ｶｸﾕｳｼ",
+"az": "演長",
+"ef": "Guo",
+"eg": "Youzhi",
+"ea": "Yanchang",
+"show": "Guo Youzhi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M432",
+"T49"
+]
+},
+{
+"grp": "officer",
+"kanji": "霍弋",
+"fam": "霍",
+"giv": "弋",
+"kana": "ｶｸﾖｸ",
+"az": "紹先",
+"ef": "Huo",
+"eg": "Yi",
+"ea": "Shaoxian",
+"show": "Huo Yi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M472",
+"T50"
+]
+},
+{
+"grp": "officer",
+"kanji": "郭淮",
+"fam": "郭",
+"giv": "淮",
+"kana": "ｶｸﾜｲ",
+"az": "伯済",
+"ef": "Guo",
+"eg": "Huai",
+"ea": "Boji",
+"show": "Guo Huai",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M460",
+"T51"
+]
+},
+{
+"grp": "officer",
+"kanji": "夏侯威",
+"fam": "夏侯",
+"giv": "威",
+"kana": "ｶｺｳｲ",
+"az": "季権",
+"ef": "Xiahou",
+"eg": "Wei",
+"ea": "Jiquan",
+"show": "Xiahou Wei",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M377",
+"T52"
+]
+},
+{
+"grp": "officer",
+"kanji": "夏侯淵",
+"fam": "夏侯",
+"giv": "淵",
+"kana": "ｶｺｳｴﾝ",
+"az": "妙才",
+"ef": "Xiahou",
+"eg": "Yuan",
+"ea": "Miaocai",
+"show": "Xiahou Yuan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M30",
+"M198",
+"T53"
+]
+},
+{
+"grp": "officer",
+"kanji": "夏侯恩",
+"fam": "夏侯",
+"giv": "恩",
+"kana": "ｶｺｳｵﾝ",
+"az": "",
+"ef": "Xiahou",
+"eg": "En",
+"ea": "",
+"show": "Xiahou En",
+"note": "RTK8R",
+"refs": [
+"M320",
+"T54"
+]
+},
+{
+"grp": "officer",
+"kanji": "夏侯和",
+"fam": "夏侯",
+"giv": "和",
+"kana": "ｶｺｳｶ",
+"az": "義権",
+"ef": "Xiahou",
+"eg": "He",
+"ea": "Yiquan",
+"show": "Xiahou He",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M378",
+"T55"
+]
+},
+{
+"grp": "officer",
+"kanji": "夏侯恵",
+"fam": "夏侯",
+"giv": "恵",
+"kana": "ｶｺｳｹｲ",
+"az": "稚権",
+"ef": "Xiahou",
+"eg": "Hui",
+"ea": "Zhiquan",
+"show": "Xiahou Hui",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M379",
+"T56"
+]
+},
+{
+"grp": "officer",
+"kanji": "夏侯玄",
+"fam": "夏侯",
+"giv": "玄",
+"kana": "ｶｺｳｹﾞﾝ",
+"az": "太初",
+"ef": "Xiahou",
+"eg": "Xuan",
+"ea": "Taichu",
+"show": "Xiahou Xuan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M380",
+"T57"
+]
+},
+{
+"grp": "officer",
+"kanji": "夏侯尚",
+"fam": "夏侯",
+"giv": "尚",
+"kana": "ｶｺｳｼｮｳ",
+"az": "伯仁",
+"ef": "Xiahou",
+"eg": "Shang",
+"ea": "Boren",
+"show": "Xiahou Shang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M381",
+"T58"
+]
+},
+{
+"grp": "officer",
+"kanji": "夏侯徳",
+"fam": "夏侯",
+"giv": "徳",
+"kana": "ｶｺｳﾄｸ",
+"az": "",
+"ef": "Xiahou",
+"eg": "De",
+"ea": "",
+"show": "Xiahou De",
+"note": "RTK8R",
+"refs": [
+"M382",
+"T59"
+]
+},
+{
+"grp": "officer",
+"kanji": "夏侯惇",
+"fam": "夏侯",
+"giv": "惇",
+"kana": "ｶｺｳﾄﾝ",
+"az": "元讓",
+"ef": "Xiahou",
+"eg": "Dun",
+"ea": "Yuanrang",
+"show": "Xiahou Dun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M5",
+"M31",
+"M587",
+"T60"
+]
+},
+{
+"grp": "officer",
+"kanji": "夏侯覇",
+"fam": "夏侯",
+"giv": "覇",
+"kana": "ｶｺｳﾊ",
+"az": "仲権",
+"ef": "Xiahou",
+"eg": "Ba",
+"ea": "Zhongquan",
+"show": "Xiahou Ba",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M461",
+"T61"
+]
+},
+{
+"grp": "officer",
+"kanji": "夏侯楙",
+"fam": "夏侯",
+"giv": "楙",
+"kana": "ｶｺｳﾎﾞｳ",
+"az": "子林",
+"ef": "Xiahou",
+"eg": "Mao",
+"ea": "Zilin",
+"show": "Xiahou Mao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M383",
+"T62"
+]
+},
+{
+"grp": "officer",
+"kanji": "夏侯令女",
+"fam": "夏侯",
+"giv": "令女",
+"kana": "ｶｺｳﾚｲｼﾞｮ",
+"az": "",
+"ef": "Xiahoulingnu",
+"eg": "",
+"ea": "",
+"show": "Xiahoulingnu",
+"note": "RTK8R",
+"refs": [
+"M497",
+"T804"
+]
+},
+{
+"grp": "officer",
+"kanji": "何進",
+"fam": "何",
+"giv": "進",
+"kana": "ｶｼﾝ",
+"az": "遂高",
+"ef": "He",
+"eg": "Jin",
+"ea": "Suigao",
+"show": "He Jin",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M32",
+"T64"
+]
+},
+{
+"grp": "officer",
+"kanji": "賈充",
+"fam": "賈",
+"giv": "充",
+"kana": "ｶｼﾞｭｳ",
+"az": "公閭",
+"ef": "Jia",
+"eg": "Chong",
+"ea": "Gonglu",
+"show": "Jia Chong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M446",
+"T63"
+]
+},
+{
+"grp": "officer",
+"kanji": "華佗",
+"fam": "華",
+"giv": "佗",
+"kana": "ｶﾀﾞ",
+"az": "元化",
+"ef": "Hua",
+"eg": "Tuo",
+"ea": "Yuanhua",
+"show": "Hua Tuo",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"T1300"
+]
+},
+{
+"grp": "officer",
+"kanji": "賈範",
+"fam": "賈",
+"giv": "範",
+"kana": "ｶﾊﾝ",
+"az": "",
+"ef": "Jia",
+"eg": "Fan",
+"ea": "",
+"show": "Jia Fan",
+"note": "RTK8R",
+"refs": [
+"T504"
+]
+},
+{
+"grp": "officer",
+"kanji": "華雄",
+"fam": "華",
+"giv": "雄",
+"kana": "ｶﾕｳ",
+"az": "",
+"ef": "Hua",
+"eg": "Xiong",
+"ea": "",
+"show": "Hua Xiong",
+"note": "RTK8R",
+"refs": [
+"M33",
+"T65"
+]
+},
+{
+"grp": "officer",
+"kanji": "管夷吾",
+"fam": "管",
+"giv": "夷吾",
+"kana": "ｶﾝｲｺﾞ",
+"az": "仲",
+"ef": "Guan",
+"eg": "Yiwu",
+"ea": "Zhong",
+"show": "Guan Yiwu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M582",
+"T1227"
+]
+},
+{
+"grp": "officer",
+"kanji": "韓胤",
+"fam": "韓",
+"giv": "胤",
+"kana": "ｶﾝｲﾝ",
+"az": "",
+"ef": "Han",
+"eg": "Yin",
+"ea": "",
+"show": "Han Yin",
+"note": "RTK8R",
+"refs": [
+"M34",
+"T66"
+]
+},
+{
+"grp": "officer",
+"kanji": "関羽",
+"fam": "関",
+"giv": "羽",
+"kana": "ｶﾝｳ",
+"az": "雲長",
+"ef": "Guan",
+"eg": "Yu",
+"ea": "Yunchang",
+"show": "Guan Yu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M1",
+"M35",
+"T67"
+]
+},
+{
+"grp": "officer",
+"kanji": "桓階",
+"fam": "桓",
+"giv": "階",
+"kana": "ｶﾝｶｲ",
+"az": "伯緒",
+"ef": "Huan",
+"eg": "Jie",
+"ea": "Boxu",
+"show": "Huan Jie",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M36",
+"T68"
+]
+},
+{
+"grp": "officer",
+"kanji": "管亥",
+"fam": "管",
+"giv": "亥",
+"kana": "ｶﾝｶﾞｲ",
+"az": "",
+"ef": "Guan",
+"eg": "Hai",
+"ea": "",
+"show": "Guan Hai",
+"note": "RTK8R",
+"refs": [
+"M37",
+"T69"
+]
+},
+{
+"grp": "officer",
+"kanji": "毌丘倹",
+"fam": "毌丘",
+"giv": "倹",
+"kana": "ｶﾝｷｭｳｹﾝ",
+"az": "仲恭",
+"ef": "Guanqiu",
+"eg": "Jian",
+"ea": "Zhonggong",
+"show": "Guanqiu Jian",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M447",
+"T70"
+]
+},
+{
+"grp": "officer",
+"kanji": "関銀屏",
+"fam": "関",
+"giv": "銀屏",
+"kana": "ｶﾝｷﾞﾝﾍﾟｲ",
+"az": "",
+"ef": "Guan",
+"eg": "Yinping",
+"ea": "",
+"show": "Guan Yinping",
+"note": "RTK8R",
+"refs": [
+"M376",
+"T806"
+]
+},
+{
+"grp": "officer",
+"kanji": "韓玄",
+"fam": "韓",
+"giv": "玄",
+"kana": "ｶﾝｹﾞﾝ",
+"az": "",
+"ef": "Han",
+"eg": "Xuan",
+"ea": "",
+"show": "Han Xuan",
+"note": "RTK8R",
+"refs": [
+"M324",
+"T71"
+]
+},
+{
+"grp": "officer",
+"kanji": "韓浩",
+"fam": "韓",
+"giv": "浩",
+"kana": "ｶﾝｺｳ",
+"az": "元嗣",
+"ef": "Han",
+"eg": "Hao",
+"ea": "Yuansi",
+"show": "Han Hao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M38",
+"T72"
+]
+},
+{
+"grp": "officer",
+"kanji": "関興",
+"fam": "関",
+"giv": "興",
+"kana": "ｶﾝｺｳ",
+"az": "安国",
+"ef": "Guan",
+"eg": "Xing",
+"ea": "Anguo",
+"show": "Guan Xing",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M254",
+"T73"
+]
+},
+{
+"grp": "officer",
+"kanji": "関索",
+"fam": "関",
+"giv": "索",
+"kana": "ｶﾝｻｸ",
+"az": "",
+"ef": "Guan",
+"eg": "Suo",
+"ea": "",
+"show": "Guan Suo",
+"note": "RTK8R",
+"refs": [
+"M397",
+"T74"
+]
+},
+{
+"grp": "officer",
+"kanji": "韓信",
+"fam": "韓",
+"giv": "信",
+"kana": "ｶﾝｼﾝ",
+"az": "",
+"ef": "Han",
+"eg": "Xin",
+"ea": "",
+"show": "Han Xin",
+"note": "RTK8R",
+"refs": [
+"M542",
+"T1154"
+]
+},
+{
+"grp": "officer",
+"kanji": "韓遂",
+"fam": "韓",
+"giv": "遂",
+"kana": "ｶﾝｽｲ",
+"az": "文約",
+"ef": "Han",
+"eg": "Sui",
+"ea": "Wenyue",
+"show": "Han Sui",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M39",
+"T75"
+]
+},
+{
+"grp": "officer",
+"kanji": "韓嵩",
+"fam": "韓",
+"giv": "嵩",
+"kana": "ｶﾝｽｳ",
+"az": "徳高",
+"ef": "Han",
+"eg": "Song",
+"ea": "Degao",
+"show": "Han Song",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M289",
+"T76"
+]
+},
+{
+"grp": "officer",
+"kanji": "関靖",
+"fam": "関",
+"giv": "靖",
+"kana": "ｶﾝｾｲ",
+"az": "士起",
+"ef": "Guan",
+"eg": "Jing",
+"ea": "Shiqi",
+"show": "Guan Jing",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M40",
+"T77"
+]
+},
+{
+"grp": "officer",
+"kanji": "韓暹",
+"fam": "韓",
+"giv": "暹",
+"kana": "ｶﾝｾﾝ",
+"az": "",
+"ef": "Han",
+"eg": "Xian",
+"ea": "",
+"show": "Han Xian",
+"note": "RTK8R",
+"refs": [
+"M41",
+"T78"
+]
+},
+{
+"grp": "officer",
+"kanji": "闞沢",
+"fam": "闞",
+"giv": "沢",
+"kana": "ｶﾝﾀｸ",
+"az": "徳潤",
+"ef": "Kan",
+"eg": "Ze",
+"ea": "Derun",
+"show": "Kan Ze",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M307",
+"T79"
+]
+},
+{
+"grp": "officer",
+"kanji": "韓忠",
+"fam": "韓",
+"giv": "忠",
+"kana": "ｶﾝﾁｭｳ",
+"az": "",
+"ef": "Han",
+"eg": "Zhong",
+"ea": "",
+"show": "Han Zhong",
+"note": "RTK8R",
+"refs": [
+"M42",
+"T80"
+]
+},
+{
+"grp": "officer",
+"kanji": "韓当",
+"fam": "韓",
+"giv": "当",
+"kana": "ｶﾝﾄｳ",
+"az": "義公",
+"ef": "Han",
+"eg": "Dang",
+"ea": "Yigong",
+"show": "Han Dang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M43",
+"T81"
+]
+},
+{
+"grp": "officer",
+"kanji": "韓徳",
+"fam": "韓",
+"giv": "徳",
+"kana": "ｶﾝﾄｸ",
+"az": "",
+"ef": "Han",
+"eg": "De",
+"ea": "",
+"show": "Han De",
+"note": "RTK8R",
+"refs": [
+"M433",
+"T82"
+]
+},
+{
+"grp": "officer",
+"kanji": "甘寧",
+"fam": "甘",
+"giv": "寧",
+"kana": "ｶﾝﾈｲ",
+"az": "興覇",
+"ef": "Gan",
+"eg": "Ning",
+"ea": "Xingba",
+"show": "Gan Ning",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M308",
+"T83"
+]
+},
+{
+"grp": "officer",
+"kanji": "桓範",
+"fam": "桓",
+"giv": "範",
+"kana": "ｶﾝﾊﾝ",
+"az": "元則",
+"ef": "Huan",
+"eg": "Fan",
+"ea": "Yuanze",
+"show": "Huan Fan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M503",
+"T453"
+]
+},
+{
+"grp": "officer",
+"kanji": "韓非",
+"fam": "韓",
+"giv": "非",
+"kana": "ｶﾝﾋﾟ",
+"az": "",
+"ef": "Han",
+"eg": "Fei",
+"ea": "",
+"show": "Han Fei",
+"note": "RTK8R",
+"refs": [
+"M579",
+"T1191"
+]
+},
+{
+"grp": "officer",
+"kanji": "韓馥",
+"fam": "韓",
+"giv": "馥",
+"kana": "ｶﾝﾌｸ",
+"az": "文節",
+"ef": "Han",
+"eg": "Fu",
+"ea": "Wenjie",
+"show": "Han Fu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M44",
+"T84"
+]
+},
+{
+"grp": "officer",
+"kanji": "韓武",
+"fam": "韓",
+"giv": "武",
+"kana": "ｶﾝﾌﾞ",
+"az": "",
+"ef": "Han",
+"eg": "Wu",
+"ea": "",
+"show": "Han Wu",
+"note": "RTK8R",
+"refs": [
+"M578",
+"T1190"
+]
+},
+{
+"grp": "officer",
+"kanji": "関平",
+"fam": "関",
+"giv": "平",
+"kana": "ｶﾝﾍﾟｲ",
+"az": "",
+"ef": "Guan",
+"eg": "Ping",
+"ea": "",
+"show": "Guan Ping",
+"note": "RTK8R",
+"refs": [
+"M6",
+"M209",
+"T85"
+]
+},
+{
+"grp": "officer",
+"kanji": "簡雍",
+"fam": "簡",
+"giv": "雍",
+"kana": "ｶﾝﾖｳ",
+"az": "憲和",
+"ef": "Jian",
+"eg": "Yong",
+"ea": "Xianhe",
+"show": "Jian Yong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M45",
+"T86"
+]
+},
+{
+"grp": "officer",
+"kanji": "鄂煥",
+"fam": "鄂",
+"giv": "煥",
+"kana": "ｶﾞｸｶﾝ",
+"az": "",
+"ef": "E",
+"eg": "Huan",
+"ea": "",
+"show": "E Huan",
+"note": "RTK8R",
+"refs": [
+"M396",
+"T41"
+]
+},
+{
+"grp": "officer",
+"kanji": "楽毅",
+"fam": "楽",
+"giv": "毅",
+"kana": "ｶﾞｸｷ",
+"az": "",
+"ef": "Yue",
+"eg": "Yi",
+"ea": "",
+"show": "Yue Yi",
+"note": "RTK8R",
+"refs": [
+"M540",
+"T1152"
+]
+},
+{
+"grp": "officer",
+"kanji": "楽就",
+"fam": "楽",
+"giv": "就",
+"kana": "ｶﾞｸｼｭｳ",
+"az": "",
+"ef": "Yue",
+"eg": "Jiu",
+"ea": "",
+"show": "Yue Jiu",
+"note": "RTK8R",
+"refs": [
+"M28",
+"T43"
+]
+},
+{
+"grp": "officer",
+"kanji": "楽進",
+"fam": "楽",
+"giv": "進",
+"kana": "ｶﾞｸｼﾝ",
+"az": "文謙",
+"ef": "Yue",
+"eg": "Jin",
+"ea": "Wenqian",
+"show": "Yue Jin",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M29",
+"T46"
+]
+},
+{
+"grp": "officer",
+"kanji": "楽綝",
+"fam": "楽",
+"giv": "綝",
+"kana": "ｶﾞｸﾁﾝ",
+"az": "",
+"ef": "Yue",
+"eg": "Chen",
+"ea": "",
+"show": "Yue Chen",
+"note": "RTK8R",
+"refs": [
+"M501",
+"T451"
+]
+},
+{
+"grp": "officer",
+"kanji": "岳飛",
+"fam": "岳",
+"giv": "飛",
+"kana": "ｶﾞｸﾋ",
+"az": "鵬挙",
+"ef": "Yue",
+"eg": "Fei",
+"ea": "Pengju",
+"show": "Yue Fei",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M580",
+"T1225"
+]
+},
+{
+"grp": "officer",
+"kanji": "賀斉",
+"fam": "賀",
+"giv": "斉",
+"kana": "ｶﾞｾｲ",
+"az": "公苗",
+"ef": "He",
+"eg": "Qi",
+"ea": "Gongmiao",
+"show": "He Qi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M502",
+"T452"
+]
+},
+{
+"grp": "officer",
+"kanji": "顔良",
+"fam": "顔",
+"giv": "良",
+"kana": "ｶﾞﾝﾘｮｳ",
+"az": "",
+"ef": "Yan",
+"eg": "Liang",
+"ea": "",
+"show": "Yan Liang",
+"note": "RTK8R",
+"refs": [
+"M46",
+"T87"
+]
+},
+{
+"grp": "officer",
+"kanji": "姜維",
+"fam": "姜",
+"giv": "維",
+"kana": "ｷｮｳｲ",
+"az": "伯約",
+"ef": "Jiang",
+"eg": "Wei",
+"ea": "Boyue",
+"show": "Jiang Wei",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M462",
+"T95"
+]
+},
+{
+"grp": "officer",
+"kanji": "鞏志",
+"fam": "鞏",
+"giv": "志",
+"kana": "ｷｮｳｼ",
+"az": "",
+"ef": "Gong",
+"eg": "Zhi",
+"ea": "",
+"show": "Gong Zhi",
+"note": "RTK8R",
+"refs": [
+"M327",
+"T96"
+]
+},
+{
+"grp": "officer",
+"kanji": "橋蕤",
+"fam": "橋",
+"giv": "蕤",
+"kana": "ｷｮｳｽﾞｲ",
+"az": "",
+"ef": "Qiao",
+"eg": "Rui",
+"ea": "",
+"show": "Qiao Rui",
+"note": "RTK8R",
+"refs": [
+"M51",
+"T97"
+]
+},
+{
+"grp": "officer",
+"kanji": "強端",
+"fam": "強",
+"giv": "端",
+"kana": "ｷｮｳﾀﾝ",
+"az": "",
+"ef": "Qiang",
+"eg": "Duan",
+"ea": "",
+"show": "Qiang Duan",
+"note": "RTK8R (new)",
+"refs": [
+"T525"
+]
+},
+{
+"grp": "officer",
+"kanji": "龔都",
+"fam": "龔",
+"giv": "都",
+"kana": "ｷｮｳﾄ",
+"az": "",
+"ef": "Gong",
+"eg": "Du",
+"ea": "",
+"show": "Gong Du",
+"note": "Usual spelling, not RTK8R",
+"refs": [
+"M52",
+"T98"
+]
+},
+{
+"grp": "officer",
+"kanji": "許儀",
+"fam": "許",
+"giv": "儀",
+"kana": "ｷｮｷﾞ",
+"az": "",
+"ef": "Xu",
+"eg": "Yi",
+"ea": "",
+"show": "Xu Yi",
+"note": "RTK8R (new)",
+"refs": [
+"T515"
+]
+},
+{
+"grp": "officer",
+"kanji": "許貢",
+"fam": "許",
+"giv": "貢",
+"kana": "ｷｮｺｳ",
+"az": "",
+"ef": "Xu",
+"eg": "Gong",
+"ea": "",
+"show": "Xu Gong",
+"note": "RTK8R",
+"refs": [
+"M239",
+"T99"
+]
+},
+{
+"grp": "officer",
+"kanji": "許靖",
+"fam": "許",
+"giv": "靖",
+"kana": "ｷｮｾｲ",
+"az": "文休",
+"ef": "Xu",
+"eg": "Jing",
+"ea": "Wenxiu",
+"show": "Xu Jing",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M53",
+"T100"
+]
+},
+{
+"grp": "officer",
+"kanji": "許褚",
+"fam": "許",
+"giv": "褚",
+"kana": "ｷｮﾁｮ",
+"az": "仲康",
+"ef": "Xu",
+"eg": "Zhu",
+"ea": "Zhongkang",
+"show": "Xu Zhu",
+"note": "RTK8R; I had Xu Chu; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M54",
+"T101"
+]
+},
+{
+"grp": "officer",
+"kanji": "許攸",
+"fam": "許",
+"giv": "攸",
+"kana": "ｷｮﾕｳ",
+"az": "子遠",
+"ef": "Xu",
+"eg": "You",
+"ea": "Ziyuan",
+"show": "Xu You",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M226",
+"T102"
+]
+},
+{
+"grp": "officer",
+"kanji": "麹義",
+"fam": "麹",
+"giv": "義",
+"kana": "ｷｸｷﾞ",
+"az": "",
+"ef": "Qu",
+"eg": "Yi",
+"ea": "",
+"show": "Qu Yi",
+"note": "RTK8R",
+"refs": [
+"M47",
+"T89"
+]
+},
+{
+"grp": "officer",
+"kanji": "姫平",
+"fam": "姫",
+"giv": "平",
+"kana": "ｷﾍｲ",
+"az": "",
+"ef": "Ji",
+"eg": "Ping",
+"ea": "",
+"show": "Ji Ping",
+"note": "RTK8R",
+"refs": [
+"M572",
+"T1184"
+]
+},
+{
+"grp": "officer",
+"kanji": "紀霊",
+"fam": "紀",
+"giv": "霊",
+"kana": "ｷﾚｲ",
+"az": "",
+"ef": "Ji",
+"eg": "Ling",
+"ea": "",
+"show": "Ji Ling",
+"note": "RTK8R",
+"refs": [
+"M55",
+"T103"
+]
+},
+{
+"grp": "officer",
+"kanji": "金禕",
+"fam": "金",
+"giv": "禕",
+"kana": "ｷﾝｲ",
+"az": "徳禕",
+"ef": "Jin",
+"eg": "Yi",
+"ea": "Deyi",
+"show": "Jin Yi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M484",
+"T104"
+]
+},
+{
+"grp": "officer",
+"kanji": "金旋",
+"fam": "金",
+"giv": "旋",
+"kana": "ｷﾝｾﾝ",
+"az": "元機",
+"ef": "Jin",
+"eg": "Xuan",
+"ea": "Yuanji",
+"show": "Jin Xuan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M328",
+"T106"
+]
+},
+{
+"grp": "officer",
+"kanji": "牛金",
+"fam": "牛",
+"giv": "金",
+"kana": "ｷﾞｭｳｷﾝ",
+"az": "",
+"ef": "Niu",
+"eg": "Jin",
+"ea": "",
+"show": "Niu Jin",
+"note": "RTK8R",
+"refs": [
+"M326",
+"T93"
+]
+},
+{
+"grp": "officer",
+"kanji": "牛輔",
+"fam": "牛",
+"giv": "輔",
+"kana": "ｷﾞｭｳﾎ",
+"az": "",
+"ef": "Niu",
+"eg": "Fu",
+"ea": "",
+"show": "Niu Fu",
+"note": "RTK8R",
+"refs": [
+"M50",
+"T94"
+]
+},
+{
+"grp": "officer",
+"kanji": "魏延",
+"fam": "魏",
+"giv": "延",
+"kana": "ｷﾞｴﾝ",
+"az": "文長",
+"ef": "Wei",
+"eg": "Yan",
+"ea": "Wenchang",
+"show": "Wei Yan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M325",
+"T88"
+]
+},
+{
+"grp": "officer",
+"kanji": "魏罃",
+"fam": "魏",
+"giv": "罃",
+"kana": "ｷﾞｵｳ",
+"az": "",
+"ef": "Wei",
+"eg": "Ying",
+"ea": "",
+"show": "Wei Ying",
+"note": "RTK8R",
+"refs": [
+"M575",
+"T1187"
+]
+},
+{
+"grp": "officer",
+"kanji": "魏続",
+"fam": "魏",
+"giv": "続",
+"kana": "ｷﾞｼｮｸ",
+"az": "",
+"ef": "Wei",
+"eg": "Xu",
+"ea": "",
+"show": "Wei Xu",
+"note": "RTK8R",
+"refs": [
+"M215",
+"T91"
+]
+},
+{
+"grp": "officer",
+"kanji": "戯志才",
+"fam": "戯",
+"giv": "志才",
+"kana": "ｷﾞｼｻｲ",
+"az": "",
+"ef": "Xi",
+"eg": "Zhicai",
+"ea": "",
+"show": "Xi Zhicai",
+"note": "RTK8R",
+"refs": [
+"M48",
+"T90"
+]
+},
+{
+"grp": "officer",
+"kanji": "魏無忌",
+"fam": "魏",
+"giv": "無忌",
+"kana": "ｷﾞﾌﾞｷ",
+"az": "",
+"ef": "Wei",
+"eg": "Wuji",
+"ea": "",
+"show": "Wei Wuji",
+"note": "RTK8R",
+"refs": [
+"M576",
+"T1188"
+]
+},
+{
+"grp": "officer",
+"kanji": "魏攸",
+"fam": "魏",
+"giv": "攸",
+"kana": "ｷﾞﾕｳ",
+"az": "",
+"ef": "Wei",
+"eg": "You",
+"ea": "",
+"show": "Wei You",
+"note": "RTK8R",
+"refs": [
+"M49",
+"T92"
+]
+},
+{
+"grp": "officer",
+"kanji": "屈原",
+"fam": "屈",
+"giv": "原",
+"kana": "ｸﾂｹﾞﾝ",
+"az": "",
+"ef": "Qu",
+"eg": "Yuan",
+"ea": "",
+"show": "Qu Yuan",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"M559",
+"T1171"
+]
+},
+{
+"grp": "officer",
+"kanji": "虞姫",
+"fam": "虞",
+"giv": "姫",
+"kana": "ｸﾞｷ",
+"az": "",
+"ef": "Yuji",
+"eg": "",
+"ea": "",
+"show": "Yuji",
+"note": "RTK8R",
+"refs": [
+"M546",
+"T1158"
+]
+},
+{
+"grp": "officer",
+"kanji": "虞汜",
+"fam": "虞",
+"giv": "汜",
+"kana": "ｸﾞｼ",
+"az": "世洪",
+"ef": "Yu",
+"eg": "Si",
+"ea": "Shihong",
+"show": "Yu Si",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"T508"
+]
+},
+{
+"grp": "officer",
+"kanji": "虞翻",
+"fam": "虞",
+"giv": "翻",
+"kana": "ｸﾞﾎﾝ",
+"az": "仲翔",
+"ef": "Yu",
+"eg": "Fan",
+"ea": "Zhongxiang",
+"show": "Yu Fan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M240",
+"T107"
+]
+},
+{
+"grp": "officer",
+"kanji": "奚泥",
+"fam": "奚",
+"giv": "泥",
+"kana": "ｹｲﾃﾞｲ",
+"az": "",
+"ef": "Xi",
+"eg": "Ni",
+"ea": "",
+"show": "Xi Ni",
+"note": "RTK8R (new)",
+"refs": [
+"T541"
+]
+},
+{
+"grp": "officer",
+"kanji": "邢道栄",
+"fam": "邢",
+"giv": "道栄",
+"kana": "ｹｲﾄﾞｳｴｲ",
+"az": "",
+"ef": "Xing",
+"eg": "Daorong",
+"ea": "",
+"show": "Xing Daorong",
+"note": "RTK8R",
+"refs": [
+"M329",
+"T108"
+]
+},
+{
+"grp": "officer",
+"kanji": "牽招",
+"fam": "牽",
+"giv": "招",
+"kana": "ｹﾝｼｮｳ",
+"az": "子経",
+"ef": "Qian",
+"eg": "Zhao",
+"ea": "Zijing",
+"show": "Qian Zhao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M504",
+"T454"
+]
+},
+{
+"grp": "officer",
+"kanji": "劇辛",
+"fam": "劇",
+"giv": "辛",
+"kana": "ｹﾞｷｼﾝ",
+"az": "",
+"ef": "Ju",
+"eg": "Xin",
+"ea": "",
+"show": "Ju Xin",
+"note": "RTK8R",
+"refs": [
+"M573",
+"T1185"
+]
+},
+{
+"grp": "officer",
+"kanji": "郤正",
+"fam": "郤",
+"giv": "正",
+"kana": "ｹﾞｷｾｲ",
+"az": "令先",
+"ef": "Xi",
+"eg": "Zheng",
+"ea": "Lingxian",
+"show": "Xi Zheng",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"T490"
+]
+},
+{
+"grp": "officer",
+"kanji": "厳顔",
+"fam": "厳",
+"giv": "顔",
+"kana": "ｹﾞﾝｶﾞﾝ",
+"az": "",
+"ef": "Yan",
+"eg": "Yan",
+"ea": "",
+"show": "Yan Yan",
+"note": "RTK8R",
+"refs": [
+"M341",
+"T109"
+]
+},
+{
+"grp": "officer",
+"kanji": "厳綱",
+"fam": "厳",
+"giv": "綱",
+"kana": "ｹﾞﾝｺｳ",
+"az": "",
+"ef": "Yan",
+"eg": "Gang",
+"ea": "",
+"show": "Yan Gang",
+"note": "RTK8R",
+"refs": [
+"M56",
+"T110"
+]
+},
+{
+"grp": "officer",
+"kanji": "厳畯",
+"fam": "厳",
+"giv": "畯",
+"kana": "ｹﾞﾝｼｭﾝ",
+"az": "曼才",
+"ef": "Yan",
+"eg": "Jun",
+"ea": "Mancai",
+"show": "Yan Jun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M309",
+"T111"
+]
+},
+{
+"grp": "officer",
+"kanji": "厳政",
+"fam": "厳",
+"giv": "政",
+"kana": "ｹﾞﾝｾｲ",
+"az": "",
+"ef": "Yan",
+"eg": "Zheng",
+"ea": "",
+"show": "Yan Zheng",
+"note": "RTK8R",
+"refs": [
+"M57",
+"T112"
+]
+},
+{
+"grp": "officer",
+"kanji": "厳白虎",
+"fam": "厳",
+"giv": "白虎",
+"kana": "ｹﾞﾝﾊｸｺ",
+"az": "",
+"ef": "Yan",
+"eg": "Baihu",
+"ea": "",
+"show": "Yan Baihu",
+"note": "RTK8R",
+"refs": [
+"M58",
+"T113"
+]
+},
+{
+"grp": "officer",
+"kanji": "厳輿",
+"fam": "厳",
+"giv": "輿",
+"kana": "ｹﾞﾝﾖ",
+"az": "",
+"ef": "Yan",
+"eg": "Yu",
+"ea": "",
+"show": "Yan Yu",
+"note": "RTK8R",
+"refs": [
+"M59",
+"T114"
+]
+},
+{
+"grp": "officer",
+"kanji": "項燕",
+"fam": "項",
+"giv": "燕",
+"kana": "ｺｳｴﾝ",
+"az": "",
+"ef": "Xiang",
+"eg": "Yan",
+"ea": "",
+"show": "Xiang Yan",
+"note": "RTK8R",
+"refs": [
+"M558",
+"T1170"
+]
+},
+{
+"grp": "officer",
+"kanji": "高幹",
+"fam": "高",
+"giv": "幹",
+"kana": "ｺｳｶﾝ",
+"az": "元才",
+"ef": "Gao",
+"eg": "Gan",
+"ea": "Yuancai",
+"show": "Gao Gan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M227",
+"T117"
+]
+},
+{
+"grp": "officer",
+"kanji": "黄蓋",
+"fam": "黄",
+"giv": "蓋",
+"kana": "ｺｳｶﾞｲ",
+"az": "公覆",
+"ef": "Huang",
+"eg": "Gai",
+"ea": "Gongfu",
+"show": "Huang Gai",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M60",
+"M200",
+"T116"
+]
+},
+{
+"grp": "officer",
+"kanji": "孔丘",
+"fam": "孔",
+"giv": "丘",
+"kana": "ｺｳｷｭｳ",
+"az": "仲尼",
+"ef": "Kong",
+"eg": "Qiu",
+"ea": "Zhongni",
+"show": "Kong Qiu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M549",
+"T1161"
+]
+},
+{
+"grp": "officer",
+"kanji": "黄歇",
+"fam": "黄",
+"giv": "歇",
+"kana": "ｺｳｹﾂ",
+"az": "",
+"ef": "Huang",
+"eg": "Xie",
+"ea": "",
+"show": "Huang Xie",
+"note": "RTK8R",
+"refs": [
+"M557",
+"T1169"
+]
+},
+{
+"grp": "officer",
+"kanji": "黄権",
+"fam": "黄",
+"giv": "権",
+"kana": "ｺｳｹﾝ",
+"az": "公衡",
+"ef": "Huang",
+"eg": "Quan",
+"ea": "Gongheng",
+"show": "Huang Quan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M360",
+"T118"
+]
+},
+{
+"grp": "officer",
+"kanji": "黄月英",
+"fam": "黄",
+"giv": "月英",
+"kana": "ｺｳｹﾞﾂｴｲ",
+"az": "",
+"ef": "Huang",
+"eg": "Yueying",
+"ea": "",
+"show": "Huang Yueying",
+"note": "RTK8R",
+"refs": [
+"M7",
+"T808"
+]
+},
+{
+"grp": "officer",
+"kanji": "公輸般",
+"fam": "公輸",
+"giv": "般",
+"kana": "ｺｳｼｭﾊﾝ",
+"az": "",
+"ef": "Gongshu",
+"eg": "Ban",
+"ea": "",
+"show": "Gongshu Ban",
+"note": "RTK8R",
+"refs": [
+"M560",
+"T1172"
+]
+},
+{
+"grp": "officer",
+"kanji": "高昇",
+"fam": "高",
+"giv": "昇",
+"kana": "ｺｳｼｮｳ",
+"az": "",
+"ef": "Gao",
+"eg": "Sheng",
+"ea": "",
+"show": "Gao Sheng",
+"note": "RTK8R",
+"refs": [
+"M62",
+"T122"
+]
+},
+{
+"grp": "officer",
+"kanji": "高翔",
+"fam": "高",
+"giv": "翔",
+"kana": "ｺｳｼｮｳ",
+"az": "",
+"ef": "Gao",
+"eg": "Xiang",
+"ea": "",
+"show": "Gao Xiang",
+"note": "RTK8R",
+"refs": [
+"M434",
+"T121"
+]
+},
+{
+"grp": "officer",
+"kanji": "高柔",
+"fam": "高",
+"giv": "柔",
+"kana": "ｺｳｼﾞｭｳ",
+"az": "文恵",
+"ef": "Gao",
+"eg": "Rou",
+"ea": "Wenhui",
+"show": "Gao Rou",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M448",
+"T119"
+]
+},
+{
+"grp": "officer",
+"kanji": "高順",
+"fam": "高",
+"giv": "順",
+"kana": "ｺｳｼﾞｭﾝ",
+"az": "",
+"ef": "Gao",
+"eg": "Shun",
+"ea": "",
+"show": "Gao Shun",
+"note": "RTK8R",
+"refs": [
+"M61",
+"T120"
+]
+},
+{
+"grp": "officer",
+"kanji": "黄崇",
+"fam": "黄",
+"giv": "崇",
+"kana": "ｺｳｽｳ",
+"az": "",
+"ef": "Huang",
+"eg": "Chong",
+"ea": "",
+"show": "Huang Chong",
+"note": "RTK8R (new)",
+"refs": [
+"T513"
+]
+},
+{
+"grp": "officer",
+"kanji": "侯成",
+"fam": "侯",
+"giv": "成",
+"kana": "ｺｳｾｲ",
+"az": "",
+"ef": "Hou",
+"eg": "Cheng",
+"ea": "",
+"show": "Hou Cheng",
+"note": "RTK8R",
+"refs": [
+"M216",
+"T123"
+]
+},
+{
+"grp": "officer",
+"kanji": "侯選",
+"fam": "侯",
+"giv": "選",
+"kana": "ｺｳｾﾝ",
+"az": "",
+"ef": "Hou",
+"eg": "Xuan",
+"ea": "",
+"show": "Hou Xuan",
+"note": "RTK8R",
+"refs": [
+"M267",
+"T124"
+]
+},
+{
+"grp": "officer",
+"kanji": "黄祖",
+"fam": "黄",
+"giv": "祖",
+"kana": "ｺｳｿ",
+"az": "",
+"ef": "Huang",
+"eg": "Zu",
+"ea": "",
+"show": "Huang Zu",
+"note": "RTK8R",
+"refs": [
+"M63",
+"T125"
+]
+},
+{
+"grp": "officer",
+"kanji": "公孫越",
+"fam": "公孫",
+"giv": "越",
+"kana": "ｺｳｿﾝｴﾂ",
+"az": "",
+"ef": "Gongsun",
+"eg": "Yue",
+"ea": "",
+"show": "Gongsun Yue",
+"note": "RTK8R",
+"refs": [
+"M64",
+"T126"
+]
+},
+{
+"grp": "officer",
+"kanji": "公孫淵",
+"fam": "公孫",
+"giv": "淵",
+"kana": "ｺｳｿﾝｴﾝ",
+"az": "文懿",
+"ef": "Gongsun",
+"eg": "Yuan",
+"ea": "Wenyi",
+"show": "Gongsun Yuan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M449",
+"T127"
+]
+},
+{
+"grp": "officer",
+"kanji": "公孫恭",
+"fam": "公孫",
+"giv": "恭",
+"kana": "ｺｳｿﾝｷｮｳ",
+"az": "",
+"ef": "Gongsun",
+"eg": "Gong",
+"ea": "",
+"show": "Gongsun Gong",
+"note": "RTK8R",
+"refs": [
+"M65",
+"T128"
+]
+},
+{
+"grp": "officer",
+"kanji": "公孫康",
+"fam": "公孫",
+"giv": "康",
+"kana": "ｺｳｿﾝｺｳ",
+"az": "",
+"ef": "Gongsun",
+"eg": "Kang",
+"ea": "",
+"show": "Gongsun Kang",
+"note": "RTK8R",
+"refs": [
+"M66",
+"T129"
+]
+},
+{
+"grp": "officer",
+"kanji": "公孫瓚",
+"fam": "公孫",
+"giv": "瓚",
+"kana": "ｺｳｿﾝｻﾝ",
+"az": "伯珪",
+"ef": "Gongsun",
+"eg": "Zan",
+"ea": "Bogui",
+"show": "Gongsun Zan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M67",
+"T130"
+]
+},
+{
+"grp": "officer",
+"kanji": "公孫続",
+"fam": "公孫",
+"giv": "続",
+"kana": "ｺｳｿﾝｼｮｸ",
+"az": "",
+"ef": "Gongsun",
+"eg": "Xu",
+"ea": "",
+"show": "Gongsun Xu",
+"note": "RTK8R",
+"refs": [
+"M68",
+"T131"
+]
+},
+{
+"grp": "officer",
+"kanji": "公孫度",
+"fam": "公孫",
+"giv": "度",
+"kana": "ｺｳｿﾝﾄﾞ",
+"az": "升済",
+"ef": "Gongsun",
+"eg": "Du",
+"ea": "Shengji",
+"show": "Gongsun Du",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M69",
+"T132"
+]
+},
+{
+"grp": "officer",
+"kanji": "公孫範",
+"fam": "公孫",
+"giv": "範",
+"kana": "ｺｳｿﾝﾊﾝ",
+"az": "",
+"ef": "Gongsun",
+"eg": "Fan",
+"ea": "",
+"show": "Gongsun Fan",
+"note": "RTK8R",
+"refs": [
+"M70",
+"T133"
+]
+},
+{
+"grp": "officer",
+"kanji": "黄忠",
+"fam": "黄",
+"giv": "忠",
+"kana": "ｺｳﾁｭｳ",
+"az": "漢升",
+"ef": "Huang",
+"eg": "Zhong",
+"ea": "Hansheng",
+"show": "Huang Zhong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M330",
+"T134"
+]
+},
+{
+"grp": "officer",
+"kanji": "高定",
+"fam": "高",
+"giv": "定",
+"kana": "ｺｳﾃｲ",
+"az": "",
+"ef": "Gao",
+"eg": "Ding",
+"ea": "",
+"show": "Gao Ding",
+"note": "RTK8R",
+"refs": [
+"M399",
+"T135"
+]
+},
+{
+"grp": "officer",
+"kanji": "高堂隆",
+"fam": "高堂",
+"giv": "隆",
+"kana": "ｺｳﾄﾞｳﾘｭｳ",
+"az": "升平",
+"ef": "Gaotang",
+"eg": "Long",
+"ea": "Shengping",
+"show": "Gaotang Long",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M505",
+"T455"
+]
+},
+{
+"grp": "officer",
+"kanji": "高沛",
+"fam": "高",
+"giv": "沛",
+"kana": "ｺｳﾊｲ",
+"az": "",
+"ef": "Gao",
+"eg": "Pei",
+"ea": "",
+"show": "Gao Pei",
+"note": "RTK8R",
+"refs": [
+"M343",
+"T136"
+]
+},
+{
+"grp": "officer",
+"kanji": "皇甫嵩",
+"fam": "皇甫",
+"giv": "嵩",
+"kana": "ｺｳﾎｽｳ",
+"az": "義真",
+"ef": "Huangfu",
+"eg": "Song",
+"ea": "Yizhen",
+"show": "Huangfu Song",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M71",
+"T137"
+]
+},
+{
+"grp": "officer",
+"kanji": "孔融",
+"fam": "孔",
+"giv": "融",
+"kana": "ｺｳﾕｳ",
+"az": "文挙",
+"ef": "Kong",
+"eg": "Rong",
+"ea": "Wenju",
+"show": "Kong Rong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M72",
+"T138"
+]
+},
+{
+"grp": "officer",
+"kanji": "高覧",
+"fam": "高",
+"giv": "覧",
+"kana": "ｺｳﾗﾝ",
+"az": "",
+"ef": "Gao",
+"eg": "Lan",
+"ea": "",
+"show": "Gao Lan",
+"note": "RTK8R",
+"refs": [
+"M228",
+"T139"
+]
+},
+{
+"grp": "officer",
+"kanji": "黄乱",
+"fam": "黄",
+"giv": "乱",
+"kana": "ｺｳﾗﾝ",
+"az": "",
+"ef": "Huang",
+"eg": "Luan",
+"ea": "",
+"show": "Huang Luan",
+"note": "RTK8R",
+"refs": [
+"T526"
+]
+},
+{
+"grp": "officer",
+"kanji": "胡質",
+"fam": "胡",
+"giv": "質",
+"kana": "ｺｼﾂ",
+"az": "文徳",
+"ef": "Hu",
+"eg": "Zhi",
+"ea": "Wende",
+"show": "Hu Zhi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M507",
+"T457"
+]
+},
+{
+"grp": "officer",
+"kanji": "胡軫",
+"fam": "胡",
+"giv": "軫",
+"kana": "ｺｼﾝ",
+"az": "文才",
+"ef": "Hu",
+"eg": "Zhen",
+"ea": "Wencai",
+"show": "Hu Zhen",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M75",
+"T142"
+]
+},
+{
+"grp": "officer",
+"kanji": "胡遵",
+"fam": "胡",
+"giv": "遵",
+"kana": "ｺｼﾞｭﾝ",
+"az": "",
+"ef": "Hu",
+"eg": "Zun",
+"ea": "",
+"show": "Hu Zun",
+"note": "RTK8R",
+"refs": [
+"M509",
+"T459"
+]
+},
+{
+"grp": "officer",
+"kanji": "胡済",
+"fam": "胡",
+"giv": "済",
+"kana": "ｺｾｲ",
+"az": "偉度",
+"ef": "Hu",
+"eg": "Ji",
+"ea": "Weidu",
+"show": "Hu Ji",
+"note": "RTK8R (new)",
+"refs": [
+"T517"
+]
+},
+{
+"grp": "officer",
+"kanji": "顧譚",
+"fam": "顧",
+"giv": "譚",
+"kana": "ｺﾀﾝ",
+"az": "子黙",
+"ef": "Gu",
+"eg": "Tan",
+"ea": "Zimo",
+"show": "Gu Tan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M510",
+"T460"
+]
+},
+{
+"grp": "officer",
+"kanji": "呼廚泉",
+"fam": "呼",
+"giv": "廚泉",
+"kana": "ｺﾁｭｳｾﾝ",
+"az": "",
+"ef": "Hu",
+"eg": "Chuquan",
+"ea": "",
+"show": "Hu Chuquan",
+"note": "RTK8R (new)",
+"refs": [
+"T527"
+]
+},
+{
+"grp": "officer",
+"kanji": "胡班",
+"fam": "胡",
+"giv": "班",
+"kana": "ｺﾊﾝ",
+"az": "",
+"ef": "Hu",
+"eg": "Ban",
+"ea": "",
+"show": "Hu Ban",
+"note": "RTK8R",
+"refs": [
+"M76",
+"T144"
+]
+},
+{
+"grp": "officer",
+"kanji": "胡奮",
+"fam": "胡",
+"giv": "奮",
+"kana": "ｺﾌﾝ",
+"az": "玄威",
+"ef": "Hu",
+"eg": "Fen",
+"ea": "Xuanwei",
+"show": "Hu Fen",
+"note": "RTK8R (new)",
+"refs": [
+"T491"
+]
+},
+{
+"grp": "officer",
+"kanji": "顧雍",
+"fam": "顧",
+"giv": "雍",
+"kana": "ｺﾖｳ",
+"az": "元歎",
+"ef": "Gu",
+"eg": "Yong",
+"ea": "Yuantan",
+"show": "Gu Yong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M310",
+"T146"
+]
+},
+{
+"grp": "officer",
+"kanji": "呉懿",
+"fam": "呉",
+"giv": "懿",
+"kana": "ｺﾞｲ",
+"az": "子遠",
+"ef": "Wu",
+"eg": "Yi",
+"ea": "Ziyuan",
+"show": "Wu Yi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M342",
+"T115"
+]
+},
+{
+"grp": "officer",
+"kanji": "呉起",
+"fam": "呉",
+"giv": "起",
+"kana": "ｺﾞｷ",
+"az": "",
+"ef": "Wu",
+"eg": "Qi",
+"ea": "",
+"show": "Wu Qi",
+"note": "RTK8R",
+"refs": [
+"M551",
+"T1163"
+]
+},
+{
+"grp": "officer",
+"kanji": "呉景",
+"fam": "呉",
+"giv": "景",
+"kana": "ｺﾞｹｲ",
+"az": "",
+"ef": "Wu",
+"eg": "Jing",
+"ea": "",
+"show": "Wu Jing",
+"note": "RTK8R",
+"refs": [
+"M73",
+"T140"
+]
+},
+{
+"grp": "officer",
+"kanji": "吾粲",
+"fam": "吾",
+"giv": "粲",
+"kana": "ｺﾞｻﾝ",
+"az": "孔休",
+"ef": "Wu",
+"eg": "Can",
+"ea": "Kongxiu",
+"show": "Wu Can",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M506",
+"T456"
+]
+},
+{
+"grp": "officer",
+"kanji": "呉質",
+"fam": "呉",
+"giv": "質",
+"kana": "ｺﾞｼﾂ",
+"az": "季重",
+"ef": "Wu",
+"eg": "Zhi",
+"ea": "Jizhong",
+"show": "Wu Zhi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M508",
+"T458"
+]
+},
+{
+"grp": "officer",
+"kanji": "呉班",
+"fam": "呉",
+"giv": "班",
+"kana": "ｺﾞﾊﾝ",
+"az": "元雄",
+"ef": "Wu",
+"eg": "Ban",
+"ea": "Yuanxiong",
+"show": "Wu Ban",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M435",
+"T145"
+]
+},
+{
+"grp": "officer",
+"kanji": "呉蘭",
+"fam": "呉",
+"giv": "蘭",
+"kana": "ｺﾞﾗﾝ",
+"az": "",
+"ef": "Wu",
+"eg": "Lan",
+"ea": "",
+"show": "Wu Lan",
+"note": "RTK8R",
+"refs": [
+"M344",
+"T147"
+]
+},
+{
+"grp": "officer",
+"kanji": "蔡琰",
+"fam": "蔡",
+"giv": "琰",
+"kana": "ｻｲｴﾝ",
+"az": "文姫",
+"ef": "Cai",
+"eg": "Yan",
+"ea": "Wenji",
+"show": "Cai Yan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M189",
+"T809"
+]
+},
+{
+"grp": "officer",
+"kanji": "蔡和",
+"fam": "蔡",
+"giv": "和",
+"kana": "ｻｲｶ",
+"az": "",
+"ef": "Cai",
+"eg": "He",
+"ea": "",
+"show": "Cai He",
+"note": "RTK8R",
+"refs": [
+"M290",
+"T148"
+]
+},
+{
+"grp": "officer",
+"kanji": "蔡中",
+"fam": "蔡",
+"giv": "中",
+"kana": "ｻｲﾁｭｳ",
+"az": "",
+"ef": "Cai",
+"eg": "Zhong",
+"ea": "",
+"show": "Cai Zhong",
+"note": "RTK8R",
+"refs": [
+"M291",
+"T149"
+]
+},
+{
+"grp": "officer",
+"kanji": "蔡瑁",
+"fam": "蔡",
+"giv": "瑁",
+"kana": "ｻｲﾎﾞｳ",
+"az": "徳珪",
+"ef": "Cai",
+"eg": "Mao",
+"ea": "Degui",
+"show": "Cai Mao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M292",
+"T150"
+]
+},
+{
+"grp": "officer",
+"kanji": "崔林",
+"fam": "崔",
+"giv": "林",
+"kana": "ｻｲﾘﾝ",
+"az": "徳儒",
+"ef": "Cui",
+"eg": "Lin",
+"ea": "Deru",
+"show": "Cui Lin",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M511",
+"T461"
+]
+},
+{
+"grp": "officer",
+"kanji": "笮融",
+"fam": "笮",
+"giv": "融",
+"kana": "ｻｸﾕｳ",
+"az": "",
+"ef": "Ze",
+"eg": "Rong",
+"ea": "",
+"show": "Ze Rong",
+"note": "RTK8R",
+"refs": [
+"M77",
+"T151"
+]
+},
+{
+"grp": "officer",
+"kanji": "左慈",
+"fam": "左",
+"giv": "慈",
+"kana": "ｻｼﾞ",
+"az": "元放",
+"ef": "Zuo",
+"eg": "Ci",
+"ea": "Yuanfang",
+"show": "Zuo Ci",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M0",
+"T1306"
+]
+},
+{
+"grp": "officer",
+"kanji": "朱異",
+"fam": "朱",
+"giv": "異",
+"kana": "ｼｭｲ",
+"az": "季文",
+"ef": "Zhu",
+"eg": "Yi",
+"ea": "Jiwen",
+"show": "Zhu Yi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M513",
+"T463"
+]
+},
+{
+"grp": "officer",
+"kanji": "周昕",
+"fam": "周",
+"giv": "昕",
+"kana": "ｼｭｳｷﾝ",
+"az": "大明",
+"ef": "Zhou",
+"eg": "Xin",
+"ea": "Daming",
+"show": "Zhou Xin",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M78",
+"T159"
+]
+},
+{
+"grp": "officer",
+"kanji": "周昂",
+"fam": "周",
+"giv": "昂",
+"kana": "ｼｭｳｺｳ",
+"az": "",
+"ef": "Zhou",
+"eg": "Ang",
+"ea": "",
+"show": "Zhou Ang",
+"note": "RTK8R",
+"refs": [
+"M79",
+"T160"
+]
+},
+{
+"grp": "officer",
+"kanji": "周旨",
+"fam": "周",
+"giv": "旨",
+"kana": "ｼｭｳｼ",
+"az": "",
+"ef": "Zhou",
+"eg": "Zhi",
+"ea": "",
+"show": "Zhou Zhi",
+"note": "RTK8R",
+"refs": [
+"M474",
+"T161"
+]
+},
+{
+"grp": "officer",
+"kanji": "周倉",
+"fam": "周",
+"giv": "倉",
+"kana": "ｼｭｳｿｳ",
+"az": "",
+"ef": "Zhou",
+"eg": "Cang",
+"ea": "",
+"show": "Zhou Cang",
+"note": "RTK8R",
+"refs": [
+"M80",
+"T162"
+]
+},
+{
+"grp": "officer",
+"kanji": "周泰",
+"fam": "周",
+"giv": "泰",
+"kana": "ｼｭｳﾀｲ",
+"az": "幼平",
+"ef": "Zhou",
+"eg": "Tai",
+"ea": "Youping",
+"show": "Zhou Tai",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M241",
+"T163"
+]
+},
+{
+"grp": "officer",
+"kanji": "周朝",
+"fam": "周",
+"giv": "朝",
+"kana": "ｼｭｳﾁｮｳ",
+"az": "",
+"ef": "Zhou",
+"eg": "Chao",
+"ea": "",
+"show": "Zhou Chao",
+"note": "RTK8R",
+"refs": [
+"T538"
+]
+},
+{
+"grp": "officer",
+"kanji": "周魴",
+"fam": "周",
+"giv": "魴",
+"kana": "ｼｭｳﾎｳ",
+"az": "子魚",
+"ef": "Zhou",
+"eg": "Fang",
+"ea": "Ziyu",
+"show": "Zhou Fang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M416",
+"T164"
+]
+},
+{
+"grp": "officer",
+"kanji": "周瑜",
+"fam": "周",
+"giv": "瑜",
+"kana": "ｼｭｳﾕ",
+"az": "公瑾",
+"ef": "Zhou",
+"eg": "Yu",
+"ea": "Gongjin",
+"show": "Zhou Yu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M206",
+"M242",
+"T165"
+]
+},
+{
+"grp": "officer",
+"kanji": "朱桓",
+"fam": "朱",
+"giv": "桓",
+"kana": "ｼｭｶﾝ",
+"az": "休穆",
+"ef": "Zhu",
+"eg": "Huan",
+"ea": "Xiumu",
+"show": "Zhu Huan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M417",
+"T166"
+]
+},
+{
+"grp": "officer",
+"kanji": "朱拠",
+"fam": "朱",
+"giv": "拠",
+"kana": "ｼｭｷｮ",
+"az": "子範",
+"ef": "Zhu",
+"eg": "Ju",
+"ea": "Zifan",
+"show": "Zhu Ju",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M418",
+"T167"
+]
+},
+{
+"grp": "officer",
+"kanji": "祝融",
+"fam": "祝",
+"giv": "融",
+"kana": "ｼｭｸﾕｳ",
+"az": "",
+"ef": "Zhurong",
+"eg": "",
+"ea": "",
+"show": "Zhurong",
+"note": "RTK8R",
+"refs": [
+"M401",
+"T168"
+]
+},
+{
+"grp": "officer",
+"kanji": "朱鑠",
+"fam": "朱",
+"giv": "鑠",
+"kana": "ｼｭｼｬｸ",
+"az": "",
+"ef": "Zhu",
+"eg": "Shuo",
+"ea": "",
+"show": "Zhu Shuo",
+"note": "RTK8R",
+"refs": [
+"T548"
+]
+},
+{
+"grp": "officer",
+"kanji": "朱儁",
+"fam": "朱",
+"giv": "儁",
+"kana": "ｼｭｼｭﾝ",
+"az": "公偉",
+"ef": "Zhu",
+"eg": "Jun",
+"ea": "Gongwei",
+"show": "Zhu Jun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M81",
+"T169"
+]
+},
+{
+"grp": "officer",
+"kanji": "朱然",
+"fam": "朱",
+"giv": "然",
+"kana": "ｼｭｾﾞﾝ",
+"az": "義封",
+"ef": "Zhu",
+"eg": "Ran",
+"ea": "Yifeng",
+"show": "Zhu Ran",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M362",
+"T170"
+]
+},
+{
+"grp": "officer",
+"kanji": "朱治",
+"fam": "朱",
+"giv": "治",
+"kana": "ｼｭﾁ",
+"az": "君理",
+"ef": "Zhu",
+"eg": "Zhi",
+"ea": "Junli",
+"show": "Zhu Zhi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M82",
+"T171"
+]
+},
+{
+"grp": "officer",
+"kanji": "朱褒",
+"fam": "朱",
+"giv": "褒",
+"kana": "ｼｭﾎｳ",
+"az": "",
+"ef": "Zhu",
+"eg": "Bao",
+"ea": "",
+"show": "Zhu Bao",
+"note": "RTK8R",
+"refs": [
+"M402",
+"T172"
+]
+},
+{
+"grp": "officer",
+"kanji": "朱霊",
+"fam": "朱",
+"giv": "霊",
+"kana": "ｼｭﾚｲ",
+"az": "文博",
+"ef": "Zhu",
+"eg": "Ling",
+"ea": "Wenbo",
+"show": "Zhu Ling",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M83",
+"T173"
+]
+},
+{
+"grp": "officer",
+"kanji": "蒋琬",
+"fam": "蒋",
+"giv": "琬",
+"kana": "ｼｮｳｴﾝ",
+"az": "公琰",
+"ef": "Jiang",
+"eg": "Wan",
+"ea": "Gongyan",
+"show": "Jiang Wan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M463",
+"T178"
+]
+},
+{
+"grp": "officer",
+"kanji": "蕭何",
+"fam": "蕭",
+"giv": "何",
+"kana": "ｼｮｳｶ",
+"az": "",
+"ef": "Xiao",
+"eg": "He",
+"ea": "",
+"show": "Xiao He",
+"note": "RTK8R",
+"refs": [
+"M543",
+"T1155"
+]
+},
+{
+"grp": "officer",
+"kanji": "鍾会",
+"fam": "鍾",
+"giv": "会",
+"kana": "ｼｮｳｶｲ",
+"az": "士季",
+"ef": "Zhong",
+"eg": "Hui",
+"ea": "Shiji",
+"show": "Zhong Hui",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M475",
+"T179"
+]
+},
+{
+"grp": "officer",
+"kanji": "蒋幹",
+"fam": "蒋",
+"giv": "幹",
+"kana": "ｼｮｳｶﾝ",
+"az": "子翼",
+"ef": "Jiang",
+"eg": "Gan",
+"ea": "Ziyi",
+"show": "Jiang Gan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M321",
+"T180"
+]
+},
+{
+"grp": "officer",
+"kanji": "小喬",
+"fam": "小",
+"giv": "喬",
+"kana": "ｼｮｳｷｮｳ",
+"az": "",
+"ef": "Xiao",
+"eg": "Qiao",
+"ea": "",
+"show": "Xiao Qiao",
+"note": "RTK8R",
+"refs": [
+"M252",
+"T811"
+]
+},
+{
+"grp": "officer",
+"kanji": "蒋欽",
+"fam": "蒋",
+"giv": "欽",
+"kana": "ｼｮｳｷﾝ",
+"az": "公奕",
+"ef": "Jiang",
+"eg": "Qin",
+"ea": "Gongyi",
+"show": "Jiang Qin",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M243",
+"T182"
+]
+},
+{
+"grp": "officer",
+"kanji": "蒋義渠",
+"fam": "蒋",
+"giv": "義渠",
+"kana": "ｼｮｳｷﾞｷｮ",
+"az": "",
+"ef": "Jiang",
+"eg": "Yiqu",
+"ea": "",
+"show": "Jiang Yiqu",
+"note": "RTK8R",
+"refs": [
+"M230",
+"T181"
+]
+},
+{
+"grp": "officer",
+"kanji": "譙周",
+"fam": "譙",
+"giv": "周",
+"kana": "ｼｮｳｼｭｳ",
+"az": "允南",
+"ef": "Qiao",
+"eg": "Zhou",
+"ea": "Yunnan",
+"show": "Qiao Zhou",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M476",
+"T184"
+]
+},
+{
+"grp": "officer",
+"kanji": "焦触",
+"fam": "焦",
+"giv": "触",
+"kana": "ｼｮｳｼｮｸ",
+"az": "",
+"ef": "Jiao",
+"eg": "Chu",
+"ea": "",
+"show": "Jiao Chu",
+"note": "RTK8R",
+"refs": [
+"M485",
+"T185"
+]
+},
+{
+"grp": "officer",
+"kanji": "蒋済",
+"fam": "蒋",
+"giv": "済",
+"kana": "ｼｮｳｾｲ",
+"az": "子通",
+"ef": "Jiang",
+"eg": "Ji",
+"ea": "Zitong",
+"show": "Jiang Ji",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M363",
+"T183"
+]
+},
+{
+"grp": "officer",
+"kanji": "向寵",
+"fam": "向",
+"giv": "寵",
+"kana": "ｼｮｳﾁｮｳ",
+"az": "",
+"ef": "Xiang",
+"eg": "Chong",
+"ea": "",
+"show": "Xiang Chong",
+"note": "RTK8R",
+"refs": [
+"M419",
+"T186"
+]
+},
+{
+"grp": "officer",
+"kanji": "少帝",
+"fam": "少",
+"giv": "帝",
+"kana": "ｼｮｳﾃｲ",
+"az": "",
+"ef": "Emperor Shao",
+"eg": "",
+"ea": "",
+"show": "Emperor Shao",
+"note": "RTK8R (new)",
+"refs": [
+"T1303"
+]
+},
+{
+"grp": "officer",
+"kanji": "鍾繇",
+"fam": "鍾",
+"giv": "繇",
+"kana": "ｼｮｳﾖｳ",
+"az": "元常",
+"ef": "Zhong",
+"eg": "Yao",
+"ea": "Yuanchang",
+"show": "Zhong Yao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M87",
+"T187"
+]
+},
+{
+"grp": "officer",
+"kanji": "鍾離牧",
+"fam": "鍾離",
+"giv": "牧",
+"kana": "ｼｮｳﾘﾎﾞｸ",
+"az": "子幹",
+"ef": "Zhongli",
+"eg": "Mu",
+"ea": "Zigan",
+"show": "Zhongli Mu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"T528"
+]
+},
+{
+"grp": "officer",
+"kanji": "向朗",
+"fam": "向",
+"giv": "朗",
+"kana": "ｼｮｳﾛｳ",
+"az": "巨達",
+"ef": "Xiang",
+"eg": "Lang",
+"ea": "Juda",
+"show": "Xiang Lang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M293",
+"T188"
+]
+},
+{
+"grp": "officer",
+"kanji": "諸葛恪",
+"fam": "諸葛",
+"giv": "恪",
+"kana": "ｼｮｶﾂｶｸ",
+"az": "元遜",
+"ef": "Zhuge",
+"eg": "Ke",
+"ea": "Yuanxun",
+"show": "Zhuge Ke",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M384",
+"T190"
+]
+},
+{
+"grp": "officer",
+"kanji": "諸葛喬",
+"fam": "諸葛",
+"giv": "喬",
+"kana": "ｼｮｶﾂｷｮｳ",
+"az": "伯松",
+"ef": "Zhuge",
+"eg": "Qiao",
+"ea": "Bosong",
+"show": "Zhuge Qiao",
+"note": "RTK8R (new)",
+"refs": [
+"T529"
+]
+},
+{
+"grp": "officer",
+"kanji": "諸葛瑾",
+"fam": "諸葛",
+"giv": "瑾",
+"kana": "ｼｮｶﾂｷﾝ",
+"az": "子瑜",
+"ef": "Zhuge",
+"eg": "Jin",
+"ea": "Ziyu",
+"show": "Zhuge Jin",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M311",
+"T191"
+]
+},
+{
+"grp": "officer",
+"kanji": "諸葛均",
+"fam": "諸葛",
+"giv": "均",
+"kana": "ｼｮｶﾂｷﾝ",
+"az": "",
+"ef": "Zhuge",
+"eg": "Jun",
+"ea": "",
+"show": "Zhuge Jun",
+"note": "RTK8R",
+"refs": [
+"M317",
+"T192"
+]
+},
+{
+"grp": "officer",
+"kanji": "諸葛尚",
+"fam": "諸葛",
+"giv": "尚",
+"kana": "ｼｮｶﾂｼｮｳ",
+"az": "",
+"ef": "Zhuge",
+"eg": "Shang",
+"ea": "",
+"show": "Zhuge Shang",
+"note": "RTK8R",
+"refs": [
+"T498"
+]
+},
+{
+"grp": "officer",
+"kanji": "諸葛瞻",
+"fam": "諸葛",
+"giv": "瞻",
+"kana": "ｼｮｶﾂｾﾝ",
+"az": "思遠",
+"ef": "Zhuge",
+"eg": "Zhan",
+"ea": "Siyuan",
+"show": "Zhuge Zhan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"T488"
+]
+},
+{
+"grp": "officer",
+"kanji": "諸葛誕",
+"fam": "諸葛",
+"giv": "誕",
+"kana": "ｼｮｶﾂﾀﾝ",
+"az": "公休",
+"ef": "Zhuge",
+"eg": "Dan",
+"ea": "Gongxiu",
+"show": "Zhuge Dan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M452",
+"T193"
+]
+},
+{
+"grp": "officer",
+"kanji": "諸葛亮",
+"fam": "諸葛",
+"giv": "亮",
+"kana": "ｼｮｶﾂﾘｮｳ",
+"az": "孔明",
+"ef": "Zhuge",
+"eg": "Liang",
+"ea": "Kongming",
+"show": "Zhuge Liang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M2",
+"M318",
+"T194"
+]
+},
+{
+"grp": "officer",
+"kanji": "司馬懿",
+"fam": "司馬",
+"giv": "懿",
+"kana": "ｼﾊﾞｲ",
+"az": "仲達",
+"ef": "Sima",
+"eg": "Yi",
+"ea": "Zhongda",
+"show": "Sima Yi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M10",
+"T152"
+]
+},
+{
+"grp": "officer",
+"kanji": "司馬炎",
+"fam": "司馬",
+"giv": "炎",
+"kana": "ｼﾊﾞｴﾝ",
+"az": "安世",
+"ef": "Sima",
+"eg": "Yan",
+"ea": "Anshi",
+"show": "Sima Yan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M473",
+"T153"
+]
+},
+{
+"grp": "officer",
+"kanji": "司馬徽",
+"fam": "司馬",
+"giv": "徽",
+"kana": "ｼﾊﾞｷ",
+"az": "徳操",
+"ef": "Sima",
+"eg": "Hui",
+"ea": "Decao",
+"show": "Sima Hui",
+"note": "RTK8R (new)",
+"refs": [
+"T1301"
+]
+},
+{
+"grp": "officer",
+"kanji": "司馬師",
+"fam": "司馬",
+"giv": "師",
+"kana": "ｼﾊﾞｼ",
+"az": "子元",
+"ef": "Sima",
+"eg": "Shi",
+"ea": "Ziyuan",
+"show": "Sima Shi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M450",
+"T154"
+]
+},
+{
+"grp": "officer",
+"kanji": "司馬昭",
+"fam": "司馬",
+"giv": "昭",
+"kana": "ｼﾊﾞｼｮｳ",
+"az": "子上",
+"ef": "Sima",
+"eg": "Zhao",
+"ea": "Zishang",
+"show": "Sima Zhao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M451",
+"T155"
+]
+},
+{
+"grp": "officer",
+"kanji": "司馬孚",
+"fam": "司馬",
+"giv": "孚",
+"kana": "ｼﾊﾞﾌ",
+"az": "叔達",
+"ef": "Sima",
+"eg": "Fu",
+"ea": "Shuda",
+"show": "Sima Fu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M436",
+"T156"
+]
+},
+{
+"grp": "officer",
+"kanji": "司馬望",
+"fam": "司馬",
+"giv": "望",
+"kana": "ｼﾊﾞﾎﾞｳ",
+"az": "子初",
+"ef": "Sima",
+"eg": "Wang",
+"ea": "Zichu",
+"show": "Sima Wang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M512",
+"T462"
+]
+},
+{
+"grp": "officer",
+"kanji": "司馬攸",
+"fam": "司馬",
+"giv": "攸",
+"kana": "ｼﾊﾞﾕｳ",
+"az": "大猷",
+"ef": "Sima",
+"eg": "You",
+"ea": "Dayou",
+"show": "Sima You",
+"note": "RTK8R (new)",
+"refs": [
+"T497"
+]
+},
+{
+"grp": "officer",
+"kanji": "司馬朗",
+"fam": "司馬",
+"giv": "朗",
+"kana": "ｼﾊﾞﾛｳ",
+"az": "伯達",
+"ef": "Sima",
+"eg": "Lang",
+"ea": "Boda",
+"show": "Sima Lang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M217",
+"T157"
+]
+},
+{
+"grp": "officer",
+"kanji": "申儀",
+"fam": "申",
+"giv": "儀",
+"kana": "ｼﾝｷﾞ",
+"az": "",
+"ef": "Shen",
+"eg": "Yi",
+"ea": "",
+"show": "Shen Yi",
+"note": "RTK8R",
+"refs": [
+"M364",
+"T199"
+]
+},
+{
+"grp": "officer",
+"kanji": "辛憲英",
+"fam": "辛",
+"giv": "憲英",
+"kana": "ｼﾝｹﾝｴｲ",
+"az": "",
+"ef": "Xin",
+"eg": "Xianying",
+"ea": "",
+"show": "Xin Xianying",
+"note": "RTK8R",
+"refs": [
+"M458",
+"T813"
+]
+},
+{
+"grp": "officer",
+"kanji": "申耽",
+"fam": "申",
+"giv": "耽",
+"kana": "ｼﾝﾀﾝ",
+"az": "義挙",
+"ef": "Shen",
+"eg": "Dan",
+"ea": "Yiju",
+"show": "Shen Dan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M365",
+"T200"
+]
+},
+{
+"grp": "officer",
+"kanji": "審配",
+"fam": "審",
+"giv": "配",
+"kana": "ｼﾝﾊﾟｲ",
+"az": "正南",
+"ef": "Shen",
+"eg": "Pei",
+"ea": "Zhengnan",
+"show": "Shen Pei",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M90",
+"T201"
+]
+},
+{
+"grp": "officer",
+"kanji": "辛毘",
+"fam": "辛",
+"giv": "毘",
+"kana": "ｼﾝﾋﾟ",
+"az": "佐治",
+"ef": "Xin",
+"eg": "Pi",
+"ea": "Zuozhi",
+"show": "Xin Pi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M231",
+"T202"
+]
+},
+{
+"grp": "officer",
+"kanji": "辛評",
+"fam": "辛",
+"giv": "評",
+"kana": "ｼﾝﾋﾟｮｳ",
+"az": "仲治",
+"ef": "Xin",
+"eg": "Ping",
+"ea": "Zhongzhi",
+"show": "Xin Ping",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M232",
+"T203"
+]
+},
+{
+"grp": "officer",
+"kanji": "秦宓",
+"fam": "秦",
+"giv": "宓",
+"kana": "ｼﾝﾌｸ",
+"az": "子勅",
+"ef": "Qin",
+"eg": "Mi",
+"ea": "Zichi",
+"show": "Qin Mi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M345",
+"T204"
+]
+},
+{
+"grp": "officer",
+"kanji": "秦朗",
+"fam": "秦",
+"giv": "朗",
+"kana": "ｼﾝﾛｳ",
+"az": "元明",
+"ef": "Qin",
+"eg": "Lang",
+"ea": "Yuanming",
+"show": "Qin Lang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M437",
+"T205"
+]
+},
+{
+"grp": "officer",
+"kanji": "荀彧",
+"fam": "荀",
+"giv": "彧",
+"kana": "ｼﾞｭﾝｲｸ",
+"az": "文若",
+"ef": "Xun",
+"eg": "Yu",
+"ea": "Wenruo",
+"show": "Xun Yu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M84",
+"T174"
+]
+},
+{
+"grp": "officer",
+"kanji": "淳于瓊",
+"fam": "淳于",
+"giv": "瓊",
+"kana": "ｼﾞｭﾝｳｹｲ",
+"az": "仲簡",
+"ef": "Chunyu",
+"eg": "Qiong",
+"ea": "Zhongjian",
+"show": "Chunyu Qiong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M229",
+"T175"
+]
+},
+{
+"grp": "officer",
+"kanji": "荀諶",
+"fam": "荀",
+"giv": "諶",
+"kana": "ｼﾞｭﾝｼﾝ",
+"az": "友若",
+"ef": "Xun",
+"eg": "Chen",
+"ea": "Youruo",
+"show": "Xun Chen",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M85",
+"T176"
+]
+},
+{
+"grp": "officer",
+"kanji": "荀攸",
+"fam": "荀",
+"giv": "攸",
+"kana": "ｼﾞｭﾝﾕｳ",
+"az": "公達",
+"ef": "Xun",
+"eg": "You",
+"ea": "Gongda",
+"show": "Xun You",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M86",
+"T177"
+]
+},
+{
+"grp": "officer",
+"kanji": "徐栄",
+"fam": "徐",
+"giv": "栄",
+"kana": "ｼﾞｮｴｲ",
+"az": "",
+"ef": "Xu",
+"eg": "Rong",
+"ea": "",
+"show": "Xu Rong",
+"note": "RTK8R",
+"refs": [
+"M88",
+"T189"
+]
+},
+{
+"grp": "officer",
+"kanji": "徐晃",
+"fam": "徐",
+"giv": "晃",
+"kana": "ｼﾞｮｺｳ",
+"az": "公明",
+"ef": "Xu",
+"eg": "Huang",
+"ea": "Gongming",
+"show": "Xu Huang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M89",
+"T195"
+]
+},
+{
+"grp": "officer",
+"kanji": "徐庶",
+"fam": "徐",
+"giv": "庶",
+"kana": "ｼﾞｮｼｮ",
+"az": "元直",
+"ef": "Xu",
+"eg": "Shu",
+"ea": "Yuanzhi",
+"show": "Xu Shu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M294",
+"T196"
+]
+},
+{
+"grp": "officer",
+"kanji": "徐質",
+"fam": "徐",
+"giv": "質",
+"kana": "ｼﾞｮｼﾂ",
+"az": "",
+"ef": "Xu",
+"eg": "Zhi",
+"ea": "",
+"show": "Xu Zhi",
+"note": "RTK8R (new)",
+"refs": [
+"T505"
+]
+},
+{
+"grp": "officer",
+"kanji": "徐盛",
+"fam": "徐",
+"giv": "盛",
+"kana": "ｼﾞｮｾｲ",
+"az": "文嚮",
+"ef": "Xu",
+"eg": "Sheng",
+"ea": "Wenxiang",
+"show": "Xu Sheng",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M331",
+"T197"
+]
+},
+{
+"grp": "officer",
+"kanji": "徐邈",
+"fam": "徐",
+"giv": "邈",
+"kana": "ｼﾞｮﾊﾞｸ",
+"az": "景山",
+"ef": "Xu",
+"eg": "Miao",
+"ea": "Jingshan",
+"show": "Xu Miao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M420",
+"T198"
+]
+},
+{
+"grp": "officer",
+"kanji": "眭固",
+"fam": "眭",
+"giv": "固",
+"kana": "ｽｲｺ",
+"az": "白兎",
+"ef": "Sui",
+"eg": "Gu",
+"ea": "Baitu",
+"show": "Sui Gu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M91",
+"T206"
+]
+},
+{
+"grp": "officer",
+"kanji": "鄒忌",
+"fam": "鄒",
+"giv": "忌",
+"kana": "ｽｳｷ",
+"az": "",
+"ef": "Zou",
+"eg": "Ji",
+"ea": "",
+"show": "Zou Ji",
+"note": "RTK8R",
+"refs": [
+"M565",
+"T1177"
+]
+},
+{
+"grp": "officer",
+"kanji": "鄒丹",
+"fam": "鄒",
+"giv": "丹",
+"kana": "ｽｳﾀﾝ",
+"az": "",
+"ef": "Zou",
+"eg": "Dan",
+"ea": "",
+"show": "Zou Dan",
+"note": "RTK8R",
+"refs": [
+"M92",
+"T207"
+]
+},
+{
+"grp": "officer",
+"kanji": "成宜",
+"fam": "成",
+"giv": "宜",
+"kana": "ｾｲｷﾞ",
+"az": "",
+"ef": "Cheng",
+"eg": "Yi",
+"ea": "",
+"show": "Cheng Yi",
+"note": "RTK8R",
+"refs": [
+"M93",
+"T208"
+]
+},
+{
+"grp": "officer",
+"kanji": "成公英",
+"fam": "成公",
+"giv": "英",
+"kana": "ｾｲｺｳｴｲ",
+"az": "",
+"ef": "Chenggong",
+"eg": "Ying",
+"ea": "",
+"show": "Chenggong Ying",
+"note": "RTK8R",
+"refs": [
+"M268",
+"T209"
+]
+},
+{
+"grp": "officer",
+"kanji": "薛綜",
+"fam": "薛",
+"giv": "綜",
+"kana": "ｾﾂｿｳ",
+"az": "敬文",
+"ef": "Xue",
+"eg": "Zong",
+"ea": "Jingwen",
+"show": "Xue Zong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M312",
+"T210"
+]
+},
+{
+"grp": "officer",
+"kanji": "単経",
+"fam": "単",
+"giv": "経",
+"kana": "ｾﾞﾝｹｲ",
+"az": "",
+"ef": "Shan",
+"eg": "Jing",
+"ea": "",
+"show": "Shan Jing",
+"note": "RTK8R",
+"refs": [
+"M94",
+"T211"
+]
+},
+{
+"grp": "officer",
+"kanji": "全琮",
+"fam": "全",
+"giv": "琮",
+"kana": "ｾﾞﾝｿｳ",
+"az": "子璜",
+"ef": "Quan",
+"eg": "Cong",
+"ea": "Zihuang",
+"show": "Quan Cong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M421",
+"T212"
+]
+},
+{
+"grp": "officer",
+"kanji": "全端",
+"fam": "全",
+"giv": "端",
+"kana": "ｾﾞﾝﾀﾝ",
+"az": "",
+"ef": "Quan",
+"eg": "Duan",
+"ea": "",
+"show": "Quan Duan",
+"note": "RTK8R",
+"refs": [
+"M514",
+"T464"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹宇",
+"fam": "曹",
+"giv": "宇",
+"kana": "ｿｳｳ",
+"az": "彭祖",
+"ef": "Cao",
+"eg": "Yu",
+"ea": "Pengzu",
+"show": "Cao Yu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M515",
+"T465"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹叡",
+"fam": "曹",
+"giv": "叡",
+"kana": "ｿｳｴｲ",
+"az": "元仲",
+"ef": "Cao",
+"eg": "Rui",
+"ea": "Yuanzhong",
+"show": "Cao Rui",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M438",
+"T213"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹奐",
+"fam": "曹",
+"giv": "奐",
+"kana": "ｿｳｶﾝ",
+"az": "景明",
+"ef": "Cao",
+"eg": "Huan",
+"ea": "Jingming",
+"show": "Cao Huan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"T496"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹休",
+"fam": "曹",
+"giv": "休",
+"kana": "ｿｳｷｭｳ",
+"az": "文烈",
+"ef": "Cao",
+"eg": "Xiu",
+"ea": "Wenlie",
+"show": "Cao Xiu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M422",
+"T214"
+]
+},
+{
+"grp": "officer",
+"kanji": "宋憲",
+"fam": "宋",
+"giv": "憲",
+"kana": "ｿｳｹﾝ",
+"az": "",
+"ef": "Song",
+"eg": "Xian",
+"ea": "",
+"show": "Song Xian",
+"note": "RTK8R",
+"refs": [
+"M218",
+"T215"
+]
+},
+{
+"grp": "officer",
+"kanji": "宋謙",
+"fam": "宋",
+"giv": "謙",
+"kana": "ｿｳｹﾝ",
+"az": "",
+"ef": "Song",
+"eg": "Qian",
+"ea": "",
+"show": "Song Qian",
+"note": "RTK8R",
+"refs": [
+"T516"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹昂",
+"fam": "曹",
+"giv": "昂",
+"kana": "ｿｳｺｳ",
+"az": "子脩",
+"ef": "Cao",
+"eg": "Ang",
+"ea": "Zixiu",
+"show": "Cao Ang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M95",
+"T216"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹洪",
+"fam": "曹",
+"giv": "洪",
+"kana": "ｿｳｺｳ",
+"az": "子廉",
+"ef": "Cao",
+"eg": "Hong",
+"ea": "Zilian",
+"show": "Cao Hong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M96",
+"T217"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹彰",
+"fam": "曹",
+"giv": "彰",
+"kana": "ｿｳｼｮｳ",
+"az": "子文",
+"ef": "Cao",
+"eg": "Zhang",
+"ea": "Ziwen",
+"show": "Cao Zhang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M385",
+"T219"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹植",
+"fam": "曹",
+"giv": "植",
+"kana": "ｿｳｼｮｸ",
+"az": "子建",
+"ef": "Cao",
+"eg": "Zhi",
+"ea": "Zijian",
+"show": "Cao Zhi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M386",
+"T220"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹真",
+"fam": "曹",
+"giv": "真",
+"kana": "ｿｳｼﾝ",
+"az": "子丹",
+"ef": "Cao",
+"eg": "Zhen",
+"ea": "Zidan",
+"show": "Cao Zhen",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M439",
+"T221"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹純",
+"fam": "曹",
+"giv": "純",
+"kana": "ｿｳｼﾞｭﾝ",
+"az": "子和",
+"ef": "Cao",
+"eg": "Chun",
+"ea": "Zihe",
+"show": "Cao Chun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M97",
+"T218"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹仁",
+"fam": "曹",
+"giv": "仁",
+"kana": "ｿｳｼﾞﾝ",
+"az": "子孝",
+"ef": "Cao",
+"eg": "Ren",
+"ea": "Zixiao",
+"show": "Cao Ren",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M98",
+"T222"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹性",
+"fam": "曹",
+"giv": "性",
+"kana": "ｿｳｾｲ",
+"az": "",
+"ef": "Cao",
+"eg": "Xing",
+"ea": "",
+"show": "Cao Xing",
+"note": "RTK8R",
+"refs": [
+"M219",
+"T223"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹節",
+"fam": "曹",
+"giv": "節",
+"kana": "ｿｳｾﾂ",
+"az": "",
+"ef": "Cao",
+"eg": "Jie",
+"ea": "",
+"show": "Cao Jie",
+"note": "RTK8R",
+"refs": [
+"M392",
+"T816"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹操",
+"fam": "曹",
+"giv": "操",
+"kana": "ｿｳｿｳ",
+"az": "孟徳",
+"ef": "Cao",
+"eg": "Cao",
+"ea": "Mengde",
+"show": "Cao Cao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M99",
+"M205",
+"T224"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹爽",
+"fam": "曹",
+"giv": "爽",
+"kana": "ｿｳｿｳ",
+"az": "昭伯",
+"ef": "Cao",
+"eg": "Shuang",
+"ea": "Zhaobo",
+"show": "Cao Shuang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M516",
+"T466"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹沖",
+"fam": "曹",
+"giv": "沖",
+"kana": "ｿｳﾁｭｳ",
+"az": "倉舒",
+"ef": "Cao",
+"eg": "Chong",
+"ea": "Cangshu",
+"show": "Cao Chong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M486",
+"T225"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹丕",
+"fam": "曹",
+"giv": "丕",
+"kana": "ｿｳﾋ",
+"az": "子桓",
+"ef": "Cao",
+"eg": "Pi",
+"ea": "Zihuan",
+"show": "Cao Pi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M387",
+"T227"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹豹",
+"fam": "曹",
+"giv": "豹",
+"kana": "ｿｳﾋｮｳ",
+"az": "",
+"ef": "Cao",
+"eg": "Bao",
+"ea": "",
+"show": "Cao Bao",
+"note": "RTK8R",
+"refs": [
+"M221",
+"T228"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹芳",
+"fam": "曹",
+"giv": "芳",
+"kana": "ｿｳﾎｳ",
+"az": "蘭卿",
+"ef": "Cao",
+"eg": "Fang",
+"ea": "Lanqing",
+"show": "Cao Fang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M517",
+"T467"
+]
+},
+{
+"grp": "officer",
+"kanji": "曹髦",
+"fam": "曹",
+"giv": "髦",
+"kana": "ｿｳﾎﾞｳ",
+"az": "彦士",
+"ef": "Cao",
+"eg": "Mao",
+"ea": "Yanshi",
+"show": "Cao Mao",
+"note": "RTK8R (new)",
+"refs": [
+"T495"
+]
+},
+{
+"grp": "officer",
+"kanji": "蘇秦",
+"fam": "蘇",
+"giv": "秦",
+"kana": "ｿｼﾝ",
+"az": "",
+"ef": "Su",
+"eg": "Qin",
+"ea": "",
+"show": "Su Qin",
+"note": "RTK8R",
+"refs": [
+"M571",
+"T1183"
+]
+},
+{
+"grp": "officer",
+"kanji": "沮授",
+"fam": "沮",
+"giv": "授",
+"kana": "ｿｼﾞｭ",
+"az": "",
+"ef": "Ju",
+"eg": "Shou",
+"ea": "",
+"show": "Ju Shou",
+"note": "RTK8R",
+"refs": [
+"M100",
+"T229"
+]
+},
+{
+"grp": "officer",
+"kanji": "蘇飛",
+"fam": "蘇",
+"giv": "飛",
+"kana": "ｿﾋ",
+"az": "",
+"ef": "Su",
+"eg": "Fei",
+"ea": "",
+"show": "Su Fei",
+"note": "RTK8R",
+"refs": [
+"M295",
+"T230"
+]
+},
+{
+"grp": "officer",
+"kanji": "祖茂",
+"fam": "祖",
+"giv": "茂",
+"kana": "ｿﾓ",
+"az": "大栄",
+"ef": "Zu",
+"eg": "Mao",
+"ea": "Darong",
+"show": "Zu Mao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M101",
+"T231"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫和",
+"fam": "孫",
+"giv": "和",
+"kana": "ｿﾝｶ",
+"az": "子孝",
+"ef": "Sun",
+"eg": "He",
+"ea": "Zixiao",
+"show": "Sun He",
+"note": "RTK8R (new)",
+"refs": [
+"T499"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫桓",
+"fam": "孫",
+"giv": "桓",
+"kana": "ｿﾝｶﾝ",
+"az": "叔武",
+"ef": "Sun",
+"eg": "Huan",
+"ea": "Shuwu",
+"show": "Sun Huan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M255",
+"T232"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫観",
+"fam": "孫",
+"giv": "観",
+"kana": "ｿﾝｶﾝ",
+"az": "仲台",
+"ef": "Sun",
+"eg": "Guan",
+"ea": "Zhongtai",
+"show": "Sun Guan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"T536"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫休",
+"fam": "孫",
+"giv": "休",
+"kana": "ｿﾝｷｭｳ",
+"az": "子烈",
+"ef": "Sun",
+"eg": "Xiu",
+"ea": "Zilie",
+"show": "Sun Xiu",
+"note": "RTK8R (new)",
+"refs": [
+"T489"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫権",
+"fam": "孫",
+"giv": "権",
+"kana": "ｿﾝｹﾝ",
+"az": "仲謀",
+"ef": "Sun",
+"eg": "Quan",
+"ea": "Zhongmou",
+"show": "Sun Quan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M8",
+"T235"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫堅",
+"fam": "孫",
+"giv": "堅",
+"kana": "ｿﾝｹﾝ",
+"az": "文台",
+"ef": "Sun",
+"eg": "Jian",
+"ea": "Wentai",
+"show": "Sun Jian",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M102",
+"T233"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫乾",
+"fam": "孫",
+"giv": "乾",
+"kana": "ｿﾝｹﾝ",
+"az": "公祐",
+"ef": "Sun",
+"eg": "Qian",
+"ea": "Gongyou",
+"show": "Sun Qian",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M103",
+"T234"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫皎",
+"fam": "孫",
+"giv": "皎",
+"kana": "ｿﾝｺｳ",
+"az": "叔朗",
+"ef": "Sun",
+"eg": "Jiao",
+"ea": "Shulang",
+"show": "Sun Jiao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M244",
+"T236"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫皓",
+"fam": "孫",
+"giv": "皓",
+"kana": "ｿﾝｺｳ",
+"az": "元宗",
+"ef": "Sun",
+"eg": "Hao",
+"ea": "Yuanzong",
+"show": "Sun Hao",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T494"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫策",
+"fam": "孫",
+"giv": "策",
+"kana": "ｿﾝｻｸ",
+"az": "伯符",
+"ef": "Sun",
+"eg": "Ce",
+"ea": "Bofu",
+"show": "Sun Ce",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M245",
+"T237"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫峻",
+"fam": "孫",
+"giv": "峻",
+"kana": "ｿﾝｼｭﾝ",
+"az": "子遠",
+"ef": "Sun",
+"eg": "Jun",
+"ea": "Ziyuan",
+"show": "Sun Jun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"T506"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫韶",
+"fam": "孫",
+"giv": "韶",
+"kana": "ｿﾝｼｮｳ",
+"az": "公礼",
+"ef": "Sun",
+"eg": "Shao",
+"ea": "Gongli",
+"show": "Sun Shao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M256",
+"T238"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫尚香",
+"fam": "孫",
+"giv": "尚香",
+"kana": "ｿﾝｼｮｳｺｳ",
+"az": "",
+"ef": "Sun",
+"eg": "Shangxiang",
+"ea": "",
+"show": "Sun Shangxiang",
+"note": "RTK8R",
+"refs": [
+"M191",
+"M591",
+"T818"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫静",
+"fam": "孫",
+"giv": "静",
+"kana": "ｿﾝｾｲ",
+"az": "幼台",
+"ef": "Sun",
+"eg": "Jing",
+"ea": "Youtai",
+"show": "Sun Jing",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M104",
+"T239"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫仲",
+"fam": "孫",
+"giv": "仲",
+"kana": "ｿﾝﾁｭｳ",
+"az": "",
+"ef": "Sun",
+"eg": "Zhong",
+"ea": "",
+"show": "Sun Zhong",
+"note": "RTK8R",
+"refs": [
+"M105",
+"T240"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫綝",
+"fam": "孫",
+"giv": "綝",
+"kana": "ｿﾝﾁﾝ",
+"az": "子通",
+"ef": "Sun",
+"eg": "Chen",
+"ea": "Zitong",
+"show": "Sun Chen",
+"note": "RTK8R (new)",
+"refs": [
+"T507"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫登",
+"fam": "孫",
+"giv": "登",
+"kana": "ｿﾝﾄｳ",
+"az": "子高",
+"ef": "Sun",
+"eg": "Deng",
+"ea": "Zigao",
+"show": "Sun Deng",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M388",
+"T241"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫臏",
+"fam": "孫",
+"giv": "臏",
+"kana": "ｿﾝﾋﾟﾝ",
+"az": "",
+"ef": "Sun",
+"eg": "Bin",
+"ea": "",
+"show": "Sun Bin",
+"note": "RTK8R",
+"refs": [
+"M552",
+"T1164"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫瑜",
+"fam": "孫",
+"giv": "瑜",
+"kana": "ｿﾝﾕ",
+"az": "仲異",
+"ef": "Sun",
+"eg": "Yu",
+"ea": "Zhongyi",
+"show": "Sun Yu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M246",
+"T242"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫翊",
+"fam": "孫",
+"giv": "翊",
+"kana": "ｿﾝﾖｸ",
+"az": "叔弼",
+"ef": "Sun",
+"eg": "Yi",
+"ea": "Shubi",
+"show": "Sun Yi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M257",
+"T243"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫亮",
+"fam": "孫",
+"giv": "亮",
+"kana": "ｿﾝﾘｮｳ",
+"az": "子明",
+"ef": "Sun",
+"eg": "Liang",
+"ea": "Ziming",
+"show": "Sun Liang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"T492"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫礼",
+"fam": "孫",
+"giv": "礼",
+"kana": "ｿﾝﾚｲ",
+"az": "徳達",
+"ef": "Sun",
+"eg": "Li",
+"ea": "Deda",
+"show": "Sun Li",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M440",
+"T244"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫魯育",
+"fam": "孫",
+"giv": "魯育",
+"kana": "ｿﾝﾛｲｸ",
+"az": "小虎",
+"ef": "Sun",
+"eg": "Luyu",
+"ea": "Xiaohu",
+"show": "Sun Luyu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M428",
+"T819"
+]
+},
+{
+"grp": "officer",
+"kanji": "孫魯班",
+"fam": "孫",
+"giv": "魯班",
+"kana": "ｿﾝﾛﾊﾝ",
+"az": "大虎",
+"ef": "Sun",
+"eg": "Luban",
+"ea": "Dahu",
+"show": "Sun Luban",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M429",
+"T820"
+]
+},
+{
+"grp": "officer",
+"kanji": "臧覇",
+"fam": "臧",
+"giv": "覇",
+"kana": "ｿﾞｳﾊ",
+"az": "宣高",
+"ef": "Zang",
+"eg": "Ba",
+"ea": "Xuangao",
+"show": "Zang Ba",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M220",
+"T226"
+]
+},
+{
+"grp": "officer",
+"kanji": "戴員",
+"fam": "戴",
+"giv": "員",
+"kana": "ﾀｲｳﾝ",
+"az": "",
+"ef": "Dai",
+"eg": "Yuan",
+"ea": "",
+"show": "Dai Yuan",
+"note": "RTK8R",
+"refs": [
+"M266",
+"T447"
+]
+},
+{
+"grp": "officer",
+"kanji": "太史享",
+"fam": "太史",
+"giv": "享",
+"kana": "ﾀｲｼｷｮｳ",
+"az": "元復",
+"ef": "Taishi",
+"eg": "Xiang",
+"ea": "Yuanfu",
+"show": "Taishi Xiang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M518",
+"T468"
+]
+},
+{
+"grp": "officer",
+"kanji": "太史慈",
+"fam": "太史",
+"giv": "慈",
+"kana": "ﾀｲｼｼﾞ",
+"az": "子義",
+"ef": "Taishi",
+"eg": "Ci",
+"ea": "Ziyi",
+"show": "Taishi Ci",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M106",
+"M197",
+"T245"
+]
+},
+{
+"grp": "officer",
+"kanji": "戴陵",
+"fam": "戴",
+"giv": "陵",
+"kana": "ﾀｲﾘｮｳ",
+"az": "",
+"ef": "Dai",
+"eg": "Ling",
+"ea": "",
+"show": "Dai Ling",
+"note": "RTK8R",
+"refs": [
+"M423",
+"T247"
+]
+},
+{
+"grp": "officer",
+"kanji": "譚雄",
+"fam": "譚",
+"giv": "雄",
+"kana": "ﾀﾝﾕｳ",
+"az": "",
+"ef": "Tan",
+"eg": "Xiong",
+"ea": "",
+"show": "Tan Xiong",
+"note": "RTK8R",
+"refs": [
+"M366",
+"T249"
+]
+},
+{
+"grp": "officer",
+"kanji": "大喬",
+"fam": "大",
+"giv": "喬",
+"kana": "ﾀﾞｲｷｮｳ",
+"az": "",
+"ef": "Da",
+"eg": "Qiao",
+"ea": "",
+"show": "Da Qiao",
+"note": "RTK8R",
+"refs": [
+"M253",
+"T821"
+]
+},
+{
+"grp": "officer",
+"kanji": "張允",
+"fam": "張",
+"giv": "允",
+"kana": "ﾁｮｳｲﾝ",
+"az": "",
+"ef": "Zhang",
+"eg": "Yun",
+"ea": "",
+"show": "Zhang Yun",
+"note": "RTK8R",
+"refs": [
+"M296",
+"T250"
+]
+},
+{
+"grp": "officer",
+"kanji": "趙雲",
+"fam": "趙",
+"giv": "雲",
+"kana": "ﾁｮｳｳﾝ",
+"az": "子龍",
+"ef": "Zhao",
+"eg": "Yun",
+"ea": "Zilong",
+"show": "Zhao Yun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M107",
+"M196",
+"M590",
+"T251"
+]
+},
+{
+"grp": "officer",
+"kanji": "張英",
+"fam": "張",
+"giv": "英",
+"kana": "ﾁｮｳｴｲ",
+"az": "",
+"ef": "Zhang",
+"eg": "Ying",
+"ea": "",
+"show": "Zhang Ying",
+"note": "RTK8R",
+"refs": [
+"M108",
+"T253"
+]
+},
+{
+"grp": "officer",
+"kanji": "張衛",
+"fam": "張",
+"giv": "衛",
+"kana": "ﾁｮｳｴｲ",
+"az": "",
+"ef": "Zhang",
+"eg": "Wei",
+"ea": "",
+"show": "Zhang Wei",
+"note": "RTK8R",
+"refs": [
+"M280",
+"T252"
+]
+},
+{
+"grp": "officer",
+"kanji": "張燕",
+"fam": "張",
+"giv": "燕",
+"kana": "ﾁｮｳｴﾝ",
+"az": "",
+"ef": "Zhang",
+"eg": "Yan",
+"ea": "",
+"show": "Zhang Yan",
+"note": "RTK8R",
+"refs": [
+"M109",
+"T254"
+]
+},
+{
+"grp": "officer",
+"kanji": "張横",
+"fam": "張",
+"giv": "横",
+"kana": "ﾁｮｳｵｳ",
+"az": "",
+"ef": "Zhang",
+"eg": "Heng",
+"ea": "",
+"show": "Zhang Heng",
+"note": "RTK8R",
+"refs": [
+"M269",
+"T255"
+]
+},
+{
+"grp": "officer",
+"kanji": "張温",
+"fam": "張",
+"giv": "温",
+"kana": "ﾁｮｳｵﾝ",
+"az": "恵恕",
+"ef": "Zhang",
+"eg": "Wen",
+"ea": "Huishu",
+"show": "Zhang Wen",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M477",
+"T256"
+]
+},
+{
+"grp": "officer",
+"kanji": "張角",
+"fam": "張",
+"giv": "角",
+"kana": "ﾁｮｳｶｸ",
+"az": "",
+"ef": "Zhang",
+"eg": "Jiao",
+"ea": "",
+"show": "Zhang Jiao",
+"note": "RTK8R",
+"refs": [
+"M111",
+"M202",
+"T258"
+]
+},
+{
+"grp": "officer",
+"kanji": "張闓",
+"fam": "張",
+"giv": "闓",
+"kana": "ﾁｮｳｶﾞｲ",
+"az": "",
+"ef": "Zhang",
+"eg": "Kai",
+"ea": "",
+"show": "Zhang Kai",
+"note": "RTK8R",
+"refs": [
+"M110",
+"T257"
+]
+},
+{
+"grp": "officer",
+"kanji": "張既",
+"fam": "張",
+"giv": "既",
+"kana": "ﾁｮｳｷ",
+"az": "徳容",
+"ef": "Zhang",
+"eg": "Ji",
+"ea": "Derong",
+"show": "Zhang Ji",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M112",
+"T259"
+]
+},
+{
+"grp": "officer",
+"kanji": "張休",
+"fam": "張",
+"giv": "休",
+"kana": "ﾁｮｳｷｭｳ",
+"az": "叔嗣",
+"ef": "Zhang",
+"eg": "Xiu",
+"ea": "Shusi",
+"show": "Zhang Xiu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M519",
+"T469"
+]
+},
+{
+"grp": "officer",
+"kanji": "張挙",
+"fam": "張",
+"giv": "挙",
+"kana": "ﾁｮｳｷｮ",
+"az": "",
+"ef": "Zhang",
+"eg": "Ju",
+"ea": "",
+"show": "Zhang Ju",
+"note": "RTK8R (new)",
+"refs": [
+"T539"
+]
+},
+{
+"grp": "officer",
+"kanji": "張儀",
+"fam": "張",
+"giv": "儀",
+"kana": "ﾁｮｳｷﾞ",
+"az": "",
+"ef": "Zhang",
+"eg": "Yi",
+"ea": "",
+"show": "Zhang Yi",
+"note": "RTK8R",
+"refs": [
+"M555",
+"T1167"
+]
+},
+{
+"grp": "officer",
+"kanji": "張嶷",
+"fam": "張",
+"giv": "嶷",
+"kana": "ﾁｮｳｷﾞｮｸ",
+"az": "伯岐",
+"ef": "Zhang",
+"eg": "Yi",
+"ea": "Boqi",
+"show": "Zhang Yi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M441",
+"T260"
+]
+},
+{
+"grp": "officer",
+"kanji": "張勳",
+"fam": "張",
+"giv": "勳",
+"kana": "ﾁｮｳｸﾝ",
+"az": "",
+"ef": "Zhang",
+"eg": "Xun",
+"ea": "",
+"show": "Zhang Xun",
+"note": "RTK8R",
+"refs": [
+"M113",
+"T261"
+]
+},
+{
+"grp": "officer",
+"kanji": "張虎",
+"fam": "張",
+"giv": "虎",
+"kana": "ﾁｮｳｺ",
+"az": "",
+"ef": "Zhang",
+"eg": "Hu",
+"ea": "",
+"show": "Zhang Hu",
+"note": "RTK8R",
+"refs": [
+"M520",
+"T470"
+]
+},
+{
+"grp": "officer",
+"kanji": "趙弘",
+"fam": "趙",
+"giv": "弘",
+"kana": "ﾁｮｳｺｳ",
+"az": "",
+"ef": "Zhao",
+"eg": "Hong",
+"ea": "",
+"show": "Zhao Hong",
+"note": "RTK8R",
+"refs": [
+"M114",
+"T264"
+]
+},
+{
+"grp": "officer",
+"kanji": "張郃",
+"fam": "張",
+"giv": "郃",
+"kana": "ﾁｮｳｺｳ",
+"az": "儁乂",
+"ef": "Zhang",
+"eg": "He",
+"ea": "Junyi",
+"show": "Zhang He",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M233",
+"T263"
+]
+},
+{
+"grp": "officer",
+"kanji": "張紘",
+"fam": "張",
+"giv": "紘",
+"kana": "ﾁｮｳｺｳ",
+"az": "子綱",
+"ef": "Zhang",
+"eg": "Hong",
+"ea": "Zigang",
+"show": "Zhang Hong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M247",
+"T262"
+]
+},
+{
+"grp": "officer",
+"kanji": "趙広",
+"fam": "趙",
+"giv": "広",
+"kana": "ﾁｮｳｺｳ",
+"az": "",
+"ef": "Zhao",
+"eg": "Guang",
+"ea": "",
+"show": "Zhao Guang",
+"note": "RTK8R",
+"refs": [
+"M521",
+"T471"
+]
+},
+{
+"grp": "officer",
+"kanji": "張繍",
+"fam": "張",
+"giv": "繍",
+"kana": "ﾁｮｳｼｭｳ",
+"az": "",
+"ef": "Zhang",
+"eg": "Xiu",
+"ea": "",
+"show": "Zhang Xiu",
+"note": "RTK8R",
+"refs": [
+"M116",
+"T266"
+]
+},
+{
+"grp": "officer",
+"kanji": "張緝",
+"fam": "張",
+"giv": "緝",
+"kana": "ﾁｮｳｼｭｳ",
+"az": "敬仲",
+"ef": "Zhang",
+"eg": "Ji",
+"ea": "Jingzhong",
+"show": "Zhang Ji",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M522",
+"T472"
+]
+},
+{
+"grp": "officer",
+"kanji": "張春華",
+"fam": "張",
+"giv": "春華",
+"kana": "ﾁｮｳｼｭﾝｶ",
+"az": "",
+"ef": "Zhang",
+"eg": "Chunhua",
+"ea": "",
+"show": "Zhang Chunhua",
+"note": "RTK8R",
+"refs": [
+"M442",
+"T823"
+]
+},
+{
+"grp": "officer",
+"kanji": "張昭",
+"fam": "張",
+"giv": "昭",
+"kana": "ﾁｮｳｼｮｳ",
+"az": "子布",
+"ef": "Zhang",
+"eg": "Zhao",
+"ea": "Zibu",
+"show": "Zhang Zhao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M248",
+"T267"
+]
+},
+{
+"grp": "officer",
+"kanji": "張松",
+"fam": "張",
+"giv": "松",
+"kana": "ﾁｮｳｼｮｳ",
+"az": "永年",
+"ef": "Zhang",
+"eg": "Song",
+"ea": "Yongnian",
+"show": "Zhang Song",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M346",
+"T268"
+]
+},
+{
+"grp": "officer",
+"kanji": "張承",
+"fam": "張",
+"giv": "承",
+"kana": "ﾁｮｳｼｮｳ",
+"az": "仲嗣",
+"ef": "Zhang",
+"eg": "Cheng",
+"ea": "Zhongsi",
+"show": "Zhang Cheng",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M523",
+"T473"
+]
+},
+{
+"grp": "officer",
+"kanji": "張紹",
+"fam": "張",
+"giv": "紹",
+"kana": "ﾁｮｳｼｮｳ",
+"az": "",
+"ef": "Zhang",
+"eg": "Shao",
+"ea": "",
+"show": "Zhang Shao",
+"note": "RTK8R",
+"refs": [
+"M524",
+"T474"
+]
+},
+{
+"grp": "officer",
+"kanji": "趙勝",
+"fam": "趙",
+"giv": "勝",
+"kana": "ﾁｮｳｼｮｳ",
+"az": "",
+"ef": "Zhao",
+"eg": "Sheng",
+"ea": "",
+"show": "Zhao Sheng",
+"note": "RTK8R",
+"refs": [
+"M569",
+"T1181"
+]
+},
+{
+"grp": "officer",
+"kanji": "張純",
+"fam": "張",
+"giv": "純",
+"kana": "ﾁｮｳｼﾞｭﾝ",
+"az": "",
+"ef": "Zhang",
+"eg": "Chun",
+"ea": "",
+"show": "Zhang Chun",
+"note": "RTK8R",
+"refs": [
+"T540"
+]
+},
+{
+"grp": "officer",
+"kanji": "張讓",
+"fam": "張",
+"giv": "讓",
+"kana": "ﾁｮｳｼﾞｮｳ",
+"az": "",
+"ef": "Zhang",
+"eg": "Rang",
+"ea": "",
+"show": "Zhang Rang",
+"note": "RTK8R (new)",
+"refs": [
+"T1305"
+]
+},
+{
+"grp": "officer",
+"kanji": "張任",
+"fam": "張",
+"giv": "任",
+"kana": "ﾁｮｳｼﾞﾝ",
+"az": "",
+"ef": "Zhang",
+"eg": "Ren",
+"ea": "",
+"show": "Zhang Ren",
+"note": "RTK8R",
+"refs": [
+"M347",
+"T269"
+]
+},
+{
+"grp": "officer",
+"kanji": "張済",
+"fam": "張",
+"giv": "済",
+"kana": "ﾁｮｳｾｲ",
+"az": "",
+"ef": "Zhang",
+"eg": "Ji",
+"ea": "",
+"show": "Zhang Ji",
+"note": "RTK8R",
+"refs": [
+"M115",
+"T265"
+]
+},
+{
+"grp": "officer",
+"kanji": "貂蝉",
+"fam": "貂",
+"giv": "蝉",
+"kana": "ﾁｮｳｾﾝ",
+"az": "",
+"ef": "Diaochan",
+"eg": "",
+"ea": "",
+"show": "Diaochan",
+"note": "RTK8R",
+"refs": [
+"M4",
+"M192",
+"T824"
+]
+},
+{
+"grp": "officer",
+"kanji": "張達",
+"fam": "張",
+"giv": "達",
+"kana": "ﾁｮｳﾀﾂ",
+"az": "",
+"ef": "Zhang",
+"eg": "Da",
+"ea": "",
+"show": "Zhang Da",
+"note": "RTK8R",
+"refs": [
+"M264",
+"T445"
+]
+},
+{
+"grp": "officer",
+"kanji": "張悌",
+"fam": "張",
+"giv": "悌",
+"kana": "ﾁｮｳﾃｲ",
+"az": "巨先",
+"ef": "Zhang",
+"eg": "Ti",
+"ea": "Juxian",
+"show": "Zhang Ti",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M478",
+"T270"
+]
+},
+{
+"grp": "officer",
+"kanji": "趙統",
+"fam": "趙",
+"giv": "統",
+"kana": "ﾁｮｳﾄｳ",
+"az": "",
+"ef": "Zhao",
+"eg": "Tong",
+"ea": "",
+"show": "Zhao Tong",
+"note": "RTK8R",
+"refs": [
+"M525",
+"T475"
+]
+},
+{
+"grp": "officer",
+"kanji": "趙範",
+"fam": "趙",
+"giv": "範",
+"kana": "ﾁｮｳﾊﾝ",
+"az": "",
+"ef": "Zhao",
+"eg": "Fan",
+"ea": "",
+"show": "Zhao Fan",
+"note": "RTK8R",
+"refs": [
+"M332",
+"T272"
+]
+},
+{
+"grp": "officer",
+"kanji": "張邈",
+"fam": "張",
+"giv": "邈",
+"kana": "ﾁｮｳﾊﾞｸ",
+"az": "孟卓",
+"ef": "Zhang",
+"eg": "Miao",
+"ea": "Mengzhuo",
+"show": "Zhang Miao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M117",
+"T271"
+]
+},
+{
+"grp": "officer",
+"kanji": "張飛",
+"fam": "張",
+"giv": "飛",
+"kana": "ﾁｮｳﾋ",
+"az": "翼徳",
+"ef": "Zhang",
+"eg": "Fei",
+"ea": "Yide",
+"show": "Zhang Fei",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M118",
+"M199",
+"T273"
+]
+},
+{
+"grp": "officer",
+"kanji": "張宝",
+"fam": "張",
+"giv": "宝",
+"kana": "ﾁｮｳﾎｳ",
+"az": "",
+"ef": "Zhang",
+"eg": "Bao",
+"ea": "",
+"show": "Zhang Bao",
+"note": "RTK8R",
+"refs": [
+"M119",
+"T275"
+]
+},
+{
+"grp": "officer",
+"kanji": "張苞",
+"fam": "張",
+"giv": "苞",
+"kana": "ﾁｮｳﾎｳ",
+"az": "",
+"ef": "Zhang",
+"eg": "Bao",
+"ea": "",
+"show": "Zhang Bao",
+"note": "RTK8R",
+"refs": [
+"M258",
+"T274"
+]
+},
+{
+"grp": "officer",
+"kanji": "張曼成",
+"fam": "張",
+"giv": "曼成",
+"kana": "ﾁｮｳﾏﾝｾｲ",
+"az": "",
+"ef": "Zhang",
+"eg": "Mancheng",
+"ea": "",
+"show": "Zhang Mancheng",
+"note": "RTK8R",
+"refs": [
+"M120",
+"T276"
+]
+},
+{
+"grp": "officer",
+"kanji": "張楊",
+"fam": "張",
+"giv": "楊",
+"kana": "ﾁｮｳﾖｳ",
+"az": "雅叔",
+"ef": "Zhang",
+"eg": "Yang",
+"ea": "Yashu",
+"show": "Zhang Yang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M121",
+"T277"
+]
+},
+{
+"grp": "officer",
+"kanji": "趙雍",
+"fam": "趙",
+"giv": "雍",
+"kana": "ﾁｮｳﾖｳ",
+"az": "",
+"ef": "Zhao",
+"eg": "Yong",
+"ea": "",
+"show": "Zhao Yong",
+"note": "RTK8R",
+"refs": [
+"M566",
+"T1178"
+]
+},
+{
+"grp": "officer",
+"kanji": "張翼",
+"fam": "張",
+"giv": "翼",
+"kana": "ﾁｮｳﾖｸ",
+"az": "伯恭",
+"ef": "Zhang",
+"eg": "Yi",
+"ea": "Bogong",
+"show": "Zhang Yi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M464",
+"T278"
+]
+},
+{
+"grp": "officer",
+"kanji": "張遼",
+"fam": "張",
+"giv": "遼",
+"kana": "ﾁｮｳﾘｮｳ",
+"az": "文遠",
+"ef": "Zhang",
+"eg": "Liao",
+"ea": "Wenyuan",
+"show": "Zhang Liao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M122",
+"T279"
+]
+},
+{
+"grp": "officer",
+"kanji": "張梁",
+"fam": "張",
+"giv": "梁",
+"kana": "ﾁｮｳﾘｮｳ",
+"az": "",
+"ef": "Zhang",
+"eg": "Liang",
+"ea": "",
+"show": "Zhang Liang",
+"note": "RTK8R",
+"refs": [
+"M123",
+"T280"
+]
+},
+{
+"grp": "officer",
+"kanji": "張良",
+"fam": "張",
+"giv": "良",
+"kana": "ﾁｮｳﾘｮｳ",
+"az": "子房",
+"ef": "Zhang",
+"eg": "Liang",
+"ea": "Zifang",
+"show": "Zhang Liang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M541",
+"T1153"
+]
+},
+{
+"grp": "officer",
+"kanji": "趙累",
+"fam": "趙",
+"giv": "累",
+"kana": "ﾁｮｳﾙｲ",
+"az": "",
+"ef": "Zhao",
+"eg": "Lei",
+"ea": "",
+"show": "Zhao Lei",
+"note": "RTK8R",
+"refs": [
+"M367",
+"T281"
+]
+},
+{
+"grp": "officer",
+"kanji": "張魯",
+"fam": "張",
+"giv": "魯",
+"kana": "ﾁｮｳﾛ",
+"az": "公祺",
+"ef": "Zhang",
+"eg": "Lu",
+"ea": "Gongqi",
+"show": "Zhang Lu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M124",
+"T282"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳横",
+"fam": "陳",
+"giv": "横",
+"kana": "ﾁﾝｵｳ",
+"az": "",
+"ef": "Chen",
+"eg": "Heng",
+"ea": "",
+"show": "Chen Heng",
+"note": "RTK8R",
+"refs": [
+"M249",
+"T283"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳応",
+"fam": "陳",
+"giv": "応",
+"kana": "ﾁﾝｵｳ",
+"az": "",
+"ef": "Chen",
+"eg": "Ying",
+"ea": "",
+"show": "Chen Ying",
+"note": "RTK8R",
+"refs": [
+"M333",
+"T284"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳紀",
+"fam": "陳",
+"giv": "紀",
+"kana": "ﾁﾝｷ",
+"az": "",
+"ef": "Chen",
+"eg": "Ji",
+"ea": "",
+"show": "Chen Ji",
+"note": "RTK8R",
+"refs": [
+"M125",
+"T285"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳宮",
+"fam": "陳",
+"giv": "宮",
+"kana": "ﾁﾝｷｭｳ",
+"az": "公台",
+"ef": "Chen",
+"eg": "Gong",
+"ea": "Gongtai",
+"show": "Chen Gong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M126",
+"T286"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳矯",
+"fam": "陳",
+"giv": "矯",
+"kana": "ﾁﾝｷｮｳ",
+"az": "季弼",
+"ef": "Chen",
+"eg": "Jiao",
+"ea": "Jibi",
+"show": "Chen Jiao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M334",
+"T287"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳羣",
+"fam": "陳",
+"giv": "羣",
+"kana": "ﾁﾝｸﾞﾝ",
+"az": "長文",
+"ef": "Chen",
+"eg": "Qun",
+"ea": "Changwen",
+"show": "Chen Qun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M127",
+"T288"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳珪",
+"fam": "陳",
+"giv": "珪",
+"kana": "ﾁﾝｹｲ",
+"az": "漢瑜",
+"ef": "Chen",
+"eg": "Gui",
+"ea": "Hanyu",
+"show": "Chen Gui",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M128",
+"T289"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳騫",
+"fam": "陳",
+"giv": "騫",
+"kana": "ﾁﾝｹﾝ",
+"az": "休淵",
+"ef": "Chen",
+"eg": "Qian",
+"ea": "Xiuyuan",
+"show": "Chen Qian",
+"note": "RTK8R (new)",
+"refs": [
+"T509"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳式",
+"fam": "陳",
+"giv": "式",
+"kana": "ﾁﾝｼｮｸ",
+"az": "",
+"ef": "Chen",
+"eg": "Shi",
+"ea": "",
+"show": "Chen Shi",
+"note": "RTK8R",
+"refs": [
+"M487",
+"T290"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳震",
+"fam": "陳",
+"giv": "震",
+"kana": "ﾁﾝｼﾝ",
+"az": "孝起",
+"ef": "Chen",
+"eg": "Zhen",
+"ea": "Xiaoqi",
+"show": "Chen Zhen",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M129",
+"T291"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳泰",
+"fam": "陳",
+"giv": "泰",
+"kana": "ﾁﾝﾀｲ",
+"az": "玄伯",
+"ef": "Chen",
+"eg": "Tai",
+"ea": "Xuanbo",
+"show": "Chen Tai",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M465",
+"T292"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳登",
+"fam": "陳",
+"giv": "登",
+"kana": "ﾁﾝﾄｳ",
+"az": "元龍",
+"ef": "Chen",
+"eg": "Deng",
+"ea": "Yuanlong",
+"show": "Chen Deng",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M130",
+"T293"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳到",
+"fam": "陳",
+"giv": "到",
+"kana": "ﾁﾝﾄｳ",
+"az": "叔至",
+"ef": "Chen",
+"eg": "Dao",
+"ea": "Shuzhi",
+"show": "Chen Dao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M131",
+"T294"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳表",
+"fam": "陳",
+"giv": "表",
+"kana": "ﾁﾝﾋｮｳ",
+"az": "文奥",
+"ef": "Chen",
+"eg": "Biao",
+"ea": "Wenao",
+"show": "Chen Biao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M526",
+"T476"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳武",
+"fam": "陳",
+"giv": "武",
+"kana": "ﾁﾝﾌﾞ",
+"az": "子烈",
+"ef": "Chen",
+"eg": "Wu",
+"ea": "Zilie",
+"show": "Chen Wu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M250",
+"T295"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳蘭",
+"fam": "陳",
+"giv": "蘭",
+"kana": "ﾁﾝﾗﾝ",
+"az": "",
+"ef": "Chen",
+"eg": "Lan",
+"ea": "",
+"show": "Chen Lan",
+"note": "RTK8R",
+"refs": [
+"M132",
+"T296"
+]
+},
+{
+"grp": "officer",
+"kanji": "陳琳",
+"fam": "陳",
+"giv": "琳",
+"kana": "ﾁﾝﾘﾝ",
+"az": "孔璋",
+"ef": "Chen",
+"eg": "Lin",
+"ea": "Kongzhang",
+"show": "Chen Lin",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M133",
+"T297"
+]
+},
+{
+"grp": "officer",
+"kanji": "程昱",
+"fam": "程",
+"giv": "昱",
+"kana": "ﾃｲｲｸ",
+"az": "仲徳",
+"ef": "Cheng",
+"eg": "Yu",
+"ea": "Zhongde",
+"show": "Cheng Yu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M134",
+"T298"
+]
+},
+{
+"grp": "officer",
+"kanji": "程遠志",
+"fam": "程",
+"giv": "遠志",
+"kana": "ﾃｲｴﾝｼ",
+"az": "",
+"ef": "Cheng",
+"eg": "Yuanzhi",
+"ea": "",
+"show": "Cheng Yuanzhi",
+"note": "RTK8R",
+"refs": [
+"M135",
+"T299"
+]
+},
+{
+"grp": "officer",
+"kanji": "程銀",
+"fam": "程",
+"giv": "銀",
+"kana": "ﾃｲｷﾞﾝ",
+"az": "",
+"ef": "Cheng",
+"eg": "Yin",
+"ea": "",
+"show": "Cheng Yin",
+"note": "RTK8R",
+"refs": [
+"M270",
+"T300"
+]
+},
+{
+"grp": "officer",
+"kanji": "丁原",
+"fam": "丁",
+"giv": "原",
+"kana": "ﾃｲｹﾞﾝ",
+"az": "建陽",
+"ef": "Ding",
+"eg": "Yuan",
+"ea": "Jianyang",
+"show": "Ding Yuan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M136",
+"T301"
+]
+},
+{
+"grp": "officer",
+"kanji": "程普",
+"fam": "程",
+"giv": "普",
+"kana": "ﾃｲﾌ",
+"az": "徳謀",
+"ef": "Cheng",
+"eg": "Pu",
+"ea": "Demou",
+"show": "Cheng Pu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M137",
+"M201",
+"T302"
+]
+},
+{
+"grp": "officer",
+"kanji": "程武",
+"fam": "程",
+"giv": "武",
+"kana": "ﾃｲﾌﾞ",
+"az": "",
+"ef": "Cheng",
+"eg": "Wu",
+"ea": "",
+"show": "Cheng Wu",
+"note": "RTK8R",
+"refs": [
+"M527",
+"T477"
+]
+},
+{
+"grp": "officer",
+"kanji": "丁奉",
+"fam": "丁",
+"giv": "奉",
+"kana": "ﾃｲﾎｳ",
+"az": "承淵",
+"ef": "Ding",
+"eg": "Feng",
+"ea": "Chengyuan",
+"show": "Ding Feng",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M335",
+"T303"
+]
+},
+{
+"grp": "officer",
+"kanji": "丁封",
+"fam": "丁",
+"giv": "封",
+"kana": "ﾃｲﾎｳ",
+"az": "",
+"ef": "Ding",
+"eg": "Feng",
+"ea": "",
+"show": "Ding Feng",
+"note": "RTK8R",
+"refs": [
+"M528",
+"T478"
+]
+},
+{
+"grp": "officer",
+"kanji": "徹里吉",
+"fam": "徹",
+"giv": "里吉",
+"kana": "ﾃﾂﾘｷﾂ",
+"az": "",
+"ef": "Che",
+"eg": "Liji",
+"ea": "",
+"show": "Che Liji",
+"note": "RTK8R (new)",
+"refs": [
+"T547"
+]
+},
+{
+"grp": "officer",
+"kanji": "典韋",
+"fam": "典",
+"giv": "韋",
+"kana": "ﾃﾝｲ",
+"az": "",
+"ef": "Dian",
+"eg": "Wei",
+"ea": "",
+"show": "Dian Wei",
+"note": "RTK8R",
+"refs": [
+"M138",
+"M195",
+"T304"
+]
+},
+{
+"grp": "officer",
+"kanji": "典満",
+"fam": "典",
+"giv": "満",
+"kana": "ﾃﾝﾏﾝ",
+"az": "",
+"ef": "Dian",
+"eg": "Man",
+"ea": "",
+"show": "Dian Man",
+"note": "RTK8R",
+"refs": [
+"M529",
+"T479"
+]
+},
+{
+"grp": "officer",
+"kanji": "田因斉",
+"fam": "田",
+"giv": "因斉",
+"kana": "ﾃﾞﾝｲﾝｾｲ",
+"az": "",
+"ef": "Tian",
+"eg": "Yinqi",
+"ea": "",
+"show": "Tian Yinqi",
+"note": "RTK8R",
+"refs": [
+"M561",
+"T1173"
+]
+},
+{
+"grp": "officer",
+"kanji": "田楷",
+"fam": "田",
+"giv": "楷",
+"kana": "ﾃﾞﾝｶｲ",
+"az": "",
+"ef": "Tian",
+"eg": "Kai",
+"ea": "",
+"show": "Tian Kai",
+"note": "RTK8R",
+"refs": [
+"M139",
+"T305"
+]
+},
+{
+"grp": "officer",
+"kanji": "田忌",
+"fam": "田",
+"giv": "忌",
+"kana": "ﾃﾞﾝｷ",
+"az": "",
+"ef": "Tian",
+"eg": "Ji",
+"ea": "",
+"show": "Tian Ji",
+"note": "RTK8R",
+"refs": [
+"M564",
+"T1176"
+]
+},
+{
+"grp": "officer",
+"kanji": "田単",
+"fam": "田",
+"giv": "単",
+"kana": "ﾃﾞﾝﾀﾝ",
+"az": "",
+"ef": "Tian",
+"eg": "Dan",
+"ea": "",
+"show": "Tian Dan",
+"note": "Usual spelling, not RTK8R",
+"refs": [
+"M563",
+"T1175"
+]
+},
+{
+"grp": "officer",
+"kanji": "田疇",
+"fam": "田",
+"giv": "疇",
+"kana": "ﾃﾞﾝﾁｭｳ",
+"az": "子泰",
+"ef": "Tian",
+"eg": "Chou",
+"ea": "Zitai",
+"show": "Tian Chou",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M140",
+"T306"
+]
+},
+{
+"grp": "officer",
+"kanji": "田文",
+"fam": "田",
+"giv": "文",
+"kana": "ﾃﾞﾝﾌﾞﾝ",
+"az": "",
+"ef": "Tian",
+"eg": "Wen",
+"ea": "",
+"show": "Tian Wen",
+"note": "RTK8R",
+"refs": [
+"M562",
+"T1174"
+]
+},
+{
+"grp": "officer",
+"kanji": "田豊",
+"fam": "田",
+"giv": "豊",
+"kana": "ﾃﾞﾝﾎﾟｳ",
+"az": "元皓",
+"ef": "Tian",
+"eg": "Feng",
+"ea": "Yuanhao",
+"show": "Tian Feng",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M141",
+"T307"
+]
+},
+{
+"grp": "officer",
+"kanji": "田豫",
+"fam": "田",
+"giv": "豫",
+"kana": "ﾃﾞﾝﾖ",
+"az": "国讓",
+"ef": "Tian",
+"eg": "Yu",
+"ea": "Guorang",
+"show": "Tian Yu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M142",
+"T308"
+]
+},
+{
+"grp": "officer",
+"kanji": "董允",
+"fam": "董",
+"giv": "允",
+"kana": "ﾄｳｲﾝ",
+"az": "休昭",
+"ef": "Dong",
+"eg": "Yun",
+"ea": "Xiuzhao",
+"show": "Dong Yun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M488",
+"T309"
+]
+},
+{
+"grp": "officer",
+"kanji": "董和",
+"fam": "董",
+"giv": "和",
+"kana": "ﾄｳｶ",
+"az": "幼宰",
+"ef": "Dong",
+"eg": "He",
+"ea": "Youzai",
+"show": "Dong He",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M489",
+"T310"
+]
+},
+{
+"grp": "officer",
+"kanji": "鄧艾",
+"fam": "鄧",
+"giv": "艾",
+"kana": "ﾄｳｶﾞｲ",
+"az": "士載",
+"ef": "Deng",
+"eg": "Ai",
+"ea": "Shizai",
+"show": "Deng Ai",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M479",
+"T311"
+]
+},
+{
+"grp": "officer",
+"kanji": "董厥",
+"fam": "董",
+"giv": "厥",
+"kana": "ﾄｳｹﾂ",
+"az": "龔襲",
+"ef": "Dong",
+"eg": "Jue",
+"ea": "Gongxi",
+"show": "Dong Jue",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"T510"
+]
+},
+{
+"grp": "officer",
+"kanji": "陶謙",
+"fam": "陶",
+"giv": "謙",
+"kana": "ﾄｳｹﾝ",
+"az": "恭祖",
+"ef": "Tao",
+"eg": "Qian",
+"ea": "Gongzu",
+"show": "Tao Qian",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M143",
+"T312"
+]
+},
+{
+"grp": "officer",
+"kanji": "鄧賢",
+"fam": "鄧",
+"giv": "賢",
+"kana": "ﾄｳｹﾝ",
+"az": "",
+"ef": "Deng",
+"eg": "Xian",
+"ea": "",
+"show": "Deng Xian",
+"note": "RTK8R",
+"refs": [
+"M348",
+"T313"
+]
+},
+{
+"grp": "officer",
+"kanji": "鄧芝",
+"fam": "鄧",
+"giv": "芝",
+"kana": "ﾄｳｼ",
+"az": "伯苗",
+"ef": "Deng",
+"eg": "Zhi",
+"ea": "Bomiao",
+"show": "Deng Zhi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M424",
+"T314"
+]
+},
+{
+"grp": "officer",
+"kanji": "唐咨",
+"fam": "唐",
+"giv": "咨",
+"kana": "ﾄｳｼ",
+"az": "",
+"ef": "Tang",
+"eg": "Zi",
+"ea": "",
+"show": "Tang Zi",
+"note": "RTK8R (new)",
+"refs": [
+"T511"
+]
+},
+{
+"grp": "officer",
+"kanji": "董襲",
+"fam": "董",
+"giv": "襲",
+"kana": "ﾄｳｼｭｳ",
+"az": "元代",
+"ef": "Dong",
+"eg": "Xi",
+"ea": "Yuandai",
+"show": "Dong Xi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M144",
+"T315"
+]
+},
+{
+"grp": "officer",
+"kanji": "董承",
+"fam": "董",
+"giv": "承",
+"kana": "ﾄｳｼｮｳ",
+"az": "",
+"ef": "Dong",
+"eg": "Cheng",
+"ea": "",
+"show": "Dong Cheng",
+"note": "RTK8R",
+"refs": [
+"M145",
+"T316"
+]
+},
+{
+"grp": "officer",
+"kanji": "董昭",
+"fam": "董",
+"giv": "昭",
+"kana": "ﾄｳｼｮｳ",
+"az": "公仁",
+"ef": "Dong",
+"eg": "Zhao",
+"ea": "Gongren",
+"show": "Dong Zhao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M146",
+"T317"
+]
+},
+{
+"grp": "officer",
+"kanji": "董卓",
+"fam": "董",
+"giv": "卓",
+"kana": "ﾄｳﾀｸ",
+"az": "仲穎",
+"ef": "Dong",
+"eg": "Zhuo",
+"ea": "Zhongying",
+"show": "Dong Zhuo",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M147",
+"M203",
+"T318"
+]
+},
+{
+"grp": "officer",
+"kanji": "鄧忠",
+"fam": "鄧",
+"giv": "忠",
+"kana": "ﾄｳﾁｭｳ",
+"az": "",
+"ef": "Deng",
+"eg": "Zhong",
+"ea": "",
+"show": "Deng Zhong",
+"note": "RTK8R",
+"refs": [
+"T512"
+]
+},
+{
+"grp": "officer",
+"kanji": "董旻",
+"fam": "董",
+"giv": "旻",
+"kana": "ﾄｳﾋﾞﾝ",
+"az": "叔穎",
+"ef": "Dong",
+"eg": "Min",
+"ea": "Shuying",
+"show": "Dong Min",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M148",
+"T320"
+]
+},
+{
+"grp": "officer",
+"kanji": "鄧茂",
+"fam": "鄧",
+"giv": "茂",
+"kana": "ﾄｳﾓ",
+"az": "",
+"ef": "Deng",
+"eg": "Mao",
+"ea": "",
+"show": "Deng Mao",
+"note": "RTK8R",
+"refs": [
+"M149",
+"T321"
+]
+},
+{
+"grp": "officer",
+"kanji": "杜畿",
+"fam": "杜",
+"giv": "畿",
+"kana": "ﾄｷ",
+"az": "伯侯",
+"ef": "Du",
+"eg": "Ji",
+"ea": "Bohou",
+"show": "Du Ji",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M150",
+"T322"
+]
+},
+{
+"grp": "officer",
+"kanji": "土安",
+"fam": "土",
+"giv": "安",
+"kana": "ﾄﾞｱﾝ",
+"az": "",
+"ef": "Tu",
+"eg": "An",
+"ea": "",
+"show": "Tu An",
+"note": "RTK8R",
+"refs": [
+"T542"
+]
+},
+{
+"grp": "officer",
+"kanji": "杜預",
+"fam": "杜",
+"giv": "預",
+"kana": "ﾄﾞﾖ",
+"az": "元凱",
+"ef": "Du",
+"eg": "Yu",
+"ea": "Yuankai",
+"show": "Du Yu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M480",
+"T323"
+]
+},
+{
+"grp": "officer",
+"kanji": "裴元紹",
+"fam": "裴",
+"giv": "元紹",
+"kana": "ﾊｲｹﾞﾝｼｮｳ",
+"az": "",
+"ef": "Pei",
+"eg": "Yuanshao",
+"ea": "",
+"show": "Pei Yuanshao",
+"note": "RTK8R",
+"refs": [
+"M151",
+"T324"
+]
+},
+{
+"grp": "officer",
+"kanji": "白起",
+"fam": "白",
+"giv": "起",
+"kana": "ﾊｸｷ",
+"az": "",
+"ef": "Bai",
+"eg": "Qi",
+"ea": "",
+"show": "Bai Qi",
+"note": "RTK8R",
+"refs": [
+"M548",
+"T1160"
+]
+},
+{
+"grp": "officer",
+"kanji": "波才",
+"fam": "波",
+"giv": "才",
+"kana": "ﾊｻｲ",
+"az": "",
+"ef": "Bo",
+"eg": "Cai",
+"ea": "",
+"show": "Bo Cai",
+"note": "RTK8R",
+"refs": [
+"M152",
+"T327"
+]
+},
+{
+"grp": "officer",
+"kanji": "范彊",
+"fam": "范",
+"giv": "彊",
+"kana": "ﾊﾝｷｮｳ",
+"az": "",
+"ef": "Fan",
+"eg": "Jiang",
+"ea": "",
+"show": "Fan Jiang",
+"note": "RTK8R",
+"refs": [
+"M263",
+"T444"
+]
+},
+{
+"grp": "officer",
+"kanji": "潘濬",
+"fam": "潘",
+"giv": "濬",
+"kana": "ﾊﾝｼｭﾝ",
+"az": "承明",
+"ef": "Pan",
+"eg": "Jun",
+"ea": "Chengming",
+"show": "Pan Jun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M298",
+"T336"
+]
+},
+{
+"grp": "officer",
+"kanji": "潘璋",
+"fam": "潘",
+"giv": "璋",
+"kana": "ﾊﾝｼｮｳ",
+"az": "文珪",
+"ef": "Pan",
+"eg": "Zhang",
+"ea": "Wengui",
+"show": "Pan Zhang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M368",
+"T337"
+]
+},
+{
+"grp": "officer",
+"kanji": "范増",
+"fam": "范",
+"giv": "増",
+"kana": "ﾊﾝｿﾞｳ",
+"az": "",
+"ef": "Fan",
+"eg": "Zeng",
+"ea": "",
+"show": "Fan Zeng",
+"note": "RTK8R",
+"refs": [
+"M539",
+"T1151"
+]
+},
+{
+"grp": "officer",
+"kanji": "樊稠",
+"fam": "樊",
+"giv": "稠",
+"kana": "ﾊﾝﾁｭｳ",
+"az": "",
+"ef": "Fan",
+"eg": "Chou",
+"ea": "",
+"show": "Fan Chou",
+"note": "RTK8R",
+"refs": [
+"M154",
+"T338"
+]
+},
+{
+"grp": "officer",
+"kanji": "樊能",
+"fam": "樊",
+"giv": "能",
+"kana": "ﾊﾝﾉｳ",
+"az": "",
+"ef": "Fan",
+"eg": "Neng",
+"ea": "",
+"show": "Fan Neng",
+"note": "RTK8R",
+"refs": [
+"M210",
+"T339"
+]
+},
+{
+"grp": "officer",
+"kanji": "潘鳳",
+"fam": "潘",
+"giv": "鳳",
+"kana": "ﾊﾝﾎﾟｳ",
+"az": "",
+"ef": "Pan",
+"eg": "Feng",
+"ea": "",
+"show": "Pan Feng",
+"note": "RTK8R",
+"refs": [
+"M155",
+"T340"
+]
+},
+{
+"grp": "officer",
+"kanji": "潘臨",
+"fam": "潘",
+"giv": "臨",
+"kana": "ﾊﾝﾘﾝ",
+"az": "",
+"ef": "Pan",
+"eg": "Lin",
+"ea": "",
+"show": "Pan Lin",
+"note": "RTK8R (new)",
+"refs": [
+"T531"
+]
+},
+{
+"grp": "officer",
+"kanji": "馬玩",
+"fam": "馬",
+"giv": "玩",
+"kana": "ﾊﾞｶﾞﾝ",
+"az": "",
+"ef": "Ma",
+"eg": "Wan",
+"ea": "",
+"show": "Ma Wan",
+"note": "RTK8R",
+"refs": [
+"M271",
+"T325"
+]
+},
+{
+"grp": "officer",
+"kanji": "馬休",
+"fam": "馬",
+"giv": "休",
+"kana": "ﾊﾞｷｭｳ",
+"az": "",
+"ef": "Ma",
+"eg": "Xiu",
+"ea": "",
+"show": "Ma Xiu",
+"note": "RTK8R",
+"refs": [
+"M272",
+"T326"
+]
+},
+{
+"grp": "officer",
+"kanji": "馬鈞",
+"fam": "馬",
+"giv": "鈞",
+"kana": "ﾊﾞｷﾝ",
+"az": "徳衡",
+"ef": "Ma",
+"eg": "Jun",
+"ea": "Deheng",
+"show": "Ma Jun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M530",
+"T480"
+]
+},
+{
+"grp": "officer",
+"kanji": "馬謖",
+"fam": "馬",
+"giv": "謖",
+"kana": "ﾊﾞｼｮｸ",
+"az": "幼常",
+"ef": "Ma",
+"eg": "Su",
+"ea": "Youchang",
+"show": "Ma Su",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M426",
+"T329"
+]
+},
+{
+"grp": "officer",
+"kanji": "馬遵",
+"fam": "馬",
+"giv": "遵",
+"kana": "ﾊﾞｼﾞｭﾝ",
+"az": "",
+"ef": "Ma",
+"eg": "Zun",
+"ea": "",
+"show": "Ma Zun",
+"note": "RTK8R",
+"refs": [
+"M425",
+"T328"
+]
+},
+{
+"grp": "officer",
+"kanji": "馬岱",
+"fam": "馬",
+"giv": "岱",
+"kana": "ﾊﾞﾀｲ",
+"az": "",
+"ef": "Ma",
+"eg": "Dai",
+"ea": "",
+"show": "Ma Dai",
+"note": "RTK8R",
+"refs": [
+"M273",
+"T330"
+]
+},
+{
+"grp": "officer",
+"kanji": "馬忠",
+"fam": "馬",
+"giv": "忠",
+"kana": "ﾊﾞﾁｭｳ",
+"az": "徳信",
+"ef": "Ma",
+"eg": "Zhong",
+"ea": "Dexin",
+"show": "Ma Zhong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M490",
+"T331"
+]
+},
+{
+"grp": "officer",
+"kanji": "馬超",
+"fam": "馬",
+"giv": "超",
+"kana": "ﾊﾞﾁｮｳ",
+"az": "孟起",
+"ef": "Ma",
+"eg": "Chao",
+"ea": "Mengqi",
+"show": "Ma Chao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M207",
+"M274",
+"T332"
+]
+},
+{
+"grp": "officer",
+"kanji": "馬鉄",
+"fam": "馬",
+"giv": "鉄",
+"kana": "ﾊﾞﾃﾂ",
+"az": "",
+"ef": "Ma",
+"eg": "Tie",
+"ea": "",
+"show": "Ma Tie",
+"note": "RTK8R",
+"refs": [
+"M275",
+"T333"
+]
+},
+{
+"grp": "officer",
+"kanji": "馬騰",
+"fam": "馬",
+"giv": "騰",
+"kana": "ﾊﾞﾄｳ",
+"az": "寿成",
+"ef": "Ma",
+"eg": "Teng",
+"ea": "Shoucheng",
+"show": "Ma Teng",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M153",
+"T334"
+]
+},
+{
+"grp": "officer",
+"kanji": "馬邈",
+"fam": "馬",
+"giv": "邈",
+"kana": "ﾊﾞﾊﾞｸ",
+"az": "",
+"ef": "Ma",
+"eg": "Miao",
+"ea": "",
+"show": "Ma Miao",
+"note": "RTK8R (new)",
+"refs": [
+"T493"
+]
+},
+{
+"grp": "officer",
+"kanji": "馬良",
+"fam": "馬",
+"giv": "良",
+"kana": "ﾊﾞﾘｮｳ",
+"az": "季常",
+"ef": "Ma",
+"eg": "Liang",
+"ea": "Jichang",
+"show": "Ma Liang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M297",
+"T335"
+]
+},
+{
+"grp": "officer",
+"kanji": "費禕",
+"fam": "費",
+"giv": "禕",
+"kana": "ﾋｲ",
+"az": "文偉",
+"ef": "Fei",
+"eg": "Yi",
+"ea": "Wenwei",
+"show": "Fei Yi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M466",
+"T341"
+]
+},
+{
+"grp": "officer",
+"kanji": "卑衍",
+"fam": "卑",
+"giv": "衍",
+"kana": "ﾋｴﾝ",
+"az": "",
+"ef": "Bei",
+"eg": "Yan",
+"ea": "",
+"show": "Bei Yan",
+"note": "RTK8R",
+"refs": [
+"M453",
+"T342"
+]
+},
+{
+"grp": "officer",
+"kanji": "費桟",
+"fam": "費",
+"giv": "桟",
+"kana": "ﾋｻﾝ",
+"az": "",
+"ef": "Fei",
+"eg": "Zhan",
+"ea": "",
+"show": "Fei Zhan",
+"note": "RTK8R",
+"refs": [
+"T544"
+]
+},
+{
+"grp": "officer",
+"kanji": "費詩",
+"fam": "費",
+"giv": "詩",
+"kana": "ﾋｼ",
+"az": "公挙",
+"ef": "Fei",
+"eg": "Shi",
+"ea": "Gongju",
+"show": "Fei Shi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M491",
+"T343"
+]
+},
+{
+"grp": "officer",
+"kanji": "費耀",
+"fam": "費",
+"giv": "耀",
+"kana": "ﾋﾖｳ",
+"az": "",
+"ef": "Fei",
+"eg": "Yao",
+"ea": "",
+"show": "Fei Yao",
+"note": "RTK8R",
+"refs": [
+"M427",
+"T346"
+]
+},
+{
+"grp": "officer",
+"kanji": "糜竺",
+"fam": "糜",
+"giv": "竺",
+"kana": "ﾋﾞｼﾞｸ",
+"az": "子仲",
+"ef": "Mi",
+"eg": "Zhu",
+"ea": "Zizhong",
+"show": "Mi Zhu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M156",
+"T344"
+]
+},
+{
+"grp": "officer",
+"kanji": "糜芳",
+"fam": "糜",
+"giv": "芳",
+"kana": "ﾋﾞﾎｳ",
+"az": "子方",
+"ef": "Mi",
+"eg": "Fang",
+"ea": "Zifang",
+"show": "Mi Fang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M157",
+"T345"
+]
+},
+{
+"grp": "officer",
+"kanji": "馮習",
+"fam": "馮",
+"giv": "習",
+"kana": "ﾌｳｼｭｳ",
+"az": "休元",
+"ef": "Feng",
+"eg": "Xi",
+"ea": "Xiuyuan",
+"show": "Feng Xi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M369",
+"T348"
+]
+},
+{
+"grp": "officer",
+"kanji": "傅僉",
+"fam": "傅",
+"giv": "僉",
+"kana": "ﾌｾﾝ",
+"az": "",
+"ef": "Fu",
+"eg": "Qian",
+"ea": "",
+"show": "Fu Qian",
+"note": "RTK8R",
+"refs": [
+"M467",
+"T350"
+]
+},
+{
+"grp": "officer",
+"kanji": "傅巽",
+"fam": "傅",
+"giv": "巽",
+"kana": "ﾌｿﾝ",
+"az": "公悌",
+"ef": "Fu",
+"eg": "Xun",
+"ea": "Gongti",
+"show": "Fu Xun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M299",
+"T351"
+]
+},
+{
+"grp": "officer",
+"kanji": "武安国",
+"fam": "武",
+"giv": "安国",
+"kana": "ﾌﾞｱﾝｺｸ",
+"az": "",
+"ef": "Wu",
+"eg": "Anguo",
+"ea": "",
+"show": "Wu Anguo",
+"note": "RTK8R",
+"refs": [
+"M158",
+"T347"
+]
+},
+{
+"grp": "officer",
+"kanji": "文鴦",
+"fam": "文",
+"giv": "鴦",
+"kana": "ﾌﾞﾝｵｳ",
+"az": "",
+"ef": "Wen",
+"eg": "Yang",
+"ea": "",
+"show": "Wen Yang",
+"note": "RTK8R",
+"refs": [
+"M454",
+"T352"
+]
+},
+{
+"grp": "officer",
+"kanji": "文欽",
+"fam": "文",
+"giv": "欽",
+"kana": "ﾌﾞﾝｷﾝ",
+"az": "仲若",
+"ef": "Wen",
+"eg": "Qin",
+"ea": "Zhongruo",
+"show": "Wen Qin",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M455",
+"T353"
+]
+},
+{
+"grp": "officer",
+"kanji": "文醜",
+"fam": "文",
+"giv": "醜",
+"kana": "ﾌﾞﾝｼｭｳ",
+"az": "",
+"ef": "Wen",
+"eg": "Chou",
+"ea": "",
+"show": "Wen Chou",
+"note": "RTK8R",
+"refs": [
+"M159",
+"T354"
+]
+},
+{
+"grp": "officer",
+"kanji": "文聘",
+"fam": "文",
+"giv": "聘",
+"kana": "ﾌﾞﾝﾍﾟｲ",
+"az": "仲業",
+"ef": "Wen",
+"eg": "Pin",
+"ea": "Zhongye",
+"show": "Wen Pin",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M300",
+"T355"
+]
+},
+{
+"grp": "officer",
+"kanji": "卞喜",
+"fam": "卞",
+"giv": "喜",
+"kana": "ﾍﾞﾝｷ",
+"az": "",
+"ef": "Bian",
+"eg": "Xi",
+"ea": "",
+"show": "Bian Xi",
+"note": "RTK8R",
+"refs": [
+"M160",
+"T356"
+]
+},
+{
+"grp": "officer",
+"kanji": "龐会",
+"fam": "龐",
+"giv": "会",
+"kana": "ﾎｳｶｲ",
+"az": "",
+"ef": "Pang",
+"eg": "Hui",
+"ea": "",
+"show": "Pang Hui",
+"note": "RTK8R",
+"refs": [
+"M531",
+"T481"
+]
+},
+{
+"grp": "officer",
+"kanji": "逢紀",
+"fam": "逢",
+"giv": "紀",
+"kana": "ﾎｳｷ",
+"az": "元図",
+"ef": "Feng",
+"eg": "Ji",
+"ea": "Yuantu",
+"show": "Feng Ji",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M234",
+"T358"
+]
+},
+{
+"grp": "officer",
+"kanji": "龐羲",
+"fam": "龐",
+"giv": "羲",
+"kana": "ﾎｳｷﾞ",
+"az": "",
+"ef": "Pang",
+"eg": "Xi",
+"ea": "",
+"show": "Pang Xi",
+"note": "RTK8R",
+"refs": [
+"M492",
+"T359"
+]
+},
+{
+"grp": "officer",
+"kanji": "龐涓",
+"fam": "龐",
+"giv": "涓",
+"kana": "ﾎｳｹﾝ",
+"az": "",
+"ef": "Pang",
+"eg": "Juan",
+"ea": "",
+"show": "Pang Juan",
+"note": "RTK8R",
+"refs": [
+"M577",
+"T1189"
+]
+},
+{
+"grp": "officer",
+"kanji": "鮑三娘",
+"fam": "鮑",
+"giv": "三娘",
+"kana": "ﾎｳｻﾝｼﾞｮｳ",
+"az": "",
+"ef": "Bao",
+"eg": "Sanniang",
+"ea": "",
+"show": "Bao Sanniang",
+"note": "RTK8R",
+"refs": [
+"M593",
+"T831"
+]
+},
+{
+"grp": "officer",
+"kanji": "鮑叔牙",
+"fam": "鮑",
+"giv": "叔牙",
+"kana": "ﾎｳｼｭｸｶﾞ",
+"az": "",
+"ef": "Bao",
+"eg": "Shuya",
+"ea": "",
+"show": "Bao Shuya",
+"note": "RTK8R",
+"refs": [
+"M583",
+"T1228"
+]
+},
+{
+"grp": "officer",
+"kanji": "法正",
+"fam": "法",
+"giv": "正",
+"kana": "ﾎｳｾｲ",
+"az": "孝直",
+"ef": "Fa",
+"eg": "Zheng",
+"ea": "Xiaozhi",
+"show": "Fa Zheng",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M349",
+"M588",
+"T360"
+]
+},
+{
+"grp": "officer",
+"kanji": "龐統",
+"fam": "龐",
+"giv": "統",
+"kana": "ﾎｳﾄｳ",
+"az": "士元",
+"ef": "Pang",
+"eg": "Tong",
+"ea": "Shiyuan",
+"show": "Pang Tong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M319",
+"T361"
+]
+},
+{
+"grp": "officer",
+"kanji": "龐徳",
+"fam": "龐",
+"giv": "徳",
+"kana": "ﾎｳﾄｸ",
+"az": "令明",
+"ef": "Pang",
+"eg": "De",
+"ea": "Lingming",
+"show": "Pang De",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M276",
+"T362"
+]
+},
+{
+"grp": "officer",
+"kanji": "鮑隆",
+"fam": "鮑",
+"giv": "隆",
+"kana": "ﾎｳﾘｭｳ",
+"az": "",
+"ef": "Bao",
+"eg": "Long",
+"ea": "",
+"show": "Bao Long",
+"note": "RTK8R",
+"refs": [
+"M336",
+"T363"
+]
+},
+{
+"grp": "officer",
+"kanji": "歩騭",
+"fam": "歩",
+"giv": "騭",
+"kana": "ﾎｼﾂ",
+"az": "子山",
+"ef": "Bu",
+"eg": "Zhi",
+"ea": "Zishan",
+"show": "Bu Zhi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M313",
+"T366"
+]
+},
+{
+"grp": "officer",
+"kanji": "歩練師",
+"fam": "歩",
+"giv": "練師",
+"kana": "ﾎﾚﾝｼ",
+"az": "",
+"ef": "Bu",
+"eg": "Lianshi",
+"ea": "",
+"show": "Bu Lianshi",
+"note": "RTK8R",
+"refs": [
+"M213",
+"T828"
+]
+},
+{
+"grp": "officer",
+"kanji": "穆順",
+"fam": "穆",
+"giv": "順",
+"kana": "ﾎﾞｸｼﾞｭﾝ",
+"az": "",
+"ef": "Mu",
+"eg": "Shun",
+"ea": "",
+"show": "Mu Shun",
+"note": "RTK8R",
+"refs": [
+"M161",
+"T364"
+]
+},
+{
+"grp": "officer",
+"kanji": "満寵",
+"fam": "満",
+"giv": "寵",
+"kana": "ﾏﾝﾁｮｳ",
+"az": "伯寧",
+"ef": "Man",
+"eg": "Chong",
+"ea": "Boning",
+"show": "Man Chong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M235",
+"T367"
+]
+},
+{
+"grp": "officer",
+"kanji": "迷当大王",
+"fam": "迷当",
+"giv": "大王",
+"kana": "ﾒｲﾄｳﾀﾞｲｵｳ",
+"az": "",
+"ef": "Midang",
+"eg": "Dawang",
+"ea": "",
+"show": "Midang Dawang",
+"note": "RTK8R (new)",
+"refs": [
+"T533"
+]
+},
+{
+"grp": "officer",
+"kanji": "毛玠",
+"fam": "毛",
+"giv": "玠",
+"kana": "ﾓｳｶｲ",
+"az": "孝先",
+"ef": "Mao",
+"eg": "Jie",
+"ea": "Xiaoxian",
+"show": "Mao Jie",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M162",
+"T368"
+]
+},
+{
+"grp": "officer",
+"kanji": "孟獲",
+"fam": "孟",
+"giv": "獲",
+"kana": "ﾓｳｶｸ",
+"az": "",
+"ef": "Meng",
+"eg": "Huo",
+"ea": "",
+"show": "Meng Huo",
+"note": "RTK8R",
+"refs": [
+"M408",
+"T369"
+]
+},
+{
+"grp": "officer",
+"kanji": "孟達",
+"fam": "孟",
+"giv": "達",
+"kana": "ﾓｳﾀﾂ",
+"az": "子度",
+"ef": "Meng",
+"eg": "Da",
+"ea": "Zidu",
+"show": "Meng Da",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M371",
+"T370"
+]
+},
+{
+"grp": "officer",
+"kanji": "蒙恬",
+"fam": "蒙",
+"giv": "恬",
+"kana": "ﾓｳﾃﾝ",
+"az": "",
+"ef": "Meng",
+"eg": "Tian",
+"ea": "",
+"show": "Meng Tian",
+"note": "RTK8R",
+"refs": [
+"M584",
+"T1229"
+]
+},
+{
+"grp": "officer",
+"kanji": "孟優",
+"fam": "孟",
+"giv": "優",
+"kana": "ﾓｳﾕｳ",
+"az": "",
+"ef": "Meng",
+"eg": "You",
+"ea": "",
+"show": "Meng You",
+"note": "RTK8R",
+"refs": [
+"M409",
+"T371"
+]
+},
+{
+"grp": "officer",
+"kanji": "熊疑",
+"fam": "熊",
+"giv": "疑",
+"kana": "ﾕｳｷﾞ",
+"az": "",
+"ef": "Xiong",
+"eg": "Yi",
+"ea": "",
+"show": "Xiong Yi",
+"note": "RTK8R",
+"refs": [
+"M556",
+"T1168"
+]
+},
+{
+"grp": "officer",
+"kanji": "兪渉",
+"fam": "兪",
+"giv": "渉",
+"kana": "ﾕｼｮｳ",
+"az": "",
+"ef": "Yu",
+"eg": "She",
+"ea": "",
+"show": "Yu She",
+"note": "RTK8R",
+"refs": [
+"M163",
+"T372"
+]
+},
+{
+"grp": "officer",
+"kanji": "楊懐",
+"fam": "楊",
+"giv": "懐",
+"kana": "ﾖｳｶｲ",
+"az": "",
+"ef": "Yang",
+"eg": "Huai",
+"ea": "",
+"show": "Yang Huai",
+"note": "RTK8R",
+"refs": [
+"M350",
+"T373"
+]
+},
+{
+"grp": "officer",
+"kanji": "雍闓",
+"fam": "雍",
+"giv": "闓",
+"kana": "ﾖｳｶﾞｲ",
+"az": "",
+"ef": "Yong",
+"eg": "Kai",
+"ea": "",
+"show": "Yong Kai",
+"note": "RTK8R",
+"refs": [
+"M410",
+"T374"
+]
+},
+{
+"grp": "officer",
+"kanji": "楊儀",
+"fam": "楊",
+"giv": "儀",
+"kana": "ﾖｳｷﾞ",
+"az": "威公",
+"ef": "Yang",
+"eg": "Yi",
+"ea": "Weigong",
+"show": "Yang Yi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M468",
+"T375"
+]
+},
+{
+"grp": "officer",
+"kanji": "羊祜",
+"fam": "羊",
+"giv": "祜",
+"kana": "ﾖｳｺ",
+"az": "叔子",
+"ef": "Yang",
+"eg": "Hu",
+"ea": "Shuzi",
+"show": "Yang Hu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M481",
+"T376"
+]
+},
+{
+"grp": "officer",
+"kanji": "楊弘",
+"fam": "楊",
+"giv": "弘",
+"kana": "ﾖｳｺｳ",
+"az": "",
+"ef": "Yang",
+"eg": "Hong",
+"ea": "",
+"show": "Yang Hong",
+"note": "RTK8R",
+"refs": [
+"M164",
+"T377"
+]
+},
+{
+"grp": "officer",
+"kanji": "楊昂",
+"fam": "楊",
+"giv": "昂",
+"kana": "ﾖｳｺｳ",
+"az": "",
+"ef": "Yang",
+"eg": "Ang",
+"ea": "",
+"show": "Yang Ang",
+"note": "RTK8R",
+"refs": [
+"M281",
+"T378"
+]
+},
+{
+"grp": "officer",
+"kanji": "楊醜",
+"fam": "楊",
+"giv": "醜",
+"kana": "ﾖｳｼｭｳ",
+"az": "",
+"ef": "Yang",
+"eg": "Chou",
+"ea": "",
+"show": "Yang Chou",
+"note": "RTK8R",
+"refs": [
+"M165",
+"T379"
+]
+},
+{
+"grp": "officer",
+"kanji": "楊秋",
+"fam": "楊",
+"giv": "秋",
+"kana": "ﾖｳｼｭｳ",
+"az": "",
+"ef": "Yang",
+"eg": "Qiu",
+"ea": "",
+"show": "Yang Qiu",
+"note": "RTK8R",
+"refs": [
+"M277",
+"T381"
+]
+},
+{
+"grp": "officer",
+"kanji": "楊脩",
+"fam": "楊",
+"giv": "脩",
+"kana": "ﾖｳｼｭｳ",
+"az": "徳祖",
+"ef": "Yang",
+"eg": "Xiu",
+"ea": "Dezu",
+"show": "Yang Xiu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M351",
+"T380"
+]
+},
+{
+"grp": "officer",
+"kanji": "楊松",
+"fam": "楊",
+"giv": "松",
+"kana": "ﾖｳｼｮｳ",
+"az": "",
+"ef": "Yang",
+"eg": "Song",
+"ea": "",
+"show": "Yang Song",
+"note": "RTK8R",
+"refs": [
+"M282",
+"T382"
+]
+},
+{
+"grp": "officer",
+"kanji": "楊任",
+"fam": "楊",
+"giv": "任",
+"kana": "ﾖｳｼﾞﾝ",
+"az": "",
+"ef": "Yang",
+"eg": "Ren",
+"ea": "",
+"show": "Yang Ren",
+"note": "RTK8R",
+"refs": [
+"M283",
+"T383"
+]
+},
+{
+"grp": "officer",
+"kanji": "楊祚",
+"fam": "楊",
+"giv": "祚",
+"kana": "ﾖｳｿ",
+"az": "",
+"ef": "Yang",
+"eg": "Zuo",
+"ea": "",
+"show": "Yang Zuo",
+"note": "RTK8R",
+"refs": [
+"M456",
+"T384"
+]
+},
+{
+"grp": "officer",
+"kanji": "楊柏",
+"fam": "楊",
+"giv": "柏",
+"kana": "ﾖｳﾊｸ",
+"az": "",
+"ef": "Yang",
+"eg": "Bai",
+"ea": "",
+"show": "Yang Bai",
+"note": "Usual spelling, not RTK8R",
+"refs": [
+"M284",
+"T385"
+]
+},
+{
+"grp": "officer",
+"kanji": "楊阜",
+"fam": "楊",
+"giv": "阜",
+"kana": "ﾖｳﾌ",
+"az": "義山",
+"ef": "Yang",
+"eg": "Fu",
+"ea": "Yishan",
+"show": "Yang Fu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M493",
+"T386"
+]
+},
+{
+"grp": "officer",
+"kanji": "楊奉",
+"fam": "楊",
+"giv": "奉",
+"kana": "ﾖｳﾎｳ",
+"az": "",
+"ef": "Yang",
+"eg": "Feng",
+"ea": "",
+"show": "Yang Feng",
+"note": "RTK8R",
+"refs": [
+"M166",
+"T387"
+]
+},
+{
+"grp": "officer",
+"kanji": "楊鋒",
+"fam": "楊",
+"giv": "鋒",
+"kana": "ﾖｳﾎｳ",
+"az": "",
+"ef": "Yang",
+"eg": "Feng",
+"ea": "",
+"show": "Yang Feng",
+"note": "RTK8R",
+"refs": [
+"M411",
+"T388"
+]
+},
+{
+"grp": "officer",
+"kanji": "雷銅",
+"fam": "雷",
+"giv": "銅",
+"kana": "ﾗｲﾄﾞｳ",
+"az": "",
+"ef": "Lei",
+"eg": "Tong",
+"ea": "",
+"show": "Lei Tong",
+"note": "RTK8R",
+"refs": [
+"M352",
+"T389"
+]
+},
+{
+"grp": "officer",
+"kanji": "雷薄",
+"fam": "雷",
+"giv": "薄",
+"kana": "ﾗｲﾊｸ",
+"az": "",
+"ef": "Lei",
+"eg": "Bao",
+"ea": "",
+"show": "Lei Bao",
+"note": "Usual spelling, not RTK8R",
+"refs": [
+"M167",
+"T390"
+]
+},
+{
+"grp": "officer",
+"kanji": "駱統",
+"fam": "駱",
+"giv": "統",
+"kana": "ﾗｸﾄｳ",
+"az": "公緒",
+"ef": "Luo",
+"eg": "Tong",
+"ea": "Gongxu",
+"show": "Luo Tong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M532",
+"T482"
+]
+},
+{
+"grp": "officer",
+"kanji": "羅憲",
+"fam": "羅",
+"giv": "憲",
+"kana": "ﾗｹﾝ",
+"az": "令則",
+"ef": "Luo",
+"eg": "Xian",
+"ea": "Lingze",
+"show": "Luo Xian",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"T518"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉焉",
+"fam": "劉",
+"giv": "焉",
+"kana": "ﾘｭｳｴﾝ",
+"az": "君郎",
+"ef": "Liu",
+"eg": "Yan",
+"ea": "Junlang",
+"show": "Liu Yan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M174",
+"T403"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉璝",
+"fam": "劉",
+"giv": "璝",
+"kana": "ﾘｭｳｶｲ",
+"az": "",
+"ef": "Liu",
+"eg": "Gui",
+"ea": "",
+"show": "Liu Gui",
+"note": "Usual spelling, not RTK8R",
+"refs": [
+"M353",
+"T404"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉琦",
+"fam": "劉",
+"giv": "琦",
+"kana": "ﾘｭｳｷ",
+"az": "",
+"ef": "Liu",
+"eg": "Qi",
+"ea": "",
+"show": "Liu Qi",
+"note": "RTK8R",
+"refs": [
+"M302",
+"T405"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉勳",
+"fam": "劉",
+"giv": "勳",
+"kana": "ﾘｭｳｸﾝ",
+"az": "子台",
+"ef": "Liu",
+"eg": "Xun",
+"ea": "Zitai",
+"show": "Liu Xun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M495",
+"T407"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉虞",
+"fam": "劉",
+"giv": "虞",
+"kana": "ﾘｭｳｸﾞ",
+"az": "伯安",
+"ef": "Liu",
+"eg": "Yu",
+"ea": "Boan",
+"show": "Liu Yu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M175",
+"T406"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉賢",
+"fam": "劉",
+"giv": "賢",
+"kana": "ﾘｭｳｹﾝ",
+"az": "",
+"ef": "Liu",
+"eg": "Xian",
+"ea": "",
+"show": "Liu Xian",
+"note": "RTK8R",
+"refs": [
+"M337",
+"T408"
+]
+},
+{
+"grp": "officer",
+"kanji": "留賛",
+"fam": "留",
+"giv": "賛",
+"kana": "ﾘｭｳｻﾝ",
+"az": "正明",
+"ef": "Liu",
+"eg": "Zan",
+"ea": "Zhengming",
+"show": "Liu Zan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M534",
+"T484"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉璋",
+"fam": "劉",
+"giv": "璋",
+"kana": "ﾘｭｳｼｮｳ",
+"az": "季玉",
+"ef": "Liu",
+"eg": "Zhang",
+"ea": "Jiyu",
+"show": "Liu Zhang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M355",
+"T410"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉劭",
+"fam": "劉",
+"giv": "劭",
+"kana": "ﾘｭｳｼｮｳ",
+"az": "孔才",
+"ef": "Liu",
+"eg": "Shao",
+"ea": "Kongcai",
+"show": "Liu Shao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M535",
+"T485"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉諶",
+"fam": "劉",
+"giv": "諶",
+"kana": "ﾘｭｳｼﾝ",
+"az": "",
+"ef": "Liu",
+"eg": "Chen",
+"ea": "",
+"show": "Liu Chen",
+"note": "RTK8R",
+"refs": [
+"M389",
+"T411"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉循",
+"fam": "劉",
+"giv": "循",
+"kana": "ﾘｭｳｼﾞｭﾝ",
+"az": "",
+"ef": "Liu",
+"eg": "Xun",
+"ea": "",
+"show": "Liu Xun",
+"note": "RTK8R",
+"refs": [
+"M354",
+"T409"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉禅",
+"fam": "劉",
+"giv": "禅",
+"kana": "ﾘｭｳｾﾞﾝ",
+"az": "公嗣",
+"ef": "Liu",
+"eg": "Shan",
+"ea": "Gongsi",
+"show": "Liu Shan",
+"note": "RTK8R; I had Liu Chan; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M390",
+"T412"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉琮",
+"fam": "劉",
+"giv": "琮",
+"kana": "ﾘｭｳｿｳ",
+"az": "",
+"ef": "Liu",
+"eg": "Cong",
+"ea": "",
+"show": "Liu Cong",
+"note": "RTK8R",
+"refs": [
+"M303",
+"T413"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉胄",
+"fam": "劉",
+"giv": "胄",
+"kana": "ﾘｭｳﾁｭｳ",
+"az": "",
+"ef": "Liu",
+"eg": "Zhou",
+"ea": "",
+"show": "Liu Zhou",
+"note": "Not in RTK8R; my romanization (new)",
+"refs": [
+"T543"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉度",
+"fam": "劉",
+"giv": "度",
+"kana": "ﾘｭｳﾄﾞ",
+"az": "",
+"ef": "Liu",
+"eg": "Du",
+"ea": "",
+"show": "Liu Du",
+"note": "RTK8R",
+"refs": [
+"M338",
+"T414"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉巴",
+"fam": "劉",
+"giv": "巴",
+"kana": "ﾘｭｳﾊ",
+"az": "子初",
+"ef": "Liu",
+"eg": "Ba",
+"ea": "Zichu",
+"show": "Liu Ba",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M356",
+"T415"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉磐",
+"fam": "劉",
+"giv": "磐",
+"kana": "ﾘｭｳﾊﾞﾝ",
+"az": "",
+"ef": "Liu",
+"eg": "Pan",
+"ea": "",
+"show": "Liu Pan",
+"note": "RTK8R",
+"refs": [
+"M304",
+"T416"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉表",
+"fam": "劉",
+"giv": "表",
+"kana": "ﾘｭｳﾋｮｳ",
+"az": "景升",
+"ef": "Liu",
+"eg": "Biao",
+"ea": "Jingsheng",
+"show": "Liu Biao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M177",
+"T418"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉豹",
+"fam": "劉",
+"giv": "豹",
+"kana": "ﾘｭｳﾋｮｳ",
+"az": "",
+"ef": "Liu",
+"eg": "Bao",
+"ea": "",
+"show": "Liu Bao",
+"note": "RTK8R",
+"refs": [
+"T534"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉備",
+"fam": "劉",
+"giv": "備",
+"kana": "ﾘｭｳﾋﾞ",
+"az": "玄徳",
+"ef": "Liu",
+"eg": "Bei",
+"ea": "Xuande",
+"show": "Liu Bei",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M176",
+"T417"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉馥",
+"fam": "劉",
+"giv": "馥",
+"kana": "ﾘｭｳﾌｸ",
+"az": "元穎",
+"ef": "Liu",
+"eg": "Fu",
+"ea": "Yuanying",
+"show": "Liu Fu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M259",
+"T419"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉辟",
+"fam": "劉",
+"giv": "辟",
+"kana": "ﾘｭｳﾍｷ",
+"az": "",
+"ef": "Liu",
+"eg": "Pi",
+"ea": "",
+"show": "Liu Pi",
+"note": "RTK8R",
+"refs": [
+"M178",
+"T420"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉封",
+"fam": "劉",
+"giv": "封",
+"kana": "ﾘｭｳﾎｳ",
+"az": "",
+"ef": "Liu",
+"eg": "Feng",
+"ea": "",
+"show": "Liu Feng",
+"note": "RTK8R",
+"refs": [
+"M305",
+"T421"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉邦",
+"fam": "劉",
+"giv": "邦",
+"kana": "ﾘｭｳﾎｳ",
+"az": "季",
+"ef": "Liu",
+"eg": "Bang",
+"ea": "Ji",
+"show": "Liu Bang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M544",
+"T1156"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉曄",
+"fam": "劉",
+"giv": "曄",
+"kana": "ﾘｭｳﾖｳ",
+"az": "子揚",
+"ef": "Liu",
+"eg": "Ye",
+"ea": "Ziyang",
+"show": "Liu Ye",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M179",
+"T422"
+]
+},
+{
+"grp": "officer",
+"kanji": "劉繇",
+"fam": "劉",
+"giv": "繇",
+"kana": "ﾘｭｳﾖｳ",
+"az": "正礼",
+"ef": "Liu",
+"eg": "Yao",
+"ea": "Zhengli",
+"show": "Liu Yao",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M211",
+"T423"
+]
+},
+{
+"grp": "officer",
+"kanji": "呂威璜",
+"fam": "呂",
+"giv": "威璜",
+"kana": "ﾘｮｲｺｳ",
+"az": "",
+"ef": "Lu",
+"eg": "Weihuang",
+"ea": "",
+"show": "Lu Weihuang",
+"note": "RTK8R",
+"refs": [
+"M236",
+"T424"
+]
+},
+{
+"grp": "officer",
+"kanji": "廖化",
+"fam": "廖",
+"giv": "化",
+"kana": "ﾘｮｳｶ",
+"az": "元倹",
+"ef": "Liao",
+"eg": "Hua",
+"ea": "Yuanjian",
+"show": "Liao Hua",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M180",
+"T425"
+]
+},
+{
+"grp": "officer",
+"kanji": "梁興",
+"fam": "梁",
+"giv": "興",
+"kana": "ﾘｮｳｺｳ",
+"az": "",
+"ef": "Liang",
+"eg": "Xing",
+"ea": "",
+"show": "Liang Xing",
+"note": "RTK8R",
+"refs": [
+"M278",
+"T426"
+]
+},
+{
+"grp": "officer",
+"kanji": "梁習",
+"fam": "梁",
+"giv": "習",
+"kana": "ﾘｮｳｼｭｳ",
+"az": "子虞",
+"ef": "Liang",
+"eg": "Xi",
+"ea": "Ziyu",
+"show": "Liang Xi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M181",
+"T427"
+]
+},
+{
+"grp": "officer",
+"kanji": "梁緒",
+"fam": "梁",
+"giv": "緒",
+"kana": "ﾘｮｳｼｮ",
+"az": "",
+"ef": "Liang",
+"eg": "Xu",
+"ea": "",
+"show": "Liang Xu",
+"note": "RTK8R",
+"refs": [
+"M469",
+"T428"
+]
+},
+{
+"grp": "officer",
+"kanji": "凌操",
+"fam": "凌",
+"giv": "操",
+"kana": "ﾘｮｳｿｳ",
+"az": "",
+"ef": "Ling",
+"eg": "Cao",
+"ea": "",
+"show": "Ling Cao",
+"note": "RTK8R",
+"refs": [
+"M182",
+"T429"
+]
+},
+{
+"grp": "officer",
+"kanji": "凌統",
+"fam": "凌",
+"giv": "統",
+"kana": "ﾘｮｳﾄｳ",
+"az": "公績",
+"ef": "Ling",
+"eg": "Tong",
+"ea": "Gongji",
+"show": "Ling Tong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M315",
+"T430"
+]
+},
+{
+"grp": "officer",
+"kanji": "廖立",
+"fam": "廖",
+"giv": "立",
+"kana": "ﾘｮｳﾘﾂ",
+"az": "公淵",
+"ef": "Liao",
+"eg": "Li",
+"ea": "Gongyuan",
+"show": "Liao Li",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M536",
+"T486"
+]
+},
+{
+"grp": "officer",
+"kanji": "呂凱",
+"fam": "呂",
+"giv": "凱",
+"kana": "ﾘｮｶﾞｲ",
+"az": "季平",
+"ef": "Lu",
+"eg": "Kai",
+"ea": "Jiping",
+"show": "Lu Kai",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M412",
+"T431"
+]
+},
+{
+"grp": "officer",
+"kanji": "呂拠",
+"fam": "呂",
+"giv": "拠",
+"kana": "ﾘｮｷｮ",
+"az": "世議",
+"ef": "Lu",
+"eg": "Ju",
+"ea": "Shiyi",
+"show": "Lu Ju",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M537",
+"T487"
+]
+},
+{
+"grp": "officer",
+"kanji": "呂虔",
+"fam": "呂",
+"giv": "虔",
+"kana": "ﾘｮｹﾝ",
+"az": "子恪",
+"ef": "Lu",
+"eg": "Qian",
+"ea": "Zike",
+"show": "Lu Qian",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M183",
+"T432"
+]
+},
+{
+"grp": "officer",
+"kanji": "呂曠",
+"fam": "呂",
+"giv": "曠",
+"kana": "ﾘｮｺｳ",
+"az": "",
+"ef": "Lu",
+"eg": "Kuang",
+"ea": "",
+"show": "Lu Kuang",
+"note": "RTK8R",
+"refs": [
+"M322",
+"T433"
+]
+},
+{
+"grp": "officer",
+"kanji": "呂翔",
+"fam": "呂",
+"giv": "翔",
+"kana": "ﾘｮｼｮｳ",
+"az": "",
+"ef": "Lu",
+"eg": "Xiang",
+"ea": "",
+"show": "Lu Xiang",
+"note": "RTK8R",
+"refs": [
+"M323",
+"T434"
+]
+},
+{
+"grp": "officer",
+"kanji": "呂尚",
+"fam": "呂",
+"giv": "尚",
+"kana": "ﾘｮｼｮｳ",
+"az": "",
+"ef": "Lu",
+"eg": "Shang",
+"ea": "",
+"show": "Lu Shang",
+"note": "RTK8R",
+"refs": [
+"M581",
+"T1226"
+]
+},
+{
+"grp": "officer",
+"kanji": "呂岱",
+"fam": "呂",
+"giv": "岱",
+"kana": "ﾘｮﾀｲ",
+"az": "定公",
+"ef": "Lu",
+"eg": "Dai",
+"ea": "Dinggong",
+"show": "Lu Dai",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M374",
+"T435"
+]
+},
+{
+"grp": "officer",
+"kanji": "呂範",
+"fam": "呂",
+"giv": "範",
+"kana": "ﾘｮﾊﾝ",
+"az": "子衡",
+"ef": "Lu",
+"eg": "Fan",
+"ea": "Ziheng",
+"show": "Lu Fan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M251",
+"T436"
+]
+},
+{
+"grp": "officer",
+"kanji": "呂布",
+"fam": "呂",
+"giv": "布",
+"kana": "ﾘｮﾌ",
+"az": "奉先",
+"ef": "Lu",
+"eg": "Bu",
+"ea": "Fengxian",
+"show": "Lu Bu",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M3",
+"M184",
+"T437"
+]
+},
+{
+"grp": "officer",
+"kanji": "呂不韋",
+"fam": "呂",
+"giv": "不韋",
+"kana": "ﾘｮﾌｲ",
+"az": "",
+"ef": "Lu",
+"eg": "Buwei",
+"ea": "",
+"show": "Lu Buwei",
+"note": "RTK8R",
+"refs": [
+"M553",
+"T1165"
+]
+},
+{
+"grp": "officer",
+"kanji": "呂蒙",
+"fam": "呂",
+"giv": "蒙",
+"kana": "ﾘｮﾓｳ",
+"az": "子明",
+"ef": "Lu",
+"eg": "Meng",
+"ea": "Ziming",
+"show": "Lu Meng",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M375",
+"T438"
+]
+},
+{
+"grp": "officer",
+"kanji": "李異",
+"fam": "李",
+"giv": "異",
+"kana": "ﾘｲ",
+"az": "",
+"ef": "Li",
+"eg": "Yi",
+"ea": "",
+"show": "Li Yi",
+"note": "RTK8R",
+"refs": [
+"M372",
+"T391"
+]
+},
+{
+"grp": "officer",
+"kanji": "李恢",
+"fam": "李",
+"giv": "恢",
+"kana": "ﾘｶｲ",
+"az": "徳昂",
+"ef": "Li",
+"eg": "Hui",
+"ea": "Deang",
+"show": "Li Hui",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M494",
+"T392"
+]
+},
+{
+"grp": "officer",
+"kanji": "李傕",
+"fam": "李",
+"giv": "傕",
+"kana": "ﾘｶｸ",
+"az": "稚然",
+"ef": "Li",
+"eg": "Jue",
+"ea": "Zhiran",
+"show": "Li Jue",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M168",
+"T393"
+]
+},
+{
+"grp": "officer",
+"kanji": "陸凱",
+"fam": "陸",
+"giv": "凱",
+"kana": "ﾘｸｶﾞｲ",
+"az": "敬風",
+"ef": "Lu",
+"eg": "Kai",
+"ea": "Jingfeng",
+"show": "Lu Kai",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M533",
+"T483"
+]
+},
+{
+"grp": "officer",
+"kanji": "陸抗",
+"fam": "陸",
+"giv": "抗",
+"kana": "ﾘｸｺｳ",
+"az": "幼節",
+"ef": "Lu",
+"eg": "Kang",
+"ea": "Youjie",
+"show": "Lu Kang",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M482",
+"T394"
+]
+},
+{
+"grp": "officer",
+"kanji": "陸績",
+"fam": "陸",
+"giv": "績",
+"kana": "ﾘｸｾｷ",
+"az": "公紀",
+"ef": "Lu",
+"eg": "Ji",
+"ea": "Gongji",
+"show": "Lu Ji",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M314",
+"T395"
+]
+},
+{
+"grp": "officer",
+"kanji": "陸遜",
+"fam": "陸",
+"giv": "遜",
+"kana": "ﾘｸｿﾝ",
+"az": "伯言",
+"ef": "Lu",
+"eg": "Xun",
+"ea": "Boyan",
+"show": "Lu Xun",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M373",
+"M589",
+"T396"
+]
+},
+{
+"grp": "officer",
+"kanji": "李厳",
+"fam": "李",
+"giv": "厳",
+"kana": "ﾘｹﾞﾝ",
+"az": "正方",
+"ef": "Li",
+"eg": "Yan",
+"ea": "Zhengfang",
+"show": "Li Yan",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M301",
+"T397"
+]
+},
+{
+"grp": "officer",
+"kanji": "李斯",
+"fam": "李",
+"giv": "斯",
+"kana": "ﾘｼ",
+"az": "",
+"ef": "Li",
+"eg": "Si",
+"ea": "",
+"show": "Li Si",
+"note": "RTK8R",
+"refs": [
+"M586",
+"T1231"
+]
+},
+{
+"grp": "officer",
+"kanji": "李粛",
+"fam": "李",
+"giv": "粛",
+"kana": "ﾘｼｭｸ",
+"az": "",
+"ef": "Li",
+"eg": "Su",
+"ea": "",
+"show": "Li Su",
+"note": "RTK8R",
+"refs": [
+"M170",
+"T399"
+]
+},
+{
+"grp": "officer",
+"kanji": "李信",
+"fam": "李",
+"giv": "信",
+"kana": "ﾘｼﾝ",
+"az": "",
+"ef": "Li",
+"eg": "Xin",
+"ea": "",
+"show": "Li Xin",
+"note": "RTK8R",
+"refs": [
+"M554",
+"T1166"
+]
+},
+{
+"grp": "officer",
+"kanji": "李儒",
+"fam": "李",
+"giv": "儒",
+"kana": "ﾘｼﾞｭ",
+"az": "",
+"ef": "Li",
+"eg": "Ru",
+"ea": "",
+"show": "Li Ru",
+"note": "RTK8R",
+"refs": [
+"M169",
+"T398"
+]
+},
+{
+"grp": "officer",
+"kanji": "李通",
+"fam": "李",
+"giv": "通",
+"kana": "ﾘﾂｳ",
+"az": "文達",
+"ef": "Li",
+"eg": "Tong",
+"ea": "Wenda",
+"show": "Li Tong",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M171",
+"T400"
+]
+},
+{
+"grp": "officer",
+"kanji": "李典",
+"fam": "李",
+"giv": "典",
+"kana": "ﾘﾃﾝ",
+"az": "曼成",
+"ef": "Li",
+"eg": "Dian",
+"ea": "Mancheng",
+"show": "Li Dian",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M172",
+"T401"
+]
+},
+{
+"grp": "officer",
+"kanji": "李豊",
+"fam": "李",
+"giv": "豊",
+"kana": "ﾘﾎｳ",
+"az": "",
+"ef": "Li",
+"eg": "Feng",
+"ea": "",
+"show": "Li Feng",
+"note": "RTK8R",
+"refs": [
+"M173",
+"T402"
+]
+},
+{
+"grp": "officer",
+"kanji": "李牧",
+"fam": "李",
+"giv": "牧",
+"kana": "ﾘﾎﾞｸ",
+"az": "",
+"ef": "Li",
+"eg": "Mu",
+"ea": "",
+"show": "Li Mu",
+"note": "RTK8R",
+"refs": [
+"M570",
+"T1182"
+]
+},
+{
+"grp": "officer",
+"kanji": "藺相如",
+"fam": "藺",
+"giv": "相如",
+"kana": "ﾘﾝｼｮｳｼﾞｮ",
+"az": "",
+"ef": "Lin",
+"eg": "Xiangru",
+"ea": "",
+"show": "Lin Xiangru",
+"note": "Usual spelling, not RTK8R",
+"refs": [
+"M568",
+"T1180"
+]
+},
+{
+"grp": "officer",
+"kanji": "倫直",
+"fam": "倫",
+"giv": "直",
+"kana": "ﾘﾝﾁｮｸ",
+"az": "",
+"ef": "Lun",
+"eg": "Zhi",
+"ea": "",
+"show": "Lun Zhi",
+"note": "RTK8R",
+"refs": [
+"M457",
+"T439"
+]
+},
+{
+"grp": "officer",
+"kanji": "冷苞",
+"fam": "冷",
+"giv": "苞",
+"kana": "ﾚｲﾎｳ",
+"az": "",
+"ef": "Leng",
+"eg": "Bao",
+"ea": "",
+"show": "Leng Bao",
+"note": "RTK8R",
+"refs": [
+"M357",
+"T440"
+]
+},
+{
+"grp": "officer",
+"kanji": "廉頗",
+"fam": "廉",
+"giv": "頗",
+"kana": "ﾚﾝﾊﾟ",
+"az": "",
+"ef": "Lian",
+"eg": "Po",
+"ea": "",
+"show": "Lian Po",
+"note": "RTK8R",
+"refs": [
+"M567",
+"T1179"
+]
+},
+{
+"grp": "officer",
+"kanji": "婁圭",
+"fam": "婁",
+"giv": "圭",
+"kana": "ﾛｳｹｲ",
+"az": "子伯",
+"ef": "Lou",
+"eg": "Gui",
+"ea": "Zibo",
+"show": "Lou Gui",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M185",
+"T441"
+]
+},
+{
+"grp": "officer",
+"kanji": "楼班",
+"fam": "楼",
+"giv": "班",
+"kana": "ﾛｳﾊﾝ",
+"az": "",
+"ef": "Lou",
+"eg": "Ban",
+"ea": "",
+"show": "Lou Ban",
+"note": "RTK8R (new)",
+"refs": [
+"T535"
+]
+},
+{
+"grp": "officer",
+"kanji": "魯粛",
+"fam": "魯",
+"giv": "粛",
+"kana": "ﾛｼｭｸ",
+"az": "子敬",
+"ef": "Lu",
+"eg": "Su",
+"ea": "Zijing",
+"show": "Lu Su",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M316",
+"T442"
+]
+},
+{
+"grp": "officer",
+"kanji": "魯淑",
+"fam": "魯",
+"giv": "淑",
+"kana": "ﾛｼｭｸ",
+"az": "",
+"ef": "Lu",
+"eg": "Shu",
+"ea": "",
+"show": "Lu Shu",
+"note": "RTK8R (new)",
+"refs": [
+"T519"
+]
+},
+{
+"grp": "officer",
+"kanji": "盧植",
+"fam": "盧",
+"giv": "植",
+"kana": "ﾛｼｮｸ",
+"az": "子幹",
+"ef": "Lu",
+"eg": "Zhi",
+"ea": "Zigan",
+"show": "Lu Zhi",
+"note": "RTK8R; courtesy name is my pinyin (RTK8R EN has none)",
+"refs": [
+"M186",
+"T443"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "秋山信友",
+"fam": "秋山",
+"giv": "信友",
+"kana": "ｱｷﾔﾏﾉﾌﾞﾄﾓ",
+"az": "",
+"ef": "Akiyama",
+"eg": "Nobutomo",
+"ea": "",
+"show": "Akiyama Nobutomo",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T962"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "明智光秀",
+"fam": "明智",
+"giv": "光秀",
+"kana": "ｱｹﾁﾐﾂﾋﾃﾞ",
+"az": "",
+"ef": "Akechi",
+"eg": "Mitsuhide",
+"ea": "",
+"show": "Akechi Mitsuhide",
+"note": "my romanization (new)",
+"refs": [
+"T903"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "浅井長政",
+"fam": "浅井",
+"giv": "長政",
+"kana": "ｱｻﾞｲﾅｶﾞﾏｻ",
+"az": "",
+"ef": "Azai",
+"eg": "Nagamasa",
+"ea": "",
+"show": "Azai Nagamasa",
+"note": "my romanization (new)",
+"refs": [
+"T921"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "井伊直政",
+"fam": "井伊",
+"giv": "直政",
+"kana": "ｲｲﾅｵﾏｻ",
+"az": "",
+"ef": "Ii",
+"eg": "Naomasa",
+"ea": "",
+"show": "Ii Naomasa",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T928"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "石田三成",
+"fam": "石田",
+"giv": "三成",
+"kana": "ｲｼﾀﾞﾐﾂﾅﾘ",
+"az": "",
+"ef": "Ishida",
+"eg": "Mitsunari",
+"ea": "",
+"show": "Ishida Mitsunari",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T934"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "泉真澄",
+"fam": "泉",
+"giv": "真澄",
+"kana": "ｲｽﾞﾐﾏｽﾐ",
+"az": "",
+"ef": "Izumi",
+"eg": "Masumi",
+"ea": "",
+"show": "Izumi Masumi",
+"note": "my romanization (new)",
+"refs": [
+"T1299"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "今川義元",
+"fam": "今川",
+"giv": "義元",
+"kana": "ｲﾏｶﾞﾜﾖｼﾓﾄ",
+"az": "",
+"ef": "Imagawa",
+"eg": "Yoshimoto",
+"ea": "",
+"show": "Imagawa Yoshimoto",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T920"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "上杉景勝",
+"fam": "上杉",
+"giv": "景勝",
+"kana": "ｳｴｽｷﾞｶｹﾞｶﾂ",
+"az": "",
+"ef": "Uesugi",
+"eg": "Kagekatsu",
+"ea": "",
+"show": "Uesugi Kagekatsu",
+"note": "my romanization (new)",
+"refs": [
+"T917"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "上杉謙信",
+"fam": "上杉",
+"giv": "謙信",
+"kana": "ｳｴｽｷﾞｹﾝｼﾝ",
+"az": "",
+"ef": "Uesugi",
+"eg": "Kenshin",
+"ea": "",
+"show": "Uesugi Kenshin",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T916"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "大谷吉継",
+"fam": "大谷",
+"giv": "吉継",
+"kana": "ｵｵﾀﾆﾖｼﾂｸﾞ",
+"az": "",
+"ef": "Otani",
+"eg": "Yoshitsugu",
+"ea": "",
+"show": "Otani Yoshitsugu",
+"note": "my romanization (new)",
+"refs": [
+"T935"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "大友宗麟",
+"fam": "大友",
+"giv": "宗麟",
+"kana": "ｵｵﾄﾓｿｳﾘﾝ",
+"az": "",
+"ef": "Otomo",
+"eg": "Sorin",
+"ea": "",
+"show": "Otomo Sorin",
+"note": "my romanization (new)",
+"refs": [
+"T925"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "織田信長",
+"fam": "織田",
+"giv": "信長",
+"kana": "ｵﾀﾞﾉﾌﾞﾅｶﾞ",
+"az": "",
+"ef": "Oda",
+"eg": "Nobunaga",
+"ea": "",
+"show": "Oda Nobunaga",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T900"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "柿崎景家",
+"fam": "柿崎",
+"giv": "景家",
+"kana": "ｶｷｻﾞｷｶｹﾞｲｴ",
+"az": "",
+"ef": "Kakizaki",
+"eg": "Kageie",
+"ea": "",
+"show": "Kakizaki Kageie",
+"note": "my romanization (new)",
+"refs": [
+"T919"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "片倉景綱",
+"fam": "片倉",
+"giv": "景綱",
+"kana": "ｶﾀｸﾗｶｹﾞﾂﾅ",
+"az": "",
+"ef": "Katakura",
+"eg": "Kagetsuna",
+"ea": "",
+"show": "Katakura Kagetsuna",
+"note": "my romanization (new)",
+"refs": [
+"T939"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "片倉喜多",
+"fam": "片倉",
+"giv": "喜多",
+"kana": "ｶﾀｸﾗｷﾀ",
+"az": "",
+"ef": "Katakura",
+"eg": "Kita",
+"ea": "",
+"show": "Katakura Kita",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T964"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "片倉重長",
+"fam": "片倉",
+"giv": "重長",
+"kana": "ｶﾀｸﾗｼｹﾞﾅｶﾞ",
+"az": "",
+"ef": "Katakura",
+"eg": "Shigenaga",
+"ea": "",
+"show": "Katakura Shigenaga",
+"note": "my romanization (new)",
+"refs": [
+"T961"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "加藤清正",
+"fam": "加藤",
+"giv": "清正",
+"kana": "ｶﾄｳｷﾖﾏｻ",
+"az": "",
+"ef": "Kato",
+"eg": "Kiyomasa",
+"ea": "",
+"show": "Kato Kiyomasa",
+"note": "my romanization (new)",
+"refs": [
+"T931"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "上泉信綱",
+"fam": "上泉",
+"giv": "信綱",
+"kana": "ｶﾐｲｽﾞﾐﾉﾌﾞﾂﾅ",
+"az": "",
+"ef": "Kamiizumi",
+"eg": "Nobutsuna",
+"ea": "",
+"show": "Kamiizumi Nobutsuna",
+"note": "my romanization (new)",
+"refs": [
+"T947"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "蒲生氏郷",
+"fam": "蒲生",
+"giv": "氏郷",
+"kana": "ｶﾞﾓｳｳｼﾞｻﾄ",
+"az": "",
+"ef": "Gamo",
+"eg": "Ujisato",
+"ea": "",
+"show": "Gamo Ujisato",
+"note": "my romanization (new)",
+"refs": [
+"T937"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "黒田孝高",
+"fam": "黒田",
+"giv": "孝高",
+"kana": "ｸﾛﾀﾞﾖｼﾀｶ",
+"az": "",
+"ef": "Kuroda",
+"eg": "Yoshitaka",
+"ea": "",
+"show": "Kuroda Yoshitaka",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T924"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "高坂昌信",
+"fam": "高坂",
+"giv": "昌信",
+"kana": "ｺｳｻｶﾏｻﾉﾌﾞ",
+"az": "",
+"ef": "Kosaka",
+"eg": "Masanobu",
+"ea": "",
+"show": "Kosaka Masanobu",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T950"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "斎藤朝信",
+"fam": "斎藤",
+"giv": "朝信",
+"kana": "ｻｲﾄｳﾄﾓﾉﾌﾞ",
+"az": "",
+"ef": "Saito",
+"eg": "Tomonobu",
+"ea": "",
+"show": "Saito Tomonobu",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T956"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "斎藤道三",
+"fam": "斎藤",
+"giv": "道三",
+"kana": "ｻｲﾄｳﾄﾞｳｻﾝ",
+"az": "",
+"ef": "Saito",
+"eg": "Dosan",
+"ea": "",
+"show": "Saito Dosan",
+"note": "my romanization (new)",
+"refs": [
+"T905"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "佐竹義重",
+"fam": "佐竹",
+"giv": "義重",
+"kana": "ｻﾀｹﾖｼｼｹﾞ",
+"az": "",
+"ef": "Satake",
+"eg": "Yoshishige",
+"ea": "",
+"show": "Satake Yoshishige",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T910"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "真田信幸",
+"fam": "真田",
+"giv": "信幸",
+"kana": "ｻﾅﾀﾞﾉﾌﾞﾕｷ",
+"az": "",
+"ef": "Sanada",
+"eg": "Nobuyuki",
+"ea": "",
+"show": "Sanada Nobuyuki",
+"note": "my romanization (new)",
+"refs": [
+"T951"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "真田昌幸",
+"fam": "真田",
+"giv": "昌幸",
+"kana": "ｻﾅﾀﾞﾏｻﾕｷ",
+"az": "",
+"ef": "Sanada",
+"eg": "Masayuki",
+"ea": "",
+"show": "Sanada Masayuki",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T914"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "真田幸隆",
+"fam": "真田",
+"giv": "幸隆",
+"kana": "ｻﾅﾀﾞﾕｷﾀｶ",
+"az": "",
+"ef": "Sanada",
+"eg": "Yukitaka",
+"ea": "",
+"show": "Sanada Yukitaka",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T944"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "真田幸村",
+"fam": "真田",
+"giv": "幸村",
+"kana": "ｻﾅﾀﾞﾕｷﾑﾗ",
+"az": "",
+"ef": "Sanada",
+"eg": "Yukimura",
+"ea": "",
+"show": "Sanada Yukimura",
+"note": "my romanization (new)",
+"refs": [
+"T915"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "柴田勝家",
+"fam": "柴田",
+"giv": "勝家",
+"kana": "ｼﾊﾞﾀｶﾂｲｴ",
+"az": "",
+"ef": "Shibata",
+"eg": "Katsuie",
+"ea": "",
+"show": "Shibata Katsuie",
+"note": "my romanization (new)",
+"refs": [
+"T901"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "島左近",
+"fam": "島",
+"giv": "左近",
+"kana": "ｼﾏｻｺﾝ",
+"az": "",
+"ef": "Shima",
+"eg": "Sakon",
+"ea": "",
+"show": "Shima Sakon",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T936"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "島津家久",
+"fam": "島津",
+"giv": "家久",
+"kana": "ｼﾏﾂﾞｲｴﾋｻ",
+"az": "",
+"ef": "Shimazu",
+"eg": "Iehisa",
+"ea": "",
+"show": "Shimazu Iehisa",
+"note": "my romanization (new)",
+"refs": [
+"T953"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "島津貴久",
+"fam": "島津",
+"giv": "貴久",
+"kana": "ｼﾏﾂﾞﾀｶﾋｻ",
+"az": "",
+"ef": "Shimazu",
+"eg": "Takahisa",
+"ea": "",
+"show": "Shimazu Takahisa",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T954"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "島津忠恒",
+"fam": "島津",
+"giv": "忠恒",
+"kana": "ｼﾏﾂﾞﾀﾀﾞﾂﾈ",
+"az": "",
+"ef": "Shimazu",
+"eg": "Tadatsune",
+"ea": "",
+"show": "Shimazu Tadatsune",
+"note": "my romanization (new)",
+"refs": [
+"T955"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "島津歳久",
+"fam": "島津",
+"giv": "歳久",
+"kana": "ｼﾏﾂﾞﾄｼﾋｻ",
+"az": "",
+"ef": "Shimazu",
+"eg": "Toshihisa",
+"ea": "",
+"show": "Shimazu Toshihisa",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T960"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "島津義久",
+"fam": "島津",
+"giv": "義久",
+"kana": "ｼﾏﾂﾞﾖｼﾋｻ",
+"az": "",
+"ef": "Shimazu",
+"eg": "Yoshihisa",
+"ea": "",
+"show": "Shimazu Yoshihisa",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T926"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "島津義弘",
+"fam": "島津",
+"giv": "義弘",
+"kana": "ｼﾏﾂﾞﾖｼﾋﾛ",
+"az": "",
+"ef": "Shimazu",
+"eg": "Yoshihiro",
+"ea": "",
+"show": "Shimazu Yoshihiro",
+"note": "my romanization (new)",
+"refs": [
+"T927"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "鈴木重秀",
+"fam": "鈴木",
+"giv": "重秀",
+"kana": "ｽｽﾞｷｼｹﾞﾋﾃﾞ",
+"az": "",
+"ef": "Suzuki",
+"eg": "Shigehide",
+"ea": "",
+"show": "Suzuki Shigehide",
+"note": "my romanization (new)",
+"refs": [
+"T929"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "滝川一益",
+"fam": "滝川",
+"giv": "一益",
+"kana": "ﾀｷｶﾞﾜｶｽﾞﾏｽ",
+"az": "",
+"ef": "Takigawa",
+"eg": "Kazumasu",
+"ea": "",
+"show": "Takigawa Kazumasu",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T948"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "武田勝頼",
+"fam": "武田",
+"giv": "勝頼",
+"kana": "ﾀｹﾀﾞｶﾂﾖﾘ",
+"az": "",
+"ef": "Takeda",
+"eg": "Katsuyori",
+"ea": "",
+"show": "Takeda Katsuyori",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T940"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "武田信玄",
+"fam": "武田",
+"giv": "信玄",
+"kana": "ﾀｹﾀﾞｼﾝｹﾞﾝ",
+"az": "",
+"ef": "Takeda",
+"eg": "Shingen",
+"ea": "",
+"show": "Takeda Shingen",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T912"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "武田信繁",
+"fam": "武田",
+"giv": "信繁",
+"kana": "ﾀｹﾀﾞﾉﾌﾞｼｹﾞ",
+"az": "",
+"ef": "Takeda",
+"eg": "Nobushige",
+"ea": "",
+"show": "Takeda Nobushige",
+"note": "my romanization (new)",
+"refs": [
+"T949"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "竹中重治",
+"fam": "竹中",
+"giv": "重治",
+"kana": "ﾀｹﾅｶｼｹﾞﾊﾙ",
+"az": "",
+"ef": "Takenaka",
+"eg": "Shigeharu",
+"ea": "",
+"show": "Takenaka Shigeharu",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T932"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "立花道雪",
+"fam": "立花",
+"giv": "道雪",
+"kana": "ﾀﾁﾊﾞﾅﾄﾞｳｾﾂ",
+"az": "",
+"ef": "Tachibana",
+"eg": "Dosetsu",
+"ea": "",
+"show": "Tachibana Dosetsu",
+"note": "my romanization (new)",
+"refs": [
+"T933"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "立花宗茂",
+"fam": "立花",
+"giv": "宗茂",
+"kana": "ﾀﾁﾊﾞﾅﾑﾈｼｹﾞ",
+"az": "",
+"ef": "Tachibana",
+"eg": "Muneshige",
+"ea": "",
+"show": "Tachibana Muneshige",
+"note": "my romanization (new)",
+"refs": [
+"T945"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "伊達成実",
+"fam": "伊達",
+"giv": "成実",
+"kana": "ﾀﾞﾃｼｹﾞｻﾞﾈ",
+"az": "",
+"ef": "Date",
+"eg": "Shigezane",
+"ea": "",
+"show": "Date Shigezane",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T942"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "伊達政宗",
+"fam": "伊達",
+"giv": "政宗",
+"kana": "ﾀﾞﾃﾏｻﾑﾈ",
+"az": "",
+"ef": "Date",
+"eg": "Masamune",
+"ea": "",
+"show": "Date Masamune",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T908"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "津軽為信",
+"fam": "津軽",
+"giv": "為信",
+"kana": "ﾂｶﾞﾙﾀﾒﾉﾌﾞ",
+"az": "",
+"ef": "Tsugaru",
+"eg": "Tamenobu",
+"ea": "",
+"show": "Tsugaru Tamenobu",
+"note": "my romanization (new)",
+"refs": [
+"T941"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "徳川家康",
+"fam": "徳川",
+"giv": "家康",
+"kana": "ﾄｸｶﾞﾜｲｴﾔｽ",
+"az": "",
+"ef": "Tokugawa",
+"eg": "Ieyasu",
+"ea": "",
+"show": "Tokugawa Ieyasu",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T906"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "直江兼続",
+"fam": "直江",
+"giv": "兼続",
+"kana": "ﾅｵｴｶﾈﾂｸﾞ",
+"az": "",
+"ef": "Naoe",
+"eg": "Kanetsugu",
+"ea": "",
+"show": "Naoe Kanetsugu",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T918"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "鍋島直茂",
+"fam": "鍋島",
+"giv": "直茂",
+"kana": "ﾅﾍﾞｼﾏﾅｵｼｹﾞ",
+"az": "",
+"ef": "Nabeshima",
+"eg": "Naoshige",
+"ea": "",
+"show": "Nabeshima Naoshige",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T938"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "南部晴政",
+"fam": "南部",
+"giv": "晴政",
+"kana": "ﾅﾝﾌﾞﾊﾙﾏｻ",
+"az": "",
+"ef": "Nanbu",
+"eg": "Harumasa",
+"ea": "",
+"show": "Nanbu Harumasa",
+"note": "my romanization (new)",
+"refs": [
+"T959"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "丹羽長秀",
+"fam": "丹羽",
+"giv": "長秀",
+"kana": "ﾆﾜﾅｶﾞﾋﾃﾞ",
+"az": "",
+"ef": "Niwa",
+"eg": "Nagahide",
+"ea": "",
+"show": "Niwa Nagahide",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T946"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "羽柴秀吉",
+"fam": "羽柴",
+"giv": "秀吉",
+"kana": "ﾊｼﾊﾞﾋﾃﾞﾖｼ",
+"az": "",
+"ef": "Hashiba",
+"eg": "Hideyoshi",
+"ea": "",
+"show": "Hashiba Hideyoshi",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T904"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "福島正則",
+"fam": "福島",
+"giv": "正則",
+"kana": "ﾌｸｼﾏﾏｻﾉﾘ",
+"az": "",
+"ef": "Fukushima",
+"eg": "Masanori",
+"ea": "",
+"show": "Fukushima Masanori",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T930"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "北条氏康",
+"fam": "北条",
+"giv": "氏康",
+"kana": "ﾎｳｼﾞｮｳｳｼﾞﾔｽ",
+"az": "",
+"ef": "Hojo",
+"eg": "Ujiyasu",
+"ea": "",
+"show": "Hojo Ujiyasu",
+"note": "my romanization (new)",
+"refs": [
+"T911"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "本庄繁長",
+"fam": "本庄",
+"giv": "繁長",
+"kana": "ﾎﾝｼﾞｮｳｼｹﾞﾅｶﾞ",
+"az": "",
+"ef": "Honjo",
+"eg": "Shigenaga",
+"ea": "",
+"show": "Honjo Shigenaga",
+"note": "my romanization (new)",
+"refs": [
+"T957"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "本多忠勝",
+"fam": "本多",
+"giv": "忠勝",
+"kana": "ﾎﾝﾀﾞﾀﾀﾞｶﾂ",
+"az": "",
+"ef": "Honda",
+"eg": "Tadakatsu",
+"ea": "",
+"show": "Honda Tadakatsu",
+"note": "my romanization (new)",
+"refs": [
+"T907"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "前田慶次",
+"fam": "前田",
+"giv": "慶次",
+"kana": "ﾏｴﾀﾞｹｲｼﾞ",
+"az": "",
+"ef": "Maeda",
+"eg": "Keiji",
+"ea": "",
+"show": "Maeda Keiji",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T958"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "前田利家",
+"fam": "前田",
+"giv": "利家",
+"kana": "ﾏｴﾀﾞﾄｼｲｴ",
+"az": "",
+"ef": "Maeda",
+"eg": "Toshiie",
+"ea": "",
+"show": "Maeda Toshiie",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T902"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "松永久秀",
+"fam": "松永",
+"giv": "久秀",
+"kana": "ﾏﾂﾅｶﾞﾋｻﾋﾃﾞ",
+"az": "",
+"ef": "Matsunaga",
+"eg": "Hisahide",
+"ea": "",
+"show": "Matsunaga Hisahide",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T922"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "宮本武蔵",
+"fam": "宮本",
+"giv": "武蔵",
+"kana": "ﾐﾔﾓﾄﾑｻｼ",
+"az": "",
+"ef": "Miyamoto",
+"eg": "Musashi",
+"ea": "",
+"show": "Miyamoto Musashi",
+"note": "my romanization (new)",
+"refs": [
+"T963"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "毛利元就",
+"fam": "毛利",
+"giv": "元就",
+"kana": "ﾓｳﾘﾓﾄﾅﾘ",
+"az": "",
+"ef": "Mori",
+"eg": "Motonari",
+"ea": "",
+"show": "Mori Motonari",
+"note": "my romanization (new)",
+"refs": [
+"T923"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "最上義光",
+"fam": "最上",
+"giv": "義光",
+"kana": "ﾓｶﾞﾐﾖｼｱｷ",
+"az": "",
+"ef": "Mogami",
+"eg": "Yoshiaki",
+"ea": "",
+"show": "Mogami Yoshiaki",
+"note": "my romanization (new)",
+"refs": [
+"T909"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "柳生宗厳",
+"fam": "柳生",
+"giv": "宗厳",
+"kana": "ﾔｷﾞｭｳﾑﾈﾖｼ",
+"az": "",
+"ef": "Yagyu",
+"eg": "Muneyoshi",
+"ea": "",
+"show": "Yagyu Muneyoshi",
+"note": "Not in RTK8R; my romanization",
+"refs": [
+"T952"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "山県昌景",
+"fam": "山県",
+"giv": "昌景",
+"kana": "ﾔﾏｶﾞﾀﾏｻｶｹﾞ",
+"az": "",
+"ef": "Yamagata",
+"eg": "Masakage",
+"ea": "",
+"show": "Yamagata Masakage",
+"note": "my romanization (new)",
+"refs": [
+"T913"
+]
+},
+{
+"grp": "sengoku",
+"kanji": "山本勘助",
+"fam": "山本",
+"giv": "勘助",
+"kana": "ﾔﾏﾓﾄｶﾝｽｹ",
+"az": "",
+"ef": "Yamamoto",
+"eg": "Kansuke",
+"ea": "",
+"show": "Yamamoto Kansuke",
+"note": "my romanization (new)",
+"refs": [
+"T943"
+]
+},
+{
+"grp": "generic",
+"kanji": "烏丸将",
+"fam": "烏丸",
+"giv": "将",
+"kana": "ｳｶﾞﾝｼｮｳ",
+"az": "",
+"ef": "Wuhuan",
+"eg": "Leader",
+"ea": "",
+"show": "Wuhuan Leader",
+"note": "",
+"refs": [
+"T1386",
+"T1387",
+"T1388",
+"T1389",
+"T1390"
+]
+},
+{
+"grp": "generic",
+"kanji": "烏丸単于",
+"fam": "烏丸",
+"giv": "単于",
+"kana": "ｳｶﾞﾝｾﾞﾝｳ",
+"az": "",
+"ef": "Wuhuan",
+"eg": "Chanyu",
+"ea": "",
+"show": "Wuhuan Chanyu",
+"note": "my romanization (new)",
+"refs": [
+"T1385"
+]
+},
+{
+"grp": "generic",
+"kanji": "大盾兵長",
+"fam": "大盾",
+"giv": "兵長",
+"kana": "ｵｵﾀﾃﾍｲﾁｮｳ",
+"az": "",
+"ef": "Shield",
+"eg": "Captain",
+"ea": "",
+"show": "Shield Captain",
+"note": "my romanization (new)",
+"refs": [
+"T1371"
+]
+},
+{
+"grp": "generic",
+"kanji": "宦官",
+"fam": "宦",
+"giv": "官",
+"kana": "ｶﾝｶﾞﾝ",
+"az": "",
+"ef": "Eunuch",
+"eg": "",
+"ea": "",
+"show": "Eunuch",
+"note": "",
+"refs": [
+"T1360"
+]
+},
+{
+"grp": "generic",
+"kanji": "匈奴将",
+"fam": "匈奴",
+"giv": "将",
+"kana": "ｷｮｳﾄﾞｼｮｳ",
+"az": "",
+"ef": "Xiongnu",
+"eg": "Leader",
+"ea": "",
+"show": "Xiongnu Leader",
+"note": "",
+"refs": [
+"T1392",
+"T1393",
+"T1394",
+"T1395",
+"T1396"
+]
+},
+{
+"grp": "generic",
+"kanji": "匈奴単于",
+"fam": "匈奴",
+"giv": "単于",
+"kana": "ｷｮｳﾄﾞｾﾞﾝｳ",
+"az": "",
+"ef": "Xiongnu",
+"eg": "Chanyu",
+"ea": "",
+"show": "Xiongnu Chanyu",
+"note": "my romanization (new)",
+"refs": [
+"T1391"
+]
+},
+{
+"grp": "generic",
+"kanji": "騎兵長",
+"fam": "騎",
+"giv": "兵長",
+"kana": "ｷﾍｲﾁｮｳ",
+"az": "",
+"ef": "Cavalry",
+"eg": "Captain",
+"ea": "",
+"show": "Cavalry Captain",
+"note": "my romanization (new)",
+"refs": [
+"T1361"
+]
+},
+{
+"grp": "generic",
+"kanji": "策士",
+"fam": "策",
+"giv": "士",
+"kana": "ｻｸｼ",
+"az": "",
+"ef": "Strategist",
+"eg": "",
+"ea": "",
+"show": "Strategist",
+"note": "my romanization (new)",
+"refs": [
+"T1409"
+]
+},
+{
+"grp": "generic",
+"kanji": "山越将",
+"fam": "山越",
+"giv": "将",
+"kana": "ｻﾝｴﾂｼｮｳ",
+"az": "",
+"ef": "Shanyue",
+"eg": "Leader",
+"ea": "",
+"show": "Shanyue Leader",
+"note": "",
+"refs": [
+"T1398",
+"T1399",
+"T1400",
+"T1401",
+"T1402"
+]
+},
+{
+"grp": "generic",
+"kanji": "山越大王",
+"fam": "山越",
+"giv": "大王",
+"kana": "ｻﾝｴﾂﾀﾞｲｵｳ",
+"az": "",
+"ef": "Shanyue",
+"eg": "Great King",
+"ea": "",
+"show": "Shanyue Great King",
+"note": "my romanization (new)",
+"refs": [
+"T1397"
+]
+},
+{
+"grp": "generic",
+"kanji": "山賊将",
+"fam": "山賊",
+"giv": "将",
+"kana": "ｻﾝｿﾞｸｼｮｳ",
+"az": "",
+"ef": "Bandit",
+"eg": "Leader",
+"ea": "",
+"show": "Bandit Leader",
+"note": "",
+"refs": [
+"T1374",
+"T1375",
+"T1376",
+"T1377",
+"T1378"
+]
+},
+{
+"grp": "generic",
+"kanji": "山賊頭領",
+"fam": "山賊",
+"giv": "頭領",
+"kana": "ｻﾝｿﾞｸﾄｳﾘｮｳ",
+"az": "",
+"ef": "Bandit",
+"eg": "Chief",
+"ea": "",
+"show": "Bandit Chief",
+"note": "my romanization (new)",
+"refs": [
+"T1373"
+]
+},
+{
+"grp": "generic",
+"kanji": "重弓兵長",
+"fam": "重弓",
+"giv": "兵長",
+"kana": "ｼﾞｭｳｷｭｳﾍｲﾁｮｳ",
+"az": "",
+"ef": "Heavy Archer",
+"eg": "Captain",
+"ea": "",
+"show": "Heavy Archer Captain",
+"note": "my romanization (new)",
+"refs": [
+"T1369"
+]
+},
+{
+"grp": "generic",
+"kanji": "重騎兵長",
+"fam": "重騎",
+"giv": "兵長",
+"kana": "ｼﾞｭｳｷﾍｲﾁｮｳ",
+"az": "",
+"ef": "Heavy Cavalry",
+"eg": "Captain",
+"ea": "",
+"show": "Heavy Cavalry Captain",
+"note": "my romanization (new)",
+"refs": [
+"T1367"
+]
+},
+{
+"grp": "generic",
+"kanji": "重槍兵長",
+"fam": "重槍",
+"giv": "兵長",
+"kana": "ｼﾞｭｳｿｳﾍｲﾁｮｳ",
+"az": "",
+"ef": "Heavy Spearmen",
+"eg": "Captain",
+"ea": "",
+"show": "Heavy Spearmen Captain",
+"note": "",
+"refs": [
+"T1368"
+]
+},
+{
+"grp": "generic",
+"kanji": "戦車兵長",
+"fam": "戦車",
+"giv": "兵長",
+"kana": "ｾﾝｼｬﾍｲﾁｮｳ",
+"az": "",
+"ef": "Chariot",
+"eg": "Captain",
+"ea": "",
+"show": "Chariot Captain",
+"note": "",
+"refs": [
+"T1370"
+]
+},
+{
+"grp": "generic",
+"kanji": "民",
+"fam": "民",
+"giv": "",
+"kana": "ﾀﾐ",
+"az": "",
+"ef": "Commoner",
+"eg": "",
+"ea": "",
+"show": "Commoner",
+"note": "",
+"refs": [
+"T1356",
+"T1357"
+]
+},
+{
+"grp": "generic",
+"kanji": "氐羌将",
+"fam": "氐羌",
+"giv": "将",
+"kana": "ﾃｲｷｮｳｼｮｳ",
+"az": "",
+"ef": "Di-Qiang",
+"eg": "Leader",
+"ea": "",
+"show": "Di-Qiang Leader",
+"note": "",
+"refs": [
+"T1404",
+"T1405",
+"T1406",
+"T1407",
+"T1408"
+]
+},
+{
+"grp": "generic",
+"kanji": "氐羌大王",
+"fam": "氐羌",
+"giv": "大王",
+"kana": "ﾃｲｷｮｳﾀﾞｲｵｳ",
+"az": "",
+"ef": "Di-Qiang",
+"eg": "Great King",
+"ea": "",
+"show": "Di-Qiang Great King",
+"note": "my romanization (new)",
+"refs": [
+"T1403"
+]
+},
+{
+"grp": "generic",
+"kanji": "敵騎兵長",
+"fam": "敵騎",
+"giv": "兵長",
+"kana": "ﾃｷｷﾍｲﾁｮｳ",
+"az": "",
+"ef": "Enemy Cavalry",
+"eg": "Captain",
+"ea": "",
+"show": "Enemy Cavalry Captain",
+"note": "",
+"refs": [
+"T1364"
+]
+},
+{
+"grp": "generic",
+"kanji": "敵槍兵長",
+"fam": "敵槍",
+"giv": "兵長",
+"kana": "ﾃｷﾔﾘﾍｲﾁｮｳ",
+"az": "",
+"ef": "Enemy Spearmen",
+"eg": "Captain",
+"ea": "",
+"show": "Enemy Spearmen Captain",
+"note": "my romanization (new)",
+"refs": [
+"T1365"
+]
+},
+{
+"grp": "generic",
+"kanji": "敵弓兵長",
+"fam": "敵弓",
+"giv": "兵長",
+"kana": "ﾃｷﾕﾐﾍｲﾁｮｳ",
+"az": "",
+"ef": "Enemy Archer",
+"eg": "Captain",
+"ea": "",
+"show": "Enemy Archer Captain",
+"note": "",
+"refs": [
+"T1366"
+]
+},
+{
+"grp": "generic",
+"kanji": "伝令",
+"fam": "伝",
+"giv": "令",
+"kana": "ﾃﾞﾝﾚｲ",
+"az": "",
+"ef": "Messenger",
+"eg": "",
+"ea": "",
+"show": "Messenger",
+"note": "my romanization (new)",
+"refs": [
+"T1351"
+]
+},
+{
+"grp": "generic",
+"kanji": "童子",
+"fam": "童",
+"giv": "子",
+"kana": "ﾄﾞｳｼﾞ",
+"az": "",
+"ef": "Young",
+"eg": "Boy",
+"ea": "",
+"show": "Young Boy",
+"note": "",
+"refs": [
+"T1352"
+]
+},
+{
+"grp": "generic",
+"kanji": "南蛮将",
+"fam": "南蛮",
+"giv": "将",
+"kana": "ﾅﾝﾊﾞﾝｼｮｳ",
+"az": "",
+"ef": "Nanman",
+"eg": "Leader",
+"ea": "",
+"show": "Nanman Leader",
+"note": "",
+"refs": [
+"T1380",
+"T1381",
+"T1382",
+"T1383",
+"T1384"
+]
+},
+{
+"grp": "generic",
+"kanji": "南蛮大王",
+"fam": "南蛮",
+"giv": "大王",
+"kana": "ﾅﾝﾊﾞﾝﾀﾞｲｵｳ",
+"az": "",
+"ef": "Nanman",
+"eg": "Great King",
+"ea": "",
+"show": "Nanman Great King",
+"note": "my romanization (new)",
+"refs": [
+"T1379"
+]
+},
+{
+"grp": "generic",
+"kanji": "武官",
+"fam": "武",
+"giv": "官",
+"kana": "ﾌﾞｶﾝ",
+"az": "",
+"ef": "Military",
+"eg": "Officer",
+"ea": "",
+"show": "Military Officer",
+"note": "my romanization (new)",
+"refs": [
+"T1353"
+]
+},
+{
+"grp": "generic",
+"kanji": "文官",
+"fam": "文",
+"giv": "官",
+"kana": "ﾌﾞﾝｶﾝ",
+"az": "",
+"ef": "Civil",
+"eg": "Official",
+"ea": "",
+"show": "Civil Official",
+"note": "",
+"refs": [
+"T1350"
+]
+},
+{
+"grp": "generic",
+"kanji": "兵士",
+"fam": "兵",
+"giv": "士",
+"kana": "ﾍｲｼ",
+"az": "",
+"ef": "Soldier",
+"eg": "",
+"ea": "",
+"show": "Soldier",
+"note": "",
+"refs": [
+"T1354",
+"T1355"
+]
+},
+{
+"grp": "generic",
+"kanji": "槍兵長",
+"fam": "槍",
+"giv": "兵長",
+"kana": "ﾔﾘﾍｲﾁｮｳ",
+"az": "",
+"ef": "Spearmen",
+"eg": "Captain",
+"ea": "",
+"show": "Spearmen Captain",
+"note": "",
+"refs": [
+"T1362"
+]
+},
+{
+"grp": "generic",
+"kanji": "弓兵長",
+"fam": "弓",
+"giv": "兵長",
+"kana": "ﾕﾐﾍｲﾁｮｳ",
+"az": "",
+"ef": "Archer",
+"eg": "Captain",
+"ea": "",
+"show": "Archer Captain",
+"note": "my romanization (new)",
+"refs": [
+"T1363"
+]
+},
+{
+"grp": "generic",
+"kanji": "連弩兵長",
+"fam": "連弩",
+"giv": "兵長",
+"kana": "ﾚﾝﾄﾞﾍｲﾁｮｳ",
+"az": "",
+"ef": "Crossbow",
+"eg": "Captain",
+"ea": "",
+"show": "Crossbow Captain",
+"note": "",
+"refs": [
+"T1372"
+]
+},
+{
+"grp": "generic",
+"kanji": "老翁",
+"fam": "老",
+"giv": "翁",
+"kana": "ﾛｳｵｳ",
+"az": "",
+"ef": "Old",
+"eg": "Man",
+"ea": "",
+"show": "Old Man",
+"note": "",
+"refs": [
+"T1358"
+]
+},
+{
+"grp": "generic",
+"kanji": "老婆",
+"fam": "老",
+"giv": "婆",
+"kana": "ﾛｳﾊﾞ",
+"az": "",
+"ef": "Old",
+"eg": "Woman",
+"ea": "",
+"show": "Old Woman",
+"note": "my romanization (new)",
+"refs": [
+"T1359"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "袁紹の父",
+"fam": "袁紹",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Yuan Shao's",
+"eg": "Father",
+"ea": "",
+"show": "Yuan Shao's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1410"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "袁胤の父",
+"fam": "袁胤",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Yuan Yin's",
+"eg": "Father",
+"ea": "",
+"show": "Yuan Yin's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1411"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "袁遺の父",
+"fam": "袁遺",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Yuan Yi's",
+"eg": "Father",
+"ea": "",
+"show": "Yuan Yi's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1412"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "王允の父",
+"fam": "王允",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Wang Yun's",
+"eg": "Father",
+"ea": "",
+"show": "Wang Yun's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1413"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "王淩の父",
+"fam": "王淩",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Wang Ling's",
+"eg": "Father",
+"ea": "",
+"show": "Wang Ling's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1414"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "蒯良の父",
+"fam": "蒯良",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Kuai Liang's",
+"eg": "Father",
+"ea": "",
+"show": "Kuai Liang's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1415"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "夏侯惇父",
+"fam": "夏侯",
+"giv": "惇父",
+"kana": "",
+"az": "",
+"ef": "Xiahou Dun's",
+"eg": "Father",
+"ea": "",
+"show": "Xiahou Dun's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1416"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "夏侯尚父",
+"fam": "夏侯",
+"giv": "尚父",
+"kana": "",
+"az": "",
+"ef": "Xiahou Shang's",
+"eg": "Father",
+"ea": "",
+"show": "Xiahou Shang's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1417"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "夏侯淵父",
+"fam": "夏侯",
+"giv": "淵父",
+"kana": "",
+"az": "",
+"ef": "Xiahou Yuan's",
+"eg": "Father",
+"ea": "",
+"show": "Xiahou Yuan's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1418"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "毌丘倹父",
+"fam": "毌丘",
+"giv": "倹父",
+"kana": "",
+"az": "",
+"ef": "Guanqiu Jian's",
+"eg": "Father",
+"ea": "",
+"show": "Guanqiu Jian's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1419"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "韓玄の父",
+"fam": "韓玄",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Han Xuan's",
+"eg": "Father",
+"ea": "",
+"show": "Han Xuan's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1420"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "高幹の父",
+"fam": "高幹",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Gao Gan's",
+"eg": "Father",
+"ea": "",
+"show": "Gao Gan's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1422"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "公孫瓚父",
+"fam": "公孫",
+"giv": "瓚父",
+"kana": "",
+"az": "",
+"ef": "Gongsun Zan's",
+"eg": "Father",
+"ea": "",
+"show": "Gongsun Zan's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1423"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "公孫範父",
+"fam": "公孫",
+"giv": "範父",
+"kana": "",
+"az": "",
+"ef": "Gongsun Fan's",
+"eg": "Father",
+"ea": "",
+"show": "Gongsun Fan's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1424"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "蔡和の父",
+"fam": "蔡和",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Cai He's",
+"eg": "Father",
+"ea": "",
+"show": "Cai He's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1425"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "蔡瑁の父",
+"fam": "蔡瑁",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Cai Mao's",
+"eg": "Father",
+"ea": "",
+"show": "Cai Mao's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1426"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "司馬懿父",
+"fam": "司馬",
+"giv": "懿父",
+"kana": "",
+"az": "",
+"ef": "Sima Yi's",
+"eg": "Father",
+"ea": "",
+"show": "Sima Yi's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1427"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "周昕の父",
+"fam": "周昕",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Zhou Xin's",
+"eg": "Father",
+"ea": "",
+"show": "Zhou Xin's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1428"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "祝融の父",
+"fam": "祝融",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Zhu Rong's",
+"eg": "Father",
+"ea": "",
+"show": "Zhu Rong's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1429"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "荀彧の父",
+"fam": "荀彧",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Xun Yu's",
+"eg": "Father",
+"ea": "",
+"show": "Xun Yu's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1430"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "荀攸の父",
+"fam": "荀攸",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Xun You's",
+"eg": "Father",
+"ea": "",
+"show": "Xun You's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1431"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "荀勗の父",
+"fam": "荀勗",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Xun Xu's",
+"eg": "Father",
+"ea": "",
+"show": "Xun Xu's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1432"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "向朗の父",
+"fam": "向朗",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Xiang Lang's",
+"eg": "Father",
+"ea": "",
+"show": "Xiang Lang's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1433"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "向寵の父",
+"fam": "向寵",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Xiang Chong's",
+"eg": "Father",
+"ea": "",
+"show": "Xiang Chong's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1434"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "諸葛亮父",
+"fam": "諸葛",
+"giv": "亮父",
+"kana": "",
+"az": "",
+"ef": "Zhuge Liang's",
+"eg": "Father",
+"ea": "",
+"show": "Zhuge Liang's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1435"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "申耽の父",
+"fam": "申耽",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Shen Dan's",
+"eg": "Father",
+"ea": "",
+"show": "Shen Dan's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1436"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "辛毘の父",
+"fam": "辛毘",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Xin Pi's",
+"eg": "Father",
+"ea": "",
+"show": "Xin Pi's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1437"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "曹操の父",
+"fam": "曹操",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Cao Cao's",
+"eg": "Father",
+"ea": "",
+"show": "Cao Cao's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1438"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "曹休の父",
+"fam": "曹休",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Cao Xiu's",
+"eg": "Father",
+"ea": "",
+"show": "Cao Xiu's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1439"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "曹真の父",
+"fam": "曹真",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Cao Zhen's",
+"eg": "Father",
+"ea": "",
+"show": "Cao Zhen's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1440"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "曹仁の父",
+"fam": "曹仁",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Cao Ren's",
+"eg": "Father",
+"ea": "",
+"show": "Cao Ren's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1441"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "曹洪の父",
+"fam": "曹洪",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Cao Hong's",
+"eg": "Father",
+"ea": "",
+"show": "Cao Hong's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1442"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "曹髦の父",
+"fam": "曹髦",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Cao Mao's",
+"eg": "Father",
+"ea": "",
+"show": "Cao Mao's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1443"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "孫桓の父",
+"fam": "孫桓",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Sun Huan's",
+"eg": "Father",
+"ea": "",
+"show": "Sun Huan's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1444"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "孫韶の父",
+"fam": "孫韶",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Sun Shao's",
+"eg": "Father",
+"ea": "",
+"show": "Sun Shao's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1445"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "孫堅の父",
+"fam": "孫堅",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Sun Jian's",
+"eg": "Father",
+"ea": "",
+"show": "Sun Jian's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1446"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "孫秀の父",
+"fam": "孫秀",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Sun Xiu's",
+"eg": "Father",
+"ea": "",
+"show": "Sun Xiu's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1447"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "孫峻の父",
+"fam": "孫峻",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Sun Jun's",
+"eg": "Father",
+"ea": "",
+"show": "Sun Jun's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1448"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "孫綝の父",
+"fam": "孫綝",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Sun Chen's",
+"eg": "Father",
+"ea": "",
+"show": "Sun Chen's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1449"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "孫震の父",
+"fam": "孫震",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Sun Zhen's",
+"eg": "Father",
+"ea": "",
+"show": "Sun Zhen's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1450"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "孫歆の父",
+"fam": "孫歆",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Sun Xin's",
+"eg": "Father",
+"ea": "",
+"show": "Sun Xin's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1451"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "張角の父",
+"fam": "張角",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Zhang Jiao's",
+"eg": "Father",
+"ea": "",
+"show": "Zhang Jiao's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1452"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "張既の父",
+"fam": "張既",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Zhang Ji's",
+"eg": "Father",
+"ea": "",
+"show": "Zhang Ji's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1453"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "張済の父",
+"fam": "張済",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Zhang Ji's",
+"eg": "Father",
+"ea": "",
+"show": "Zhang Ji's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1454"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "張繍の父",
+"fam": "張繍",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Zhang Xiu's",
+"eg": "Father",
+"ea": "",
+"show": "Zhang Xiu's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1455"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "張魯の父",
+"fam": "張魯",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Zhang Lu's",
+"eg": "Father",
+"ea": "",
+"show": "Zhang Lu's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1456"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "丁奉の父",
+"fam": "丁奉",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Ding Feng's",
+"eg": "Father",
+"ea": "",
+"show": "Ding Feng's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1457"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "董卓の父",
+"fam": "董卓",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Dong Zhuo's",
+"eg": "Father",
+"ea": "",
+"show": "Dong Zhuo's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1458"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "馬騰の父",
+"fam": "馬騰",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Ma Teng's",
+"eg": "Father",
+"ea": "",
+"show": "Ma Teng's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1459"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "馬岱の父",
+"fam": "馬岱",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Ma Dai's",
+"eg": "Father",
+"ea": "",
+"show": "Ma Dai's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1460"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "馬良の父",
+"fam": "馬良",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Ma Liang's",
+"eg": "Father",
+"ea": "",
+"show": "Ma Liang's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1461"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "糜竺の父",
+"fam": "糜竺",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Mi Zhu's",
+"eg": "Father",
+"ea": "",
+"show": "Mi Zhu's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1462"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "孟獲の父",
+"fam": "孟獲",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Meng Huo's",
+"eg": "Father",
+"ea": "",
+"show": "Meng Huo's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1463"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "楊松の父",
+"fam": "楊松",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Yang Song's",
+"eg": "Father",
+"ea": "",
+"show": "Yang Song's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1464"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "陸遜の父",
+"fam": "陸遜",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Lu Xun's",
+"eg": "Father",
+"ea": "",
+"show": "Lu Xun's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1465"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "陸凱の父",
+"fam": "陸凱",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Lu Kai's",
+"eg": "Father",
+"ea": "",
+"show": "Lu Kai's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1466"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "劉岱の父",
+"fam": "劉岱",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Liu Dai's",
+"eg": "Father",
+"ea": "",
+"show": "Liu Dai's Father",
+"note": "Not in RTK8R; my romanization (new). family placeholder (probably never shown)",
+"refs": [
+"T1467"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "呂曠の父",
+"fam": "呂曠",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Lu Kuang's",
+"eg": "Father",
+"ea": "",
+"show": "Lu Kuang's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1468"
+]
+},
+{
+"grp": "placeholder",
+"kanji": "崔琰の父",
+"fam": "崔琰",
+"giv": "の父",
+"kana": "",
+"az": "",
+"ef": "Cui Yan's",
+"eg": "Father",
+"ea": "",
+"show": "Cui Yan's Father",
+"note": "family placeholder (probably never shown)",
+"refs": [
+"T1470"
+]
+}
+]

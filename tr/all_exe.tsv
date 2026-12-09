@@ -1,0 +1,1752 @@
+﻿va	japanese	english
+0x1e56b68	セーブ	Save
+0x1e56b60	ロード	Load
+0x1e56b54	環境設定	Options
+0x1e56de4	戦闘演習	Battle Practice
+0x1e56b2c	実績	Achievements
+0x1e56df0	ヘルプ	Help
+0x1e56b40	スタートメニュー	Start Menu
+0x1e56b34	デモプレイ	Demo Play
+0x1e56dd8	ゲーム終了	Quit Game
+0x1e56e24	編集	Edit
+0x1e57050	ゲーム設定	Game Settings
+0x1e5733c	ゲーム設定１	Game Settings 1
+0x1e5732c	ゲーム設定２	Game Settings 2
+0x1e5731c	ゲーム設定３	Game Settings 3
+0x1e5730c	戦闘環境設定	Battle Settings
+0x1e572fc	システム設定	System Settings
+0x1e57040	担当勢力：%s	Force: %s
+0x1e4bd74	難易度	Difficulty
+0x1e4bdb0	初級	Beginner
+0x1e4bdb8	中級	Intermediate
+0x1e4bdc0	上級	Advanced
+0x1e57778	寿命	Lifespan
+0x1e572f4	女性	Women
+0x1e572e8	登場都市	Officer Cities
+0x1e572d8	歴史イベント	Hist. Events
+0x1e58400	討死	Battle Deaths
+0x1e572cc	武将抜擢	Promotions
+0x1e57214	新名品	New Items
+0x1e571f8	ゲーム中編集	Edit in Game
+0x1e57208	編集反映	Apply Edits
+0x1e572c0	戦略解説	Strategy Tips
+0x1e572ac	兵力情報	Troop Info
+0x1e572b8	金収入	Gold Income
+0x1e572a0	他国の戦闘	Other Battles
+0x1e57294	操作タイプ	Controls
+0x1e57284	スクロール速度	Scroll Speed
+0x1e57274	選択中の停止	Pause on Select
+0x1e57268	戦闘演出	Battle Effects
+0x1e5725c	画面モード	Screen Mode
+0x1e5724c	メッセージ速度	Message Speed
+0x1e57240	ムービー	Movies
+0x1e57234	ＢＧＭ音量	Music Volume
+0x1e57228	効果音音量	Sound Volume
+0x1e5721c	ボイス音量	Voice Volume
+0x1e58c94	なし	Off
+0x1e58acc	あり	On
+0x1e571f0	史実	Historical
+0x1e571c0	仮想	Fictional
+0x1e571e8	長寿	Long
+0x1e571d8	武将として登場	As Officers
+0x1e571c8	イベントのみ	Events Only
+0x1e571b4	登場する	Appear
+0x1e571a8	登場しない	Do Not Appear
+0x1e5719c	両方反映	Both
+0x1e5718c	武将のみ反映	Officers Only
+0x1e5717c	戦法のみ反映	Tactics Only
+0x1e5716c	両方反映なし	Neither
+0x1e57164	標準	Standard
+0x1e5715c	多い	Many
+0x1e57134	多め	More
+0x1e5714c	自勢力のみ多め	More for Own Force
+0x1e5713c	他勢力のみ多め	More for Others
+0x1e57124	観戦するか選択	Ask to Watch
+0x1e57110	委任軍団のみ選択	Ask for Delegated
+0x1e57100	結果のみ表示	Results Only
+0x1e570f4	マウス準拠	Mouse
+0x1e570e8	タッチ準拠	Touch
+0x1e570e0	速い	Fast
+0x1e570d8	遅い	Slow
+0x1e570a0	停止	Stop
+0x1e570a8	戦闘演出簡易	Simple Battles
+0x1e570b8	一騎討ち簡易	Simple Duels
+0x1e570c8	戦法演出簡易	Simple Tactics
+0x1e57090	ＯＮ	On
+0x1e57098	ＯＦＦ	Off
+0x1e5705c	%6d X %4d ウィンドウ	%6d x %4d Window
+0x1e57074	%6d X %4d フルスクリーン	%6d x %4d Full Screen
+0x1e57d88	兵糧収入	Food Income
+0x1e58190	募兵量	Recruit
+0x1e57c5c	通常	Normal
+0x1e58a14	普通	Normal
+0x1e29efc	しない	No
+0x1e29ef4	する	Yes
+0x1e58608	変更	Change
+0x1e58c3c	最小	Min
+0x1e58c44	最大	Max
+0x1e58c7c	戻る	Back
+0x1e58c8c	決定	OK
+0x1e4bb70	其他設定	Other Settings
+0x1e4bb7c	迎撃援軍	Defending Allies
+0x1e4bb88	迎撃主軍	Defending Army
+0x1e4bb94	侵攻援軍	Invading Allies
+0x1e4bba0	侵攻主軍	Invading Army
+0x1e4bbac	対戦八陣	Battle: Eight Trigrams
+0x1e4bbb8	対戦長城	Battle: Great Wall
+0x1e4bbc4	対戦山岳	Battle: Mountains
+0x1e4bbd0	対戦渡河	Battle: River Crossing
+0x1e4bbdc	対戦平地	Battle: Plains
+0x1e4bd44	勢力	Force
+0x1e4bd4c	秘策	Gambit
+0x1e4bd54	予備兵	Reserves
+0x1e4bd5c	武将	Officer
+0x1e4bd64	兵力	Troops
+0x1e4bd6c	兵科	Unit Type
+0x1e4bd7c	初期化	Reset
+0x1e4bd84	異民族	Tribes
+0x1e4bd8c	都市技術	City Technology
+0x1e4bd98	参軍	Adviser
+0x1e4bda0	虎豹騎	Tiger Cavalry
+0x1e4bda8	討伐戦	Subjugation
+0x1e55e84	%d.%d倍	x%d.%d
+0x1e55e8c	効果時間	Duration
+0x1e55e98	効果範囲	Area of Effect
+0x1e55ea4	消費采配	Command Cost
+0x1e55eb0	威力	Power
+0x1e55eb8	防御減少	Defense Down
+0x1e55ec4	破壊力減少	Demolition Down
+0x1e55ed0	攻撃減少	Attack Down
+0x1e55edc	戦闘力減少	Combat Power Down
+0x1e55ee8	知力減少	INT Down
+0x1e55ef4	武力減少	WAR Down
+0x1e55f00	統率減少	LDR Down
+0x1e55f0c	回復量	Recovery
+0x1e55f14	視界変化	Vision Change
+0x1e55f20	射程変化	Range Change
+0x1e55f2c	機動力変化	Mobility Change
+0x1e55f38	防御上昇	Defense Up
+0x1e55f44	破壊力上昇	Demolition Up
+0x1e55f50	攻撃上昇	Attack Up
+0x1e55f5c	戦闘力上昇	Combat Power Up
+0x1e55f68	範囲強化	Area Up
+0x1e55f74	強化	Enhance
+0x1e55f7c	編集３	Edit 3
+0x1e55f84	編集２	Edit 2
+0x1e55f8c	編集１	Edit 1
+0x1e55f94	妨害	Hindrance
+0x1e55f9c	防御	Defense
+0x1e55fa4	発展	Development
+0x1e55fac	特殊	Special
+0x1e55fbc	(計略府%3d/%3d)	(Plot Office %3d/%3d)
+0x1e55fcc	秘策Ｐ上昇	Gambit Points Gain
+0x1e55fd8	\e[%dx%d\e[0x(%d/月)	\e[%dx%d\e[0x(%d/mo)
+0x1e55fec	要請不可	Unavailable
+0x1e55ff8	襲撃中	Raiding
+0x1e56000	襲撃準備中	Preparing Raid
+0x1e5600c	要請可	Available
+0x1e56014	兵糧購入	Buy Food
+0x1e56020	兵力雇用	Hire Troops
+0x1e5602c	軍勢撤退	Withdraw Army
+0x1e56038	都市襲撃	Raid City
+0x1e56044	軍勢所在	Army Location
+0x1e56050	軍勢兵力	Army Troops
+0x1e5605c	全都市	All Cities
+0x1e56070	封印	Sealed
+0x1e56078	喪失	Lost
+0x1e56080	戦闘用	Battle Use
+0x1e56088	他勢力向け	Against Others
+0x1e56094	自勢力向け	Own Force
+0x1e560a0	防策無	No Defense
+0x1e560a8	防策有	Defended
+0x1e560b0	防策	Defense Plan
+0x1e560c0	秘策成功率	Gambit Success
+0x1e560cc	残り秘策Ｐ	Gambit Points Left
+0x1e560d8	%s　秘策Ｐ	%s　Gambit Points
+0x1e560e4	未配属	Unassigned
+0x1e560ec	名品編集	Item Edit
+0x1e560f8	軍団編集	District Edit
+0x1e56104	勢力編集	Force Edit
+0x1e56110	都市編集	City Edit
+0x1e5611c	防策成功率	Defense Success
+0x1e56128	※名品などを除く名声の値	* Fame excluding items
+0x1e56144	基礎名声	Base Fame
+0x1e56150	嫌悪	Disliked
+0x1e56158	親愛	Liked
+0x1e56160	兵装	Arms
+0x1e56168	説明	Description
+0x1e56170	専用	Exclusive
+0x1e56180	漢水流域	Han River Basin
+0x1e5618c	淮河流域	Huai River Basin
+0x1e56198	長江下流域	Lower Yangtze
+0x1e561a4	長江中流域	Middle Yangtze
+0x1e561b0	長江上流域	Upper Yangtze
+0x1e561bc	黄河下流域	Lower Yellow River
+0x1e561c8	渭水流域	Wei River Basin
+0x1e561d4	遼水・濡水流域	Liao and Ru Rivers
+0x1e561e4	八陣	Eight Trigrams
+0x1e561ec	長城	Great Wall
+0x1e561f4	山岳	Mountains
+0x1e561fc	湿地	Marsh
+0x1e56204	平野	Plains
+0x1e5620c	かなり高い	Very High
+0x1e56290	名品②	Item 2
+0x1e56298	名品①	Item 1
+0x1e562a0	ユーザー登録	User Registration
+0x1e562b0	特別版②	Special Edition 2
+0x1e562bc	特別版①	Special Edition 1
+0x1e562c8	基本人物⑪	Base Officers 11
+0x1e562d4	基本人物⑩	Base Officers 10
+0x1e562e0	基本人物⑨	Base Officers 9
+0x1e562ec	基本人物⑧	Base Officers 8
+0x1e562f8	基本人物⑦	Base Officers 7
+0x1e56304	基本人物⑥	Base Officers 6
+0x1e56310	基本人物⑤	Base Officers 5
+0x1e5631c	基本人物④	Base Officers 4
+0x1e56328	基本人物③	Base Officers 3
+0x1e56334	基本人物②	Base Officers 2
+0x1e56340	基本人物①	Base Officers 1
+0x1e5634c	新武将④	Created Officers 4
+0x1e56358	新武将③	Created Officers 3
+0x1e56364	新武将②	Created Officers 2
+0x1e56370	新武将①	Created Officers 1
+0x1e5637c	基本募兵量	Base Recruit
+0x1e56388	基本兵糧収入	Base Harvest
+0x1e56398	基本金収入	Base Gold Income
+0x1e563a4	寿命延長	Longer Life
+0x1e563b0	退却確実	Sure Retreat
+0x1e563bc	政治上昇	POL Up
+0x1e563c8	知力上昇	INT Up
+0x1e563d4	武力上昇	WAR Up
+0x1e563e0	統率上昇	LDR Up
+0x1e563ec	名声+%d	Fame +%d
+0x1e563f4	政治+%d	POL +%d
+0x1e563fc	知力+%d	INT +%d
+0x1e56404	武力+%d	WAR +%d
+0x1e5640c	玉璽	Imperial Seal
+0x1e56414	宝物	Treasure
+0x1e56420	装飾	Ornament
+0x1e56428	地図	Map
+0x1e56430	奇書	Mystic Text
+0x1e56438	医書	Medical Text
+0x1e56440	論文	Scholarly Text
+0x1e56448	経書	Classical Text
+0x1e56450	史書	Historical Text
+0x1e56458	政書	Political Text
+0x1e56460	兵書	Military Text
+0x1e5646c	暗器	Hidden Weapon
+0x1e56474	打撃	Blunt Weapon
+0x1e5648c	大刀	Great Blade
+0x1e5649c	名馬	Famous Horse
+0x1e5659c	妖艶女	Alluring (F)
+0x1e565a4	勇敢女	Brave (F)
+0x1e565ac	妙齢女	Youthful (F)
+0x1e565b4	清楚女	Graceful (F)
+0x1e565bc	老獪男	Sly Elder (M)
+0x1e565c4	能吏男	Official (M)
+0x1e565cc	策士男	Schemer (M)
+0x1e565d4	丁寧男	Courteous (M)
+0x1e565dc	普通男	Ordinary (M)
+0x1e565e4	老将男	Veteran (M)
+0x1e565ec	威厳男	Dignified (M)
+0x1e565f4	乱暴男	Rough (M)
+0x1e565fc	勇将男	Valiant (M)
+0x1e56604	若者男	Youth (M)
+0x1e5660c	消費行動力%4d	Action Cost %4d
+0x1e5661c	特典として名品ＣＧ	Bonus: Item Art
+0x1e56630	特典として武将カード	Bonus: Officer Card
+0x1e56648	特典として新武将	Bonus: Created Officer
+0x1e5665c	特典として名品	Bonus: Item
+0x1e5666c	特典として顔ＣＧ	Bonus: Portrait
+0x1e56680	特典としてシナリオ	Bonus: Scenario
+0x1e56694	送信	Send
+0x1e5669c	戦法発動	Use Tactic
+0x1e566a8	次の称号まで	Next Title In
+0x1e566b8	%d連勝中	%d-Win Streak
+0x1e566c4	敗北時	On Defeat
+0x1e566cc	勝利時	On Victory
+0x1e566d4	「三国志魂」の紹介ページを見る	"View the ""Sangokushi Tamashii"" page"
+0x1e5672c	SR徹里吉の指南書	SR Cheliji's Guidebook
+0x1e56740	英雄の心得･自分	Hero's Insight (Self)
+0x1e56750	SR雅丹の指南書	SR Yadan's Guidebook
+0x1e56760	SR越吉の指南書	SR Yueji's Guidebook
+0x1e56770	武将カード「楽毅」	"Officer Card ""Yue Yi"""
+0x1e56784	武将カード「孔丘」	"Officer Card ""Kong Qiu"""
+0x1e56798	武将カード「陸遜」	"Officer Card ""Lu Xun"""
+0x1e567ac	コラボ名品（３点）	Collab Items (3)
+0x1e567c0	武将カード「夏侯惇」	"Officer Card ""Xiahou Dun"""
+0x1e567d8	コラボ名品（２点）	Collab Items (2)
+0x1e567ec	武将カード「法正」	"Officer Card ""Fa Zheng"""
+0x1e56800	SR何皇后の指南書	SR Empress He's Guidebook
+0x1e56814	英雄の閃き･自分	Hero's Inspiration (Self)
+0x1e56824	SR何進の指南書	SR He Jin's Guidebook
+0x1e56834	名将の心得･自分	General's Insight (Self)
+0x1e56844	堅身薬･上	Toughness Potion+
+0x1e56850	部隊回復の書･自分	Unit Recovery Book (Self)
+0x1e56864	剛力薬･上	Strength Potion+
+0x1e56870	武将カード「司馬懿」	"Officer Card ""Sima Yi"""
+0x1e56888	コラボシナリオ解放	Unlock Collab Scenario
+0x1e5689c	武将カード「王元姫」	"Officer Card ""Wang Yuanji"""
+0x1e568b4	武将カード「孫権」	"Officer Card ""Sun Quan"""
+0x1e568c8	武将カード「黄月英」	"Officer Card ""Huang Yueying"""
+0x1e568e0	コラボ名品（５点）	Collab Items (5)
+0x1e568f4	武将カード「関平」	"Officer Card ""Guan Ping"""
+0x1e56910	(必要ポイント：%d)	(Points needed: %d)
+0x1e56924	特典%s	Bonus %s
+0x1e5692c	現在の獲得ポイント	Current Points
+0x1e56940	シリアルナンバー	Serial Number
+0x1e56954	必要ポイント	Points Needed
+0x1e56964	特典	Bonus
+0x1e5696c	シリアルナンバー表示	Show Serial Number
+0x1e56984	『三國志12PK』を遊んで得られる特典	"Bonuses from playing ""RTK XII PK"""
+0x1e569a8	『三國志12』を遊んで得られる特典	"Bonuses from playing ""RTK XII"""
+0x1e569cc	『100万人の三國志』を遊んで得られる特典	"Bonuses from playing ""1 Million RTK"""
+0x1e56a30	ダウンロードしています	Downloading
+0x1e56a88	バージョン情報	Version Info
+0x1e56a98	トラブルシューティング	Troubleshooting
+0x1e56ab0	用語辞典	Glossary
+0x1e56ac0	統率+%d	LDR +%d
+0x1e56ac8	強化陣	Support Camp
+0x1e56ad0	兵法陣	Tactics Camp
+0x1e56ad8	城門	Gate
+0x1e56ae0	本陣	Headquarters
+0x1e56ae8	極意	Mastery
+0x1e56af0	応用	Advanced
+0x1e56af8	入門	Basics
+0x1e56b00	総退却	Full Retreat
+0x1e56b08	中断	Suspend
+0x1e56b10	ズームアウト	Zoom Out
+0x1e56b20	ズームイン	Zoom In
+0x1e56b70	早送り	Fast Forward
+0x1e56b78	スキップ	Skip
+0x1e56b84	メイン画面	Main Screen
+0x1e56b90	割込	Interrupt
+0x1e56b98	秘策状況	Gambit Status
+0x1e56ba4	コメント	Comment
+0x1e56bb0	悪効果	Bad Effects
+0x1e56bb8	良効果	Good Effects
+0x1e56bc0	凡例	Legend
+0x1e56bc8	獲得傷兵	Wounded Gained
+0x1e56bd4	獲得兵力	Troops Gained
+0x1e56be0	獲得兵糧	Food Gained
+0x1e56bec	最終更新 %s	Last Update %s
+0x1e56bf8	%7d連勝中	%7d-Win Streak
+0x1e56c04	%7d連勝	%7d Wins in a Row
+0x1e56c0c	%7d不戦敗	%7d Forfeits
+0x1e56c18	%7d分	%7d Draws
+0x1e56c20	%7d敗	%7d Losses
+0x1e56c28	%7d勝	%7d Wins
+0x1e56c30	%d枚	%d cards
+0x1e56c38	次の称号まで  あと%d	Next title in  %d
+0x1e56c50	最新10戦	Last 10 Battles
+0x1e56c5c	最大連勝	Best Streak
+0x1e56c68	通算成績	Overall Record
+0x1e56c74	カード入手	Get Cards
+0x1e56c80	全国順位	National Rank
+0x1e56c8c	その他	Other
+0x1e56c94	マスコット	Mascot
+0x1e56ca0	アイテム	Item
+0x1e56cac	動物	Animal
+0x1e56cbc	明度	Brightness
+0x1e56cc8	パーツ	Parts
+0x1e56cd0	プレート所持	Plates Owned
+0x1e56ce0	アバター所持	Avatars Owned
+0x1e56cf0	背景所持	Owned Backgrounds
+0x1e56cfc	プレート	Plate
+0x1e56d08	アバター	Avatar
+0x1e56d14	背景	Background
+0x1e56d1c	%d位	Rank %d
+0x1e56d24	取得済	Obtained
+0x1e56d2c	素材カード	Material Card
+0x1e56d38	ベースカード	Base Card
+0x1e56d48	%sを引く	Draw %s
+0x1e56d54	価格	Price
+0x1e56d5c	引分	Draw
+0x1e56d64	勝利	Victory
+0x1e56d6c	敗北	Defeat
+0x1e56d74	残り時間	Time Left
+0x1e56d80	使用秘策	Gambits Used
+0x1e56d8c	残り武将	Officers Left
+0x1e56d98	残り兵力	Troops Left
+0x1e56da4	勝率---%	Win Rate ---%
+0x1e56db0	勝率%3d%	Win Rate %3d%
+0x1e56dbc	%7d位	Rank %7d
+0x1e56dc4	%d戦 %d勝	%d Battles %d Wins
+0x1e56dd0	%d/%d枚	%d/%d cards
+0x1e56df8	名鑑	Encyclopedia
+0x1e56e00	連合	Coalition
+0x1e56e08	新人	Newcomers
+0x1e56e10	合成	Combine
+0x1e56e18	対戦履歴	Battle History
+0x1e56e2c	勢力カード	Force Card
+0x1e56e38	贈り物	Gifts
+0x1e56e40	機能	Functions
+0x1e56e48	ランキング	Ranking
+0x1e56e54	戦績	Record
+0x1e56e5c	勇名	Renown
+0x1e56e64	編制	Organize
+0x1e56e6c	自己紹介	Profile
+0x1e56e78	カード	Cards
+0x1e56e80	掲示板	Message Board
+0x1e56e88	お知らせ	News
+0x1e56e94	行動力	Action Points
+0x1e56e9c	勢力名	Force Name
+0x1e56ea4	GAMECITYからのお知らせ	News from GAMECITY
+0x1e56ebc	登録手続	Registration
+0x1e56ec8	市民ＩＤを保存する	Save Citizen ID
+0x1e56edc	パスワード	Password
+0x1e56ee8	市民ＩＤ	Citizen ID
+0x1e56fb0	最新	Latest
+0x1e56ff8	総時間	Total Time
+0x1e57000	%2d 紀元前%3d年%2d月 %-16s %s	%2d  %3d BC, Month %2d  %s
+0x1e57020	%2d   %3d年%2d月   %-16s   %s	%2d  Year %3d, Month %2d  %s
+0x1e5734c	紀元前\n%3d年%2d月\n%s	%3d BC\nMonth %2d\n%s
+0x1e57364	紀元前%3d年%2d月　%s	%3d BC, Month %2d　%s
+0x1e5737c	%3d年%2d月 \n%s 	%d AD, Month %d\n%s
+0x1e5738c	%3d年%2d月  %s	Year %3d, Month %2d  %s
+0x1e5739c	新武将登録	Register Officer
+0x1e573a8	全最大	All Max
+0x1e573b0	全最小	All Min
+0x1e573c0	クリア	Clear
+0x1e574a8	目次へ	Contents
+0x1e574b0	顔切替	Switch Face
+0x1e574b8	母親	Mother
+0x1e574c0	父親	Father
+0x1e574c8	秘策実績	Gambit Record
+0x1e574d4	武将名鑑	Officer Encyclopedia
+0x1e574e0	勢力色選択	Choose Force Color
+0x1e574ec	本拠	Capital
+0x1e574f4	勢力色	Force Color
+0x1e574fc	作成した新勢力	Created Forces
+0x1e5750c	配置済	Placed
+0x1e57514	開始後に登場	Appears Later
+0x1e57524	開始時から登場	Appears at Start
+0x1e57534	登場する新武将	Created Officers to Appear
+0x1e57544	最初から\nやり直す	Start\nOver
+0x1e57558	新武将の\n配置を取消す	Remove Created\nOfficer
+0x1e57570	新武将を\n配置する	Place Created\nOfficer
+0x1e57584	新勢力を\n作成する	Create\nNew Force
+0x1e57598	新武将を\n登場させる	Add Created\nOfficers
+0x1e575ac	新名品\n登録	Register\nNew Item
+0x1e575b8	戦法編集	Edit Tactics
+0x1e575c4	武将編集	Edit Officers
+0x1e575d0	顔編集	Edit Face
+0x1e575d8	武将\n顔編集	Edit Officer\nFace
+0x1e575e4	新武将\n登録	Register\nCreated Officer
+0x1e575f0	新名品\nデータ読込	Load New\nItem Data
+0x1e57604	新名品\nデータ出力	Export New\nItem Data
+0x1e57618	新名品\n削除	Delete\nNew Item
+0x1e57624	新名品\n変更	Change\nNew Item
+0x1e57630	新名品\n作成	Create\nNew Item
+0x1e5763c	作成済新名品	Created New Items
+0x1e5764c	ＣＧ変更	Change Art
+0x1e57658	名称	Name
+0x1e57668	姓名	Name
+0x1e57670	三國志11\n新武将読込	Load RTK XI\nCreated Officers
+0x1e57684	新武将\nデータ読込	Load Created\nOfficer Data
+0x1e57698	新武将\nデータ出力	Export Created\nOfficer Data
+0x1e576ac	生年\n一括編集	Edit All\nBirth Years
+0x1e576bc	新武将\n削除	Delete\nCreated Officer
+0x1e576c8	新武将\n変更	Change\nCreated Officer
+0x1e576d4	新武将\n作成	Create\nOfficer
+0x1e576e0	作成済新武将	Created Officers
+0x1e576f0	個人	Individual
+0x1e576f8	全戦法初期化	Reset All Tactics
+0x1e57708	該当戦法初期化	Reset This Tactic
+0x1e57718	全武将初期化	Reset All Officers
+0x1e57728	該当武将初期化	Reset This Officer
+0x1e57738	%d年  %s  ----	Year %d  %s  ----
+0x1e57748	%d年  %s  %d歳	Year %d  %s  Age %d
+0x1e57758	生没年	Lifetime
+0x1e57760	再生	Play
+0x1e5776c	自動設定	Auto Set
+0x1e57780	生没	Lifetime
+0x1e57788	取消	Cancel
+0x1e57790	変更2	Change 2
+0x1e57798	変更1	Change 1
+0x1e577a0	顔変更	Change Face
+0x1e577a8	特技２	Skill 2
+0x1e577b0	特技１	Skill 1
+0x1e577b8	能力	Abilities
+0x1e577c0	人物	Person
+0x1e577c8	読み	Reading
+0x1e577dc	コスト12	Cost 12
+0x1e577e8	コスト11	Cost 11
+0x1e577f4	コスト10	Cost 10
+0x1e57800	コスト9	Cost 9
+0x1e57808	コスト8	Cost 8
+0x1e57810	コスト7	Cost 7
+0x1e57818	コスト6	Cost 6
+0x1e57820	コスト5	Cost 5
+0x1e57828	コスト4	Cost 4
+0x1e57830	コスト3	Cost 3
+0x1e57838	コスト2	Cost 2
+0x1e57840	コスト1	Cost 1
+0x1e57848	コスト	Cost
+0x1e57860	レアリティ	Rarity
+0x1e57878	90%以上	90% or more
+0x1e57880	80%以上	80% or more
+0x1e57888	70%以上	70% or more
+0x1e57890	60%以上	60% or more
+0x1e57898	50%以上	50% or more
+0x1e578a0	40%以上	40% or more
+0x1e578a8	30%以上	30% or more
+0x1e578b0	20%以上	20% or more
+0x1e578b8	10%以上	10% or more
+0x1e578c0	10%未満	Under 10%
+0x1e578d0	手動	Manual
+0x1e578d8	自動	Auto
+0x1e578e0	守備側　%s %s	Defenders　%s %s
+0x1e578f0	攻撃側　%s %s	Attackers　%s %s
+0x1e57900	%sの戦い	Battle of %s
+0x1e5790c	達成度	Progress
+0x1e57914	発動済種類	Types Used
+0x1e57920	最高発動回数	Max Uses
+0x1e57930	現在発動回数	Current Uses
+0x1e57940	連合加盟	Join Coalition
+0x1e5794c	連合標的	Coalition Target
+0x1e57958	輸送可能兵力	Troops Transportable
+0x1e57968	関連特技	Related Skills
+0x1e57974	関連能力	Related Abilities
+0x1e57980	仕官先	Serves
+0x1e57988	必要能力	Required Abilities
+0x1e57994	義兄弟	Sworn Brothers
+0x1e5799c	配偶者	Spouse
+0x1e579a4	建設中	Building
+0x1e579ac	分断	Cut Off
+0x1e579b4	前線	Front Line
+0x1e579bc	州都	Capital
+0x1e579c4	漢帝	Han Emperor
+0x1e579ec	%d(-%d/月)	%d(-%d/mo.)
+0x1e579f8	%d(+%d/月)	%d(+%d/mo.)
+0x1e57a04	施設	Facility
+0x1e57a0c	予想金	Expected Gold
+0x1e57a14	予想兵糧	Expected Food
+0x1e57a20	所有	Owned
+0x1e57a28	関係	Relations
+0x1e57a30	期間%2d	Term %2d
+0x1e57a38	期間	Term
+0x1e57a40	研究中技法	Technique in Research
+0x1e57a4c	一覧	List
+0x1e57a54	建築状況	Building Status
+0x1e57a60	技術	Technology
+0x1e57a68	列伝	Biography
+0x1e57a70	基本	Basic
+0x1e57a78	守備側一覧	Defender List
+0x1e57a84	攻撃側一覧	Attacker List
+0x1e57a90	自動配置	Auto Deploy
+0x1e57a9c	敵軍	Enemy
+0x1e57aa4	自軍	Allies
+0x1e57aac	援軍  %s勢	Reinforcements  %s
+0x1e57ab8	主軍  %s勢	Main Army  %s
+0x1e57ac4	援軍	Reinforcements
+0x1e57acc	守備側	Defenders
+0x1e57ad4	攻撃側	Attackers
+0x1e57adc	出陣	Sortie
+0x1e57ae4	移動	Move
+0x1e57aec	輸送	Transport
+0x1e57af4	名声上昇	Fame Gain
+0x1e57b00	登用	Employ
+0x1e57b08	研究	Research
+0x1e57b10	秘策開発	Develop Gambit
+0x1e57b1c	引抜阻止	Prevent Poaching
+0x1e57b28	兵器製造	Build Siege
+0x1e57b34	募兵	Recruit
+0x1e57b3c	兵糧調達	Procure Food
+0x1e57b48	金調達	Procure Gold
+0x1e57b50	不満	Discontent
+0x1e57b58	感謝	Gratitude
+0x1e57b60	保有	Held
+0x1e57b68	没収	Confiscate
+0x1e57b70	授与	Grant
+0x1e57b78	※許可する項目にチェックを入れてください	* Check the items to allow
+0x1e57bac	平均政治	Average POL
+0x1e57bb8	平均武力	Average WAR
+0x1e57bc4	平均統率	Average LDR
+0x1e57bd0	研究期間	Research Time
+0x1e57bdc	研究武将	Researching Officers
+0x1e57be8	次短縮まで%2u	Next reduction in %2u
+0x1e57bf8	%3u(短縮%1u)	%3u(-%1u)
+0x1e57c08	技法所	Academy
+0x1e57c10	技法所効果	Academy Effect
+0x1e57c1c	研究武将条件	Researcher Requirements
+0x1e57c2c	研究費用	Research Cost
+0x1e57c38	研究技法	Research Technique
+0x1e57c44	他%2d%s	+%2d %s
+0x1e57c4c	捕縛	Captured
+0x1e57c54	退却	Retreat
+0x1e57c64	※%d以上期間短縮	* Time reduced at %d or more
+0x1e57c78	（見込90%%以上）	 (Chance 90%% or more)
+0x1e57c8c	（見込80%%以上）	 (Chance 80%% or more)
+0x1e57ca0	（見込70%%以上）	 (Chance 70%% or more)
+0x1e57cb4	（見込60%%以上）	 (Chance 60%% or more)
+0x1e57cc8	（見込50%%以上）	 (Chance 50%% or more)
+0x1e57cdc	（見込40%%以上）	 (Chance 40%% or more)
+0x1e57cf0	（見込30%%以上）	 (Chance 30%% or more)
+0x1e57d04	（見込20%%以上）	 (Chance 20%% or more)
+0x1e57d18	（見込10%%以上）	 (Chance 10%% or more)
+0x1e57d2c	（見込10%%未満）	 (Chance under 10%%)
+0x1e57d40	（見込 0%%）	 (Chance 0%%)
+0x1e57d50	（見込－%%）	 (Chance -%%)
+0x1e57d60	見込無	No Chance
+0x1e57d68	内容選択	Choose Terms
+0x1e57d74	条件	Terms
+0x1e57d7c	交渉内容	Proposal
+0x1e57d94	金収支	Gold Balance
+0x1e57d9c	修得特技	Skills Learned
+0x1e57da8	価値	Value
+0x1e57db8	相性	Compatibility
+0x1e57dc0	心証	Favor
+0x1e57dc8	成功見込	Chance
+0x1e57dd4	捕虜武将	Captive Officer
+0x1e57de0	提示量	Offered
+0x1e57de8	要求量	Demanded
+0x1e57df0	効果	Effect
+0x1e57df8	特技	Skill
+0x1e57e00	勧告	Ultimatum
+0x1e57e08	停戦	Truce
+0x1e57e10	要請	Request
+0x1e57e18	同盟	Alliance
+0x1e57e20	必要心証 %3d	Favor Needed %3d
+0x1e57e30	停戦延長	Extend Truce
+0x1e57e3c	同盟延長	Extend Alliance
+0x1e57e48	貢物	Tribute
+0x1e57e50	要求条件	Demands
+0x1e57e5c	条件選択	Choose Conditions
+0x1e57e68	配属	Assign
+0x1e57e70	建設	Build
+0x1e57e78	増築	Expand
+0x1e57e80	医療都市	Medical City
+0x1e57e8c	通常都市	Normal City
+0x1e57e98	学術都市	Academic City
+0x1e57ea4	商業都市	Commercial City
+0x1e57eb0	農業都市	Agricultural City
+0x1e57ebc	大都市	Major City
+0x1e57ec4	三連射	Triple Shot
+0x1e57ecc	突進	Rush
+0x1e57ed4	乱突	Frenzied Thrust
+0x1e57edc	毒射	Poison Arrow
+0x1e57ee4	暴撃	Savage Strike
+0x1e57eec	猛射	Barrage
+0x1e57ef4	突撃・突進	Charge/Rush
+0x1e57f00	突撃	Charge
+0x1e57f08	奮迅	Rampage
+0x1e57f10	秘策Ｐ	Gambit Points
+0x1e57f1c	%sへの援軍	Reinforce %s
+0x1e57f28	貢物なし	No Tribute
+0x1e57f34	要求物なし	No Demands
+0x1e57f40	%dヶ月	%d mo.
+0x1e57f48	%d年間	%d yrs
+0x1e57f50	選択秘策	Chosen Gambit
+0x1e57f5c	%sの外交関係	Diplomacy of %s
+0x1e57f6c	絞込	Filter
+0x1e57f74	総コスト	Total Cost
+0x1e57f80	\e[41x%2d\e[0x (秘策Ｐ回復\e[41x%4d\e[0x)	\e[41x%2d\e[0x (GP Recovery \e[41x%4d\e[0x)
+0x1e57fa8	%2d (秘策Ｐ回復%4d)	%2d (GP Recovery %4d)
+0x1e57fbc	なし（短縮増加まで%sLv）	None (next bonus at Lv %s)
+0x1e57fd8	%dターン短縮（短縮増加まで%sLv）	%d turns shorter (next bonus at Lv %s)
+0x1e57ffc	\e[41x%2d\e[0x(研究短縮\e[41x%d\e[0x)  短縮増加まで -	\e[41x%2d\e[0x(Research -\e[41x%d\e[0x)  Next bonus -
+0x1e58030	%2d(研究短縮%d)  短縮増加まで%2d	%2d(Research -%d)  Next bonus at %2d
+0x1e58054	計略府Lv合計	Total Plot Office Lv
+0x1e58064	技法所Lv合計	Total Academy Lv
+0x1e58074	選択施設数	Facilities Chosen
+0x1e58080	弾返	Deflect
+0x1e58088	戦闘解説を表示する	Show battle commentary
+0x1e5809c	連携なし	No Combo
+0x1e580a8	強敵	Strong Foe
+0x1e580b0	連携	Combo
+0x1e580b8	洪水	Flood
+0x1e580c0	いなご	Locusts
+0x1e580c8	疫病	Plague
+0x1e580d0	豊作	Good Harvest
+0x1e580d8	出陣元選択	Choose Origin
+0x1e580e4	戦場確認	View Battlefield
+0x1e580f0	災害	Disaster
+0x1e580f8	参軍効果	Adviser Effect
+0x1e58104	兵力合計	Total Troops
+0x1e58140	城門突破	Gate Breach
+0x1e5814c	%s軍 秘策発動	%s Army Uses Gambit
+0x1e5815c	実行期間	Duration
+0x1e58168	%d/月 +%2d	%d/mo. +%2d
+0x1e58174	配属後	After
+0x1e5817c	配属前	Before
+0x1e58184	名声上昇量	Fame Gain
+0x1e58198	関連	Related
+0x1e581a0	並替	Sort
+0x1e581a8	自動配属	Auto Assign
+0x1e581b8	※【収集】名品を発見できる  【人脈】隣接都市の在野・捕虜を勧誘できる	* [Collect] can find items  [Contacts] can recruit free officers and captives in adjacent cities
+0x1e58200	現配属	Current
+0x1e58208	 探索を優先し、登用も行う	 Search first, also employ
+0x1e58224	 指定武将の登用を優先し、探索も行う	 Employ chosen officer first, also search
+0x1e58248	 %s%sの登用を優先し、探索も行う	 Employ %s%s first, also search
+0x1e58268	 登用を優先し、探索も行う	 Employ first, also search
+0x1e58284	探索	Search
+0x1e5828c	武将登用	Employ Officers
+0x1e58298	任意登用	Employ Specific
+0x1e582a4	方針	Policy
+0x1e582ac	実行勢力	Acting Force
+0x1e582b8	合計	Total
+0x1e582c0	%s軍団の先月の成果	%s District's Results Last Month
+0x1e582d4	平均知力	Average INT
+0x1e582e0	開発期間	Development Time
+0x1e582ec	軍団	District
+0x1e582f4	成果	Results
+0x1e582fc	戦略	Strategy
+0x1e58304	戦闘	Battle
+0x1e5830c	兵科系統	Unit Line
+0x1e58318	系統	Line
+0x1e58320	官爵	Title
+0x1e58328	外交	Diplomacy
+0x1e58330	自勢力	Own Force
+0x1e58338	全勢力	All Forces
+0x1e58340	委任軍団	Delegated District
+0x1e5834c	巡察	Patrol
+0x1e58354	建替	Rebuild
+0x1e5835c	製造方針	Production Policy
+0x1e58368	新軍団	New District
+0x1e58370	君主都市	Ruler's City
+0x1e5837c	君主軍団	Ruler's District
+0x1e58388	軍団物資	District Supplies
+0x1e58394	内政方針	Domestic Policy
+0x1e583a0	都市	City
+0x1e583a8	製造期間	Production Time
+0x1e583b4	消費	Upkeep
+0x1e583bc	配属武将	Assigned Officers
+0x1e583c8	金残り	Gold Left
+0x1e583d0	費用	Cost
+0x1e583d8	製造量	Production
+0x1e583e0	製造中兵装	Arms in Production
+0x1e583ec	製造兵装	Produce Arms
+0x1e583f8	配下	Subordinate
+0x1e58408	追放	Dismiss
+0x1e58410	解放	Release
+0x1e58418	名声	Fame
+0x1e58420	追放後名声	If Dismissed
+0x1e5842c	解放後名声	If Released
+0x1e58438	処断後名声	If Executed
+0x1e58444	処罰対象	To Punish
+0x1e58450	入城	Enter City
+0x1e58458	帰還	Return
+0x1e58460	一括入力	Enter All
+0x1e5846c	輸送物資	Supplies
+0x1e58478	目標都市	Target City
+0x1e58484	対象武将	Target Officer
+0x1e58490	新官爵	New Title
+0x1e58498	現官爵	Current Title
+0x1e584a0	全解任	Dismiss All
+0x1e584a8	解任	Remove
+0x1e584b0	個別任命	Appoint
+0x1e584bc	自動新任	Auto Appoint
+0x1e584c8	自動昇格	Auto Promote
+0x1e584d4	降格	Demote
+0x1e584dc	昇格	Promote
+0x1e584e4	内容	Details
+0x1e584ec	残り期間	Time Left
+0x1e584f8	発動中秘策	Active Gambits
+0x1e58504	残り	Left
+0x1e5850c	献策	Proposals
+0x1e58514	連弩	Repeating Crossbow
+0x1e5851c	戦車	Chariot
+0x1e58524	虎鎧	Tiger Armor
+0x1e5852c	大盾	Great Shield
+0x1e58534	重装	Heavy Armor
+0x1e5853c	投石	Catapult
+0x1e58544	衝車	Ram
+0x1e5854c	輸送先	Destination
+0x1e58554	輸送元	Origin
+0x1e5855c	輸送量	Amount
+0x1e58564	兵糧残り	Food Left
+0x1e58570	連合軍	Coalition Army
+0x1e58578	兵力一括	All Troops
+0x1e58584	兵力最大	Max Troops
+0x1e58590	武将一括	All Officers
+0x1e5859c	自動編制	Auto Organize
+0x1e585a8	兵力残り	Troops Left
+0x1e585b4	移動先	Destination
+0x1e585bc	総兵力	Total Troops
+0x1e585c4	部隊	Unit
+0x1e585cc	主軍	Main Army
+0x1e585d4	実行武将	Acting Officer
+0x1e585e0	消費兵糧	Food Cost
+0x1e585ec	軍備	Military
+0x1e585fc	統率 +	LDR +
+0x1e58614	詳細	Details
+0x1e5861c	目標	Target
+0x1e5862c	円状	Circle
+0x1e58634	自部隊	Own Unit
+0x1e5863c	全部	All
+0x1e58644	味方	Allies
+0x1e58650	年齢	Age
+0x1e58658	指揮	Command
+0x1e58660	破壊力	Demolition
+0x1e58668	防御力	Defense
+0x1e58670	攻撃力	Attack
+0x1e58678	体力	Stamina
+0x1e58680	戦法	Tactic
+0x1e58688	魅力	CHR
+0x1e58690	忠誠	Loyalty
+0x1e58698	政治	POL
+0x1e586a0	知力	INT
+0x1e586a8	武力	WAR
+0x1e586b0	統率	LDR
+0x1e586b8	未定	Undecided
+0x1e586c0	耐久度	Durability
+0x1e586c8	最大耐久度	Max Durability
+0x1e586d4	人口	Population
+0x1e586dc	兵糧	Food
+0x1e586e8	固有	Unique
+0x1e586f0	弓兵	Archers
+0x1e586f8	騎兵	Cavalry
+0x1e58700	槍兵	Spearmen
+0x1e58708	増築中	Expanding
+0x1e58710	完成	Complete
+0x1e58718	建築中	Building
+0x1e58720	開発中	Developing
+0x1e58728	獲得中	Acquiring
+0x1e58730	獲得	Acquire
+0x1e58738	未獲得	Not Acquired
+0x1e58740	抜擢武将	Promoted Officer
+0x1e5874c	情報	Info
+0x1e58754	修得済	Learned
+0x1e5875c	失敗	Failure
+0x1e58764	成功	Success
+0x1e5876c	謀略	Intrigue
+0x1e58774	政略	Statecraft
+0x1e5877c	武勇	Valor
+0x1e58784	軍略	Generalship
+0x1e5878c	兵科変更	Change Type
+0x1e58798	戦法変更	Change Tactic
+0x1e587bc	大上昇	Large Gain
+0x1e587c4	中上昇	Medium Gain
+0x1e587cc	小上昇	Small Gain
+0x1e587d4	修得	Learn
+0x1e587e4	紀元前	BC
+0x1e587fc	輸送禁止	No Transport
+0x1e58808	指定輸送	Assigned Transport
+0x1e58814	任意輸送	Free Transport
+0x1e58820	都市制圧	Conquer Cities
+0x1e5882c	勢力打倒	Defeat Forces
+0x1e58838	中華統一	Unify China
+0x1e58844	病気	Ill
+0x1e5884c	負傷	Injured
+0x1e58854	健康	Healthy
+0x1e5885c	緊急防備	Emergency Defense
+0x1e58868	外交攻勢	Diplomatic Offensive
+0x1e58874	都市攻撃	Attack Cities
+0x1e58880	人材確保	Secure Talent
+0x1e5888c	内政充実	Improve Domestic
+0x1e58898	軍備充実	Build Military
+0x1e588a4	討伐のみ	Subjugation Only
+0x1e588b0	攻略禁止	No Attacks
+0x1e588bc	指定攻略	Assigned Targets
+0x1e588c8	任意攻略	Free Targets
+0x1e588d4	なし(完全委任)	None (full delegation)
+0x1e588e4	完全待機	Stand By
+0x1e588f0	内政指示	Domestic Orders
+0x1e588fc	都市攻略	Capture Cities
+0x1e58908	悪い	Poor
+0x1e58910	良い	Good
+0x1e58918	優良	Excellent
+0x1e58920	最良	Best
+0x1e58928	予備	Reserve
+0x1e58930	鬼謀	Schemer
+0x1e58938	冷静	Calm
+0x1e58940	兵器	Siegecraft
+0x1e58948	攻城	Siege
+0x1e58950	遠射	Long Shot
+0x1e58958	水練	Naval
+0x1e58960	神速	Swiftness
+0x1e58968	一騎	Duelist
+0x1e58970	豪傑	Champion
+0x1e58978	弁舌	Eloquence
+0x1e58980	補修	Repair
+0x1e58988	監視	Vigilance
+0x1e58990	人脈	Contacts
+0x1e58998	収集	Collect
+0x1e589a0	練兵	Drill
+0x1e589a8	兵心	Morale
+0x1e589b0	名士	Renown
+0x1e589b8	耕作	Farming
+0x1e589c0	商才	Commerce
+0x1e589c8	ほぼ裏切らない	Rarely betrays
+0x1e589d8	義理堅い	Loyal
+0x1e589e4	不義理	Disloyal
+0x1e589ec	すぐ裏切る	Betrays easily
+0x1e589f8	確実	Certain
+0x1e58a00	高い	High
+0x1e58a08	やや高い	Fairly High
+0x1e58a1c	やや低い	Fairly Low
+0x1e58a28	低い	Low
+0x1e58a30	不自然死	Unnatural Death
+0x1e58a3c	自然死	Natural Death
+0x1e58a54	空地	Empty Lot
+0x1e58a5c	技法	Technique
+0x1e58a64	名品	Item
+0x1e58a6c	太守	Prefect
+0x1e58a74	都督	Viceroy
+0x1e58a7c	軍師	Strategist
+0x1e58a84	君主	Ruler
+0x1e58a8c	死亡	Dead
+0x1e58a94	捕虜	Captive
+0x1e58a9c	一般	Regular
+0x1e58aa4	在野	Free
+0x1e58aac	未発見	Undiscovered
+0x1e58ab4	未登場	Not Yet Active
+0x1e58ac4	全て	All
+0x1e58b08	軍団金	District Gold
+0x1e58b30	----年 --月 --日 20時	----/--/-- 20:00
+0x1e58b48	%4d年 %2d月 %2d日 20時	%4d/%2d/%2d 20:00
+0x1e58b60	有効期限	Expires
+0x1e58b6c	兵糧%d	Food %d
+0x1e58b74	金%d	Gold %d
+0x1e58b94	%sへ輸送	Transport to %s
+0x1e58ba0	%sを攻略	Capture %s
+0x1e58bac	%-8s  他%2d	%-8s  +%2d more
+0x1e58bb8	%4s  他%4d	%4s  +%4d more
+0x1e58bc4	%dターン後	In %d turns
+0x1e58bd4	%d名	%d people
+0x1e58be4	%s殿	Lord %s
+0x1e58bec	%s軍団	%s District
+0x1e58bf4	%s軍	%s Army
+0x1e58bfc	%s勢	%s Force
+0x1e58c04	%s隊	%s Unit
+0x1e58c0c	請負中	Contracted
+0x1e58c14	依頼中	Requested
+0x1e58c1c	相互	Mutual
+0x1e58c24	%dカ月	%d mo.
+0x1e58c2c	攻撃	Attack
+0x1e58c34	選択	Select
+0x1e58c4c	確認	Confirm
+0x1e58c54	閉じる	Close
+0x1e58c5c	種類	Type
+0x1e58c6c	不明	Unknown
+0x1e58c74	進む	Proceed
+0x1e58c84	中止	Cancel
+0x1e58cb0	『三國志12』の新武将データを読み込みました	"Loaded created officer data from ""RTK XII"""
+0x1e58cdc	無効なシナリオデータのため\n読み込めません	Invalid scenario data;\ncannot load
+0x1e58d08	ご利用のPCでは三國志12を実行できません	RTK XII cannot run on this PC
+0x1e58d30	現在の画面設定では『%s』を表示できません。\n画面設定を変更してください。	%s cannot be shown with the current display settings.\nPlease change the display settings.
+0x1e58d78	High Color以上のディスプレイドライバを使用してください。	Please use a display driver with High Color or better.
+0x1e58db8	ゲーム開始時のカラーモードに設定されるまで\n元のサイズに戻せません。	Cannot return to the original size until the color mode\nis set back to the one at game start.
+0x1e58e00	現在の画面の解像度では、選択した画面モードは選べません。別の画面モードを選択してください。	The selected screen mode is not available at the current resolution. Please choose another screen mode.
+0x1e58e5c	%sを起動するには、フルスクリーンになりますが\nよろしいですか？	Starting %s switches to full screen.\nIs that OK?
+0x1e58ea0	現在の画面の解像度では『%s』を起動できません。\n起動環境設定で、現在の画面解像度以下になるよう\n画面モードを変更してください。	%s cannot start at the current screen resolution.\nIn the launcher settings, choose a screen mode\nno larger than the current resolution.
+0x1e58f20	%s を終了しますか？	Quit %s?
+0x1e58f34	三國志12 実行エラー	RTK XII Error
+0x1e593b0	プレエンディング	Pre-Ending
+0x1e593c4	官爵叙任	Title Appointments
+0x1e59444	技札	Tech Cards
+0x1e59450	わ行	Wa
+0x1e5945c	連弩研究	Crossbow Research
+0x1e59468	連弩（兵装）	Crossbow (Arms)
+0x1e59478	連弩（兵科）	Crossbow (Type)
+0x1e59488	連撃	Combo Attack
+0x1e59490	連環の策	Chain Plan
+0x1e594a4	量産技術	Mass Production
+0x1e594b0	離間の策	Sow Discord
+0x1e594c4	ら行	Ra
+0x1e594cc	呼寄	Summon
+0x1e594d4	要請（情報）	Request (Info)
+0x1e594e4	要請（交渉）	Request (Negotiation)
+0x1e594f4	用衆の策	Rally Plan
+0x1e59504	弓防御強化	Bow Defense Up
+0x1e59510	弓兵防御	Archer Defense
+0x1e5951c	弓兵特殊攻撃威力上昇	Archer Special Attack Up
+0x1e59534	弓兵射程	Archer Range
+0x1e59540	弓兵攻撃	Archer Attack
+0x1e5954c	弓兵撃封印	Archer Strike Seal
+0x1e59558	弓兵系統	Bow Line
+0x1e59564	弓攻撃強化	Bow Attack Up
+0x1e59570	勇猛果敢	Daring
+0x1e59580	槍防御強化	Spear Defense Up
+0x1e5958c	槍兵防御	Spearman Defense
+0x1e59598	槍兵破壊	Spearman Demolition
+0x1e595a4	槍兵特殊攻撃威力上昇	Spearman Special Attack Up
+0x1e595bc	槍兵攻撃	Spearman Attack
+0x1e595c8	槍兵撃封印	Spearman Strike Seal
+0x1e595d4	槍兵系統	Spear Line
+0x1e595e0	槍攻撃強化	Spear Attack Up
+0x1e595f0	や行	Ya
+0x1e595fc	猛襲突撃	Fierce Charge
+0x1e59608	猛攻	Onslaught
+0x1e59614	名品（情報）	Items (Info)
+0x1e59624	名品（交渉）	Items (Negotiation)
+0x1e59634	名工の策	Master Craftsman Plan
+0x1e59644	無策の策	Null Plan
+0x1e59654	民間支援	Civil Support
+0x1e59660	身分	Status
+0x1e59668	貢物（交渉）	Tribute (Negotiation)
+0x1e5967c	マウスホイール	Mouse Wheel
+0x1e5968c	埋伏の毒	Poisoned Ambush
+0x1e5969c	ま行	Ma
+0x1e596a4	本陣強化	HQ Reinforcement
+0x1e596b0	捕虜（身分）	Captive (Status)
+0x1e596c0	捕虜（交渉）	Captive (Negotiation)
+0x1e596d0	捕縛の策	Capture Plan
+0x1e596dc	俸禄	Salary
+0x1e596e4	褒美	Reward
+0x1e596ec	防災技術	Disaster Prevention
+0x1e596f8	防御値	Defense Value
+0x1e59700	防御弱化	Defense Weakened
+0x1e5970c	防御強化	Defense Up
+0x1e59718	忘技の策	Forget Tactic Plan
+0x1e59724	保安強化	Security Up
+0x1e59734	編制（コマンド）	Organize (Command)
+0x1e59748	兵力（交渉）	Troops (Negotiation)
+0x1e59758	兵法陣看破	See Through Camps
+0x1e59764	平地	Plains
+0x1e5976c	兵舎	Barracks
+0x1e59774	兵撃封印	Strike Seal
+0x1e59780	兵器系統	Siege Line
+0x1e5978c	兵器技能	Siegecraft Skill
+0x1e59798	兵科相性	Type Matchup
+0x1e597a8	文武低下	Skills Down
+0x1e597b4	憤怒状態	Enraged
+0x1e597c0	粉砕打撃	Crushing Blow
+0x1e597cc	武力低下	WAR Down
+0x1e597d8	＋／－キー	+/- Keys
+0x1e597e4	部隊配置	Unit Deployment
+0x1e597f0	部隊選択	Unit Selection
+0x1e597fc	部隊情報	Unit Info
+0x1e59808	部隊状態	Unit Status
+0x1e59814	部隊ジャンプ	Jump to Unit
+0x1e59824	部隊行動	Unit Actions
+0x1e59830	部隊切替ボタン	Unit Switch Button
+0x1e59840	部隊解除	Disband Unit
+0x1e5984c	伏兵の策	Ambush Plan
+0x1e59858	伏兵神速	Swift Ambush
+0x1e59864	伏兵（戦法）	Ambush (Tactic)
+0x1e59874	伏兵状態	Hidden
+0x1e59880	封都の策	City Lock Plan
+0x1e5988c	封印の策	Seal Plan
+0x1e5989c	兵糧（情報）	Food (Info)
+0x1e598ac	兵糧（交渉）	Food (Negotiation)
+0x1e598bc	必殺	Deathblow
+0x1e598c4	被挑発状態	Provoked
+0x1e598d0	美女連環	Beauty Trap
+0x1e598dc	秘策ボタン	Gambit Button
+0x1e598e8	秘策（全般）	Gambits (General)
+0x1e598f8	秘策（コマンド）	Gambits (Command)
+0x1e59910	万人敵	Army of One
+0x1e59918	蛮声恫喝	Barbarian Roar
+0x1e59924	範囲攻撃	Area Attack
+0x1e59930	発動	Activate
+0x1e59938	八陣の法	Eight Trigrams Art
+0x1e59944	破壊力弱化	Demolition Weakened
+0x1e59954	は行	Ha
+0x1e5995c	農園開発	Farm Development
+0x1e59968	農園	Farm
+0x1e59974	南蛮	Nanman
+0x1e59980	な行	Na
+0x1e59988	屯田制	Military Farms
+0x1e59990	突破	Breakthrough
+0x1e59998	都市特徴	City Traits
+0x1e599a4	都市画面	City Screen
+0x1e599b0	毒泉の策	Poison Spring Plan
+0x1e599bc	毒状態	Poisoned
+0x1e599c4	特殊札	Special Cards
+0x1e599cc	特殊攻撃	Special Attack
+0x1e599d8	毒霧被害	Poison Mist Damage
+0x1e599e4	道路開発	Road Development
+0x1e599f0	動揺状態	Shaken
+0x1e599fc	同盟延長（交渉）	Extend Alliance (Negotiation)
+0x1e59a10	同盟（情報）	Alliance (Info)
+0x1e59a20	同盟（交渉）	Alliance (Negotiation)
+0x1e59a30	討伐	Subjugation
+0x1e59a38	藤甲	Rattan Armor
+0x1e59a40	投石（兵装）	Catapult (Arms)
+0x1e59a50	投石（兵科）	Catapult (Type)
+0x1e59a60	動員術	Mobilization
+0x1e59a6c	天地人	Heaven-Earth-Man
+0x1e59a78	手札	Hand
+0x1e59a80	鉄壁突撃	Iron Wall Charge
+0x1e59a8c	鉄壁	Iron Wall
+0x1e59a94	鉄車	Iron Chariot
+0x1e59a9c	敵中突破	Break Through Enemy
+0x1e59aa8	停戦延長（交渉）	Extend Truce (Negotiation)
+0x1e59abc	停戦（情報）	Truce (Info)
+0x1e59acc	停戦（交渉）	Truce (Negotiation)
+0x1e59aec	鎮静	Calm
+0x1e59af4	陳情	Petitions
+0x1e59afc	知力低下	INT Down
+0x1e59b08	治療施設	Medical Facility
+0x1e59b14	挑発（戦法）	Provoke (Tactic)
+0x1e59b24	治癒の策	Healing Plan
+0x1e59b30	中立陣	Neutral Camp
+0x1e59b38	地形	Terrain
+0x1e59b40	築城妨害	Hinder Building
+0x1e59b4c	築城大妨害	Hinder Building+
+0x1e59b58	築城術・極	Master Fortification
+0x1e59b64	築城術	Fortification
+0x1e59b6c	治安	Order
+0x1e59b7c	単騎駆	Lone Rider
+0x1e59b84	ダブルクリック	Double-Click
+0x1e59b94	Tabキー	Tab Key
+0x1e59b9c	旅人	Traveler
+0x1e59ba4	旅先選択	Choose Destination
+0x1e59bb0	大打撃	Heavy Blow
+0x1e59bb8	待遇	Treatment
+0x1e59bc4	た行	Ta
+0x1e59bcc	速攻	Blitz
+0x1e59bd4	底力	Inner Strength
+0x1e59bdc	速戦固守	Strike & Hold
+0x1e59be8	総退却ボタン	Full Retreat Button
+0x1e59bf8	槍軍兵撃	Spear Army Strike
+0x1e59c04	槍軍堅守	Spear Army Hold
+0x1e59c14	占糧の策	Seize Food Plan
+0x1e59c20	千里行	Thousand-Li Ride
+0x1e59c28	戦法封印	Tactic Seal
+0x1e59c34	戦法の効果範囲	Tactic Area
+0x1e59c44	全防御強化	All Defense Up
+0x1e59c50	戦闘力	Combat Power
+0x1e59c58	戦闘情報	Battle Info
+0x1e59c64	戦闘結果	Battle Results
+0x1e59c70	戦闘画面のボタン	Battle Screen Buttons
+0x1e59c84	戦闘画面	Battle Screen
+0x1e59c90	戦象	Elephants
+0x1e59c98	戦車研究	Chariot Research
+0x1e59ca4	戦車（兵装）	Chariot (Arms)
+0x1e59cb4	戦車（兵科）	Chariot (Type)
+0x1e59cc4	潜在	Potential
+0x1e59ccc	全攻城強化	All Siege Up
+0x1e59cd8	全攻撃強化	All Attack Up
+0x1e59ce4	全軍猛攻	Army Onslaught
+0x1e59cf0	全軍防護	Army Guard
+0x1e59cfc	全軍兵撃	Army Strike
+0x1e59d08	全軍速攻	Army Blitz
+0x1e59d14	全軍索敵	Army Scouting
+0x1e59d20	全軍凶猛	Army Ferocity
+0x1e59d2c	全軍遠射	Army Long Shot
+0x1e59d38	戦意高揚	Raise Morale
+0x1e59d44	絶道の策	Cut Roads Plan
+0x1e59d50	設定確認	Confirm Settings
+0x1e59d5c	折衝の策	Mediation Plan
+0x1e59d6c	勢力選択	Choose Force
+0x1e59d78	勢力圏	Territory
+0x1e59d80	生年一括編集	Edit All Birth Years
+0x1e59d90	製造妨害	Hinder Production
+0x1e59d9c	製造所	Workshop
+0x1e59da8	Spaceキー	Space Key
+0x1e59db4	ズームボタン	Zoom Button
+0x1e59dc4	水練技能	Naval Skill
+0x1e59dd4	新名品変更	Change New Item
+0x1e59de0	新名品登録	Register New Item
+0x1e59dec	新名品データ読込	Load New Item Data
+0x1e59e00	新名品データ出力	Export New Item Data
+0x1e59e14	新名品作成	Create New Item
+0x1e59e20	新名品削除	Delete New Item
+0x1e59e2c	新武将変更	Edit Officer
+0x1e59e38	新武将データ読込	Load Created Officer Data
+0x1e59e4c	新武将データ出力	Export Created Officer Data
+0x1e59e60	新武将作成	Create Officer
+0x1e59e6c	新武将削除	Delete Officer
+0x1e59e78	新武将管理	Created Officers
+0x1e59e84	人中の呂布	Lu Bu among Men
+0x1e59e90	神速猛射	Swift Barrage
+0x1e59e9c	神速技能	Swiftness Skill
+0x1e59ea8	新設	New Build
+0x1e59eb0	新勢力管理	Created Forces
+0x1e59ebc	心証（情報）	Favor (Info)
+0x1e59ecc	心証（交渉）	Favor (Negotiation)
+0x1e59edc	人材	Personnel
+0x1e59ee4	陣効果	Camp Effect
+0x1e59eec	神火計	Divine Fire
+0x1e59efc	シリアル入力	Enter Serial
+0x1e59f0c	処罰	Punish
+0x1e59f14	勝利条件	Victory Conditions
+0x1e59f20	城門破壊	Gate Destruction
+0x1e59f2c	城門堅固	Sturdy Gate
+0x1e59f38	城壁	Wall
+0x1e59f40	傷兵回復	Wounded Recovery
+0x1e59f4c	傷兵	Wounded
+0x1e59f54	賞罰	Rewards
+0x1e59f5c	ショートカットキー	Shortcut Keys
+0x1e59f70	衝車（兵装）	Ram (Arms)
+0x1e59f80	衝車（兵科）	Ram (Type)
+0x1e59f90	上下左右キー	Arrow Keys
+0x1e59fa0	巡察局	Patrol Office
+0x1e59fa8	出陣妨害	Hinder Sorties
+0x1e59fb4	出陣大妨害	Hinder Sorties+
+0x1e59fc0	縮地の策	Shrink Earth Plan
+0x1e59fcc	収奪の策	Plunder Plan
+0x1e59fd8	重槍	Heavy Spear
+0x1e59fe0	重弓	Heavy Bow
+0x1e59fe8	重騎	Heavy Cavalry
+0x1e59ff0	射程弱化	Range Weakened
+0x1e59ffc	射程強化	Range Up
+0x1e5a008	射程	Range
+0x1e5a010	弱化状態	Weakened
+0x1e5a01c	シナリオ選択	Scenario Select
+0x1e5a02c	実績メニュー	Achievements Menu
+0x1e5a03c	施設Lv	Facility Lv
+0x1e5a044	視察先選択	Choose Inspection
+0x1e5a050	指揮兵力	Command Troops
+0x1e5a05c	士気ゲージ	Morale Gauge
+0x1e5a068	時間ボタン	Time Buttons
+0x1e5a074	視界上昇	Vision Up
+0x1e5a080	視界	Vision
+0x1e5a08c	桟道	Plank Road
+0x1e5a094	山賊	Bandits
+0x1e5a09c	三國志11新武将読込	Load RTK XI Created Officers
+0x1e5a0b0	山越（兵科）	Shanyue (Type)
+0x1e5a0c0	山越（異民族）	Shanyue (Tribe)
+0x1e5a0d0	索敵	Scouting
+0x1e5a0d8	采配ポイント	Command Points
+0x1e5a0e8	采配の策	Command Plan
+0x1e5a0f4	歳入改善	Better Revenue
+0x1e5a100	再出撃	Re-sortie
+0x1e5a10c	さ行	Sa
+0x1e5a114	Ctrl＋右クリック	Ctrl + Right-Click
+0x1e5a128	Ctrl＋左クリック	Ctrl + Left-Click
+0x1e5a13c	Ctrl＋1～6キー	Ctrl + 1–6 Keys
+0x1e5a14c	鼓舞の策	Inspire Plan
+0x1e5a158	虎豹騎育成	Tiger Cavalry Training
+0x1e5a164	国号	State Name
+0x1e5a16c	剛勇	Valiant
+0x1e5a174	攻防上昇	Attack/Defense Up
+0x1e5a180	攻防一体	Attack and Defense
+0x1e5a18c	交渉術	Negotiation Skill
+0x1e5a194	攻城強化	Siege Up
+0x1e5a1a0	攻城技能	Siege Skill
+0x1e5a1ac	交渉	Negotiation
+0x1e5a1b4	攻撃方法	Attack Method
+0x1e5a1c0	攻撃弱化	Attack Weakened
+0x1e5a1cc	攻撃強化	Attack Up
+0x1e5a1d8	後継者選択	Choose Successor
+0x1e5a1e8	見聞	Insight
+0x1e5a1f0	建築術	Construction Art
+0x1e5a1f8	建造物	Structures
+0x1e5a200	建設（全般）	Construction (General)
+0x1e5a210	現役	Serving
+0x1e5a218	穴攻の策	Tunnel Plan
+0x1e5a224	計略府	Plot Office
+0x1e5a22c	系統切替ボタン	Icons Button
+0x1e5a23c	軽槍	Light Spear
+0x1e5a244	経験	Experience
+0x1e5a24c	軽弓	Light Bow
+0x1e5a254	軽騎	Light Cavalry
+0x1e5a260	群狼猛進	Wolf Pack Rush
+0x1e5a26c	訓練選択	Choose Training
+0x1e5a278	軍勢	Army
+0x1e5a280	軍事	Military
+0x1e5a288	軍議	Council
+0x1e5a290	軍楽台	Drum Tower
+0x1e5a298	軍医育成	Train Physicians
+0x1e5a2a4	グループ化	Grouping
+0x1e5a2b0	空城の策	Empty Fort Plan
+0x1e5a2c0	禁出の策	No Sortie Plan
+0x1e5a2cc	禁帰の策	No Return Plan
+0x1e5a2d8	金（情報）	Gold (Info)
+0x1e5a2e4	金（交渉）	Gold (Negotiation)
+0x1e5a2f0	虚誘掩殺	Feint and Strike
+0x1e5a2fc	凶猛	Ferocity
+0x1e5a304	匈奴乱射	Xiongnu Volley
+0x1e5a310	匈奴（兵科）	Xiongnu (Type)
+0x1e5a320	匈奴（異民族）	Xiongnu (Tribe)
+0x1e5a330	強襲	Assault
+0x1e5a338	強化状態	Strengthened
+0x1e5a344	義勇兵	Volunteers
+0x1e5a34c	求人所	Recruiting Office
+0x1e5a354	求財の策	Seek Wealth Plan
+0x1e5a360	求賢の策	Seek Talent Plan
+0x1e5a36c	弓軍兵撃	Bow Army Strike
+0x1e5a378	弓軍強射	Bow Army Power Shot
+0x1e5a384	基本ルール	Basic Rules
+0x1e5a390	偽報の策	False Report Plan
+0x1e5a39c	技法（全般）	Techniques (General)
+0x1e5a3ac	技法（交渉）	Techniques (Negotiation)
+0x1e5a3bc	義兵募集	Raise Volunteers
+0x1e5a3c8	騎兵防御	Cavalry Defense
+0x1e5a3d4	騎兵特殊攻撃威力上昇	Cavalry Special Attack Up
+0x1e5a3ec	騎兵攻撃	Cavalry Attack
+0x1e5a3f8	騎兵撃封印	Cavalry Strike Seal
+0x1e5a404	騎兵系統	Horse Line
+0x1e5a410	騎兵機動	Cavalry Mobility
+0x1e5a41c	魏武の強	Might of Wei
+0x1e5a428	機能ボタン	Function Buttons
+0x1e5a434	機動力弱化	Mobility Weakened
+0x1e5a440	機動力	Mobility
+0x1e5a448	機動上昇	Mobility Up
+0x1e5a454	帰陣の策	Return Plan
+0x1e5a460	騎軍兵撃	Horse Army Strike
+0x1e5a46c	騎軍神速	Horse Army Swiftness
+0x1e5a47c	官爵（情報）	Titles (Info)
+0x1e5a48c	官爵（賞罰）	Titles (Rewards)
+0x1e5a49c	漢室復興	Restore the Han
+0x1e5a4a8	勧告（交渉）	Ultimatum (Negotiation)
+0x1e5a4b8	加増	Raise Salary
+0x1e5a4c0	火計	Fire Attack
+0x1e5a4c8	壊滅	Destroyed
+0x1e5a4d0	回避	Evade
+0x1e5a4d8	潰走状態	Routed
+0x1e5a4e8	か行	Ka
+0x1e5a4f0	オプションメニュー	Options Menu
+0x1e5a504	大盾研究	Shield Research
+0x1e5a510	大盾（兵装）	Great Shield (Arms)
+0x1e5a520	大盾（兵科）	Great Shield (Type)
+0x1e5a530	老当益壮	Old but Bold
+0x1e5a540	遠望の策	Far Sight Plan
+0x1e5a54c	援兵の策	Reinforcement Plan
+0x1e5a558	Enterキー	Enter Key
+0x1e5a564	遠射兵撃	Long Shot Strike
+0x1e5a570	遠射技能	Long Shot Skill
+0x1e5a57c	F1～F6キー	F1–F6 Keys
+0x1e5a588	ASDWキー	ASDW Keys
+0x1e5a594	栄誉	Honor
+0x1e5a59c	H／Escキー	H/Esc Keys
+0x1e5a5ac	運搬術	Logistics
+0x1e5a5b4	馬防御強化	Horse Defense Up
+0x1e5a5c0	馬攻撃強化	Horse Attack Up
+0x1e5a5cc	烏合の策	Rabble Plan
+0x1e5a5d8	烏丸（兵科）	Wuhuan (Type)
+0x1e5a5e8	烏丸（異民族）	Wuhuan (Tribe)
+0x1e5a5fc	医療術	Medicine
+0x1e5a604	異民族軍勢	Tribal Army
+0x1e5a610	異民族外交	Tribal Diplomacy
+0x1e5a61c	委任ボタン	Delegate Button
+0x1e5a628	一騎討ち	Duel
+0x1e5a634	1～6キー	1–6 Keys
+0x1e5a640	市場活性	Market Boost
+0x1e5a64c	市場	Market
+0x1e5a658	浅瀬	Shallows
+0x1e5a664	あ行	A
+0x1e5a66c	報告	Report
+0x1e5a674	事象	Event
+0x1e5a67c	告知	Notice
+0x1e5a684	優先順	Priority
+0x1e5a68c	上昇能力	Raised Ability
+0x1e5a698	負傷の危険	Risk of Injury
+0x1e5a6a4	血縁番号	Kin Number
+0x1e5a6b0	特殊合成	Special Combination
+0x1e5a6c8	装備品	Equipment
+0x1e5a6d0	既読	Read
+0x1e5a6d8	送信日時	Sent
+0x1e5a6e4	メッセージ	Message
+0x1e5a6f0	保護	Protect
+0x1e5a6f8	勝敗	Result
+0x1e5a700	対戦相手	Opponent
+0x1e5a70c	獲得日時	Acquired
+0x1e5a718	入手元	Source
+0x1e5a720	個数	Quantity
+0x1e5a728	未読	Unread
+0x1e5a730	日時	Date
+0x1e5a738	パラム	Params
+0x1e5a740	敗北数	Losses
+0x1e5a748	勝利数	Wins
+0x1e5a750	対戦数	Battles
+0x1e5a758	順位	Rank
+0x1e5a760	状況	Situation
+0x1e5a768	継続	Continue
+0x1e5a770	挟撃無効	Immune to Pincer
+0x1e5a77c	ダメージ系統	Damage Type
+0x1e5a78c	効果時間係数	Duration Factor
+0x1e5a79c	基礎効果時間	Base Duration
+0x1e5a7ac	戦意	Morale
+0x1e5a7b4	範囲距離	Area Distance
+0x1e5a7c0	範囲横半径	Area Width
+0x1e5a7cc	範囲縦半径	Area Height
+0x1e5a7d8	範囲種類	Area Type
+0x1e5a7e4	範囲	Area
+0x1e5a7ec	君主限定	Ruler Only
+0x1e5a7f8	就任条件	Requirements
+0x1e5a804	必要名声	Fame Needed
+0x1e5a810	秘策(消費)	Gambits (Cost)
+0x1e5a824	山越	Shanyue
+0x1e5a82c	匈奴	Xiongnu
+0x1e5a834	烏丸	Wuhuan
+0x1e5a83c	秘策５	Gambit 5
+0x1e5a844	秘策４	Gambit 4
+0x1e5a84c	秘策数	Gambits
+0x1e5a854	所属勢力	Force
+0x1e5a860	選択済	Selected
+0x1e5a868	被捕縛	Captured
+0x1e5a870	素忠誠	Base Loyalty
+0x1e5a878	位階	Rank
+0x1e5a880	派遣済	Dispatched
+0x1e5a888	相性武将	Compatible Officers
+0x1e5a894	加増俸禄	Salary Raise
+0x1e5a8a0	新武将	Created Officer
+0x1e5a8a8	国名	State Name
+0x1e5a8b0	長兄	Eldest Brother
+0x1e5a8b8	見込	Chance
+0x1e5a8c0	男性	Male
+0x1e5a8c8	病死	Died of Illness
+0x1e5a8d0	最高能力	Best Ability
+0x1e5a8dc	４能力	4 Abilities
+0x1e5a8e4	軍団長	Viceroy
+0x1e5a8ec	格付	Grade
+0x1e5a8f4	傷病	Ill/Injured
+0x1e5a8fc	仕官拒否勢力	Refuses to Serve
+0x1e5a90c	行動済	Done
+0x1e5a914	仕官	Service
+0x1e5a91c	義理	Duty
+0x1e5a928	音声	Voice
+0x1e5a930	口調	Speech
+0x1e5a938	嫌悪武将	Disliked Officers
+0x1e5a944	親愛武将	Liked Officers
+0x1e5a950	義兄	Sworn Brother
+0x1e5a958	配偶	Spouse
+0x1e5a960	勇猛	Bold
+0x1e5a968	死因	Cause of Death
+0x1e5a970	没年	Died
+0x1e5a978	生年	Born
+0x1e5a980	登場年	Debut Year
+0x1e5a988	性別	Gender
+0x1e5a990	字読み	Style Kana
+0x1e5a998	名読み	Given Name Kana
+0x1e5a9a0	姓読み	Surname Kana
+0x1e5a9a8	血縁	Kin
+0x1e5a9b0	命令	Orders
+0x1e5a9b8	所在都市	Location
+0x1e5a9c4	所有武将	Owner
+0x1e5a9d0	所有勢力	Owning Force
+0x1e5a9dc	募兵量%4d → %4d	Recruit %4d → %4d
+0x1e5a9f0	兵糧収入%4d → %4d	Harvest %4d → %4d
+0x1e5aa04	金収入%4d → %4d	Gold Income %4d → %4d
+0x1e5aa18	治安回復量%3d → %3d、名声上昇	Order recovery %3d → %3d, Fame up
+0x1e5aa38	探索・登用成功率上昇	Higher search and employ success
+0x1e5aa50	技法研究費用軽減、技法研究期間短縮	Cheaper, faster technique research
+0x1e5aa74	引抜阻止効果上昇、秘策Ｐ上昇量増加	Better poaching defense, more Gambit Points
+0x1e5aa98	兵装製造量増加（衝車・投石を除く）	More arms produced (except rams and catapults)
+0x1e5aabc	基本募兵量%4d → %4d	Base Recruit %4d → %4d
+0x1e5aad4	兵糧基本収入%4d → %4d	Base Harvest %4d → %4d
+0x1e5aaec	金基本収入%4d → %4d	Base Gold Income %4d → %4d
+0x1e5ab04	増築効果	Expansion Effect
+0x1e5ab10	所在	Location
+0x1e5ab18	必要技法	Technique Needed
+0x1e5ab24	生産量	Output
+0x1e5ab2c	施設種類	Facility Type
+0x1e5ab38	最高回数	Max Uses
+0x1e5ab44	現在回数	Current Uses
+0x1e5ab50	開発済	Developed
+0x1e5ab58	消費Ｐ	Cost (Pts)
+0x1e5ab60	基礎Ｐ	Base Pts
+0x1e5ab68	献策特技	Proposal Skill
+0x1e5ab74	ブースト	Boost
+0x1e5ab80	機動	Mobility
+0x1e5ab88	破壊	Demolition
+0x1e5ab90	遠攻	Ranged
+0x1e5ab98	現在地点	Current Location
+0x1e5aba4	通過都市	Cities Passed
+0x1e5abb0	目標地点	Destination
+0x1e5abbc	負傷兵	Wounded
+0x1e5abc4	現地登用	Local Employ
+0x1e5abd0	軍勢武将	Army Officers
+0x1e5abdc	要求Ｐ	Pts Needed
+0x1e5abe4	登場解禁	Unlock Appearance
+0x1e5abf0	治癒	Healing
+0x1e5abf8	穴攻	Tunnel
+0x1e5ac00	偽報	False Report
+0x1e5ac08	封都	City Lock
+0x1e5ac10	忘技	Forget Tactic
+0x1e5ac18	烏合	Rabble
+0x1e5ac20	名工	Craftsman
+0x1e5ac28	毒泉	Poison Spring
+0x1e5ac30	禁帰	No Return
+0x1e5ac38	連環	Chain
+0x1e5ac40	鼓舞	Inspire
+0x1e5ac48	禁出	No Sortie
+0x1e5ac50	帰陣	Return
+0x1e5ac58	援兵	Reinforce
+0x1e5ac60	空城	Empty Fort
+0x1e5ac68	伏兵	Ambush
+0x1e5ac70	遠望	Far Sight
+0x1e5ac78	無策	Null
+0x1e5ac80	求財	Seek Wealth
+0x1e5ac88	折衝	Mediation
+0x1e5ac90	絶道	Cut Roads
+0x1e5ac98	占糧	Seize Food
+0x1e5aca0	縮地	Shrink Earth
+0x1e5aca8	用衆	Muster
+0x1e5acb0	収奪	Plunder
+0x1e5acb8	離間	Discord
+0x1e5acc0	求賢	Seek Talent
+0x1e5acc8	封印中	Sealed
+0x1e5acd0	技法研究	Technique Research
+0x1e5acdc	秘策解禁	Unlock Gambits
+0x1e5ace8	秘策使用	Use Gambit
+0x1e5acf4	勢力番号	Force No.
+0x1e5ad00	タイプ	Type
+0x1e5ad08	秘策目標	Gambit Target
+0x1e5ad14	秘策３	Gambit 3
+0x1e5ad1c	秘策２	Gambit 2
+0x1e5ad24	秘策１	Gambit 1
+0x1e5ad2c	秘策強化	Gambit Boost
+0x1e5ad38	献策済	Proposed
+0x1e5ad40	標的	Target
+0x1e5ad48	効果期間	Effect Term
+0x1e5ad54	発動中	Active
+0x1e5ad5c	悪行残日	Misdeed Days Left
+0x1e5ad68	研究残日	Research Days Left
+0x1e5ad74	外交解禁	Unlock Diplomacy
+0x1e5ad80	ユーザー	User
+0x1e5ad8c	目標勢力	Target Force
+0x1e5ad98	要請期間	Request Term
+0x1e5ada4	援軍防衛目標	Defense Target
+0x1e5adb4	援軍攻撃目標	Attack Target
+0x1e5adc4	要請目標	Request Target
+0x1e5add0	要請勢力	Requesting Force
+0x1e5addc	停戦期間	Truce Term
+0x1e5ade8	同盟期間	Alliance Term
+0x1e5adf4	信用	Trust
+0x1e5adfc	秘策3	Gambit 3
+0x1e5ae04	秘策2	Gambit 2
+0x1e5ae0c	秘策1	Gambit 1
+0x1e5ae14	連弩製造	Crossbows
+0x1e5ae20	戦車製造	Chariots
+0x1e5ae2c	虎鎧製造	Tiger Armor
+0x1e5ae38	大盾製造	Great Shields
+0x1e5ae44	重装製造	Heavy Arms
+0x1e5ae50	投石製造	Catapults
+0x1e5ae5c	衝車製造	Rams
+0x1e5ae68	施設建替	Rebuild Facility
+0x1e5ae74	逆捕虜	Reverse Captive
+0x1e5ae7c	輸送目標	Transport Target
+0x1e5ae88	輸送方針	Transport Policy
+0x1e5ae94	攻略目標	Capture Target
+0x1e5aea0	攻略方針	Capture Policy
+0x1e5aeac	兵糧収支	Food Balance
+0x1e5aeb8	兵糧支出	Food Spending
+0x1e5aec4	金支出	Gold Spending
+0x1e5aecc	方針３	Policy 3
+0x1e5aed4	方針２	Policy 2
+0x1e5aedc	方針１	Policy 1
+0x1e5aee4	収支	Balance
+0x1e5aeec	都市技術15	City Tech 15
+0x1e5aef8	都市技術14	City Tech 14
+0x1e5af04	都市技術13	City Tech 13
+0x1e5af10	都市技術12	City Tech 12
+0x1e5af1c	都市技術11	City Tech 11
+0x1e5af28	都市技術10	City Tech 10
+0x1e5af34	都市技術９	City Tech 9
+0x1e5af40	都市技術８	City Tech 8
+0x1e5af4c	都市技術７	City Tech 7
+0x1e5af58	都市技術６	City Tech 6
+0x1e5af64	都市技術５	City Tech 5
+0x1e5af70	都市技術４	City Tech 4
+0x1e5af7c	都市技術３	City Tech 3
+0x1e5af88	都市技術２	City Tech 2
+0x1e5af94	都市技術１	City Tech 1
+0x1e5afa0	都市技術数	City Techs
+0x1e5afac	命令可能武将数	Officers Able to Act
+0x1e5afbc	建設中施設	Facilities Being Built
+0x1e5afc8	建設済施設	Facilities Built
+0x1e5afd4	配属済施設	Facilities Staffed
+0x1e5afe0	実質前線	Actual Front
+0x1e5afec	アルゴ解禁	Unlock AI
+0x1e5aff8	関防御	Pass Defense
+0x1e5b000	城門防御	Gate Defense
+0x1e5b00c	最大施設	Max Facilities
+0x1e5b01c	地方	Region
+0x1e5b024	隣接都市	Adjacent City
+0x1e5b030	イナゴ	Locusts
+0x1e5b040	特徴	Traits
+0x1e5b048	地理	Geography
+0x1e5b050	技術5	Tech 5
+0x1e5b058	技術4	Tech 4
+0x1e5b060	技術3	Tech 3
+0x1e5b068	技術2	Tech 2
+0x1e5b070	技術1	Tech 1
+0x1e5b078	内政	Domestic
+0x1e5b080	番号	No.
+0x1e5b090	立場	Standing
+0x1e5b098	捕縛部隊	Capturing Unit
+0x1e5b0a8	攻撃中目標	Current Target
+0x1e5b0b4	間接攻撃力	Indirect Attack
+0x1e5b0c0	攻撃後	After Attack
+0x1e5b0c8	攻撃前	Before Attack
+0x1e5b0d0	初回攻撃	First Attack
+0x1e5b0dc	攻撃中角度	Attack Angle
+0x1e5b0e8	攻撃目標	Attack Target
+0x1e5b0f4	復活中カウンタ	Revival Counter
+0x1e5b104	動揺中カウンタ	Shaken Counter
+0x1e5b114	炎上中	Burning
+0x1e5b11c	伏兵中	Hiding
+0x1e5b124	動揺中	Shaken
+0x1e5b12c	弱化中	Weakened
+0x1e5b134	強化中	Strengthened
+0x1e5b13c	復活中	Reviving
+0x1e5b144	潰走中	Routing
+0x1e5b14c	采配	Command
+0x1e5b154	総大将	Commander
+0x1e5b15c	隊長	Leader
+0x1e5b164	情勢	Situation
+0x1e5b16c	収入	Income
+0x1e5b174	所属	City
+0x1e5b17c	状態	Status
+0x1e586e4	金	Gold
+0x1e578cc	閉	Close
+0x1e5606c	未	Not Yet
+0x1e58604	他	Other
+0x1e5864c	敵	Enemy
+0x1e58abc	女	Female
+0x1e58ac0	男	Male
+0x1e577d8	姓	Surname
+0x1e577d4	名	Given Name
+0x1e577d0	字	Style
+0x1e5641c	薬	Medicine
+0x1e56468	弓	Bow
+0x1e5647c	鞭	Whip
+0x1e56480	斧	Axe
+0x1e56484	戟	Halberd
+0x1e56488	矛	Spear
+0x1e56494	刀	Saber
+0x1e56498	剣	Sword
+0x1e56218	五路侵攻戦	Five-Way Attack
+0x1e56224	徐州変遷  	Struggle for Xu
+0x1e56230	漢朝騒乱  	Han in Turmoil
+0x1e5623c	漢中王劉備	King Liu Bei
+0x1e56248	益州平定  	Conquest of Yi
+0x1e56254	三顧の礼  	Three Visits
+0x1e56260	官渡の戦い	Battle of Guandu
+0x1e5626c	群雄割拠  	Rival Warlords
+0x1e56278	反董卓連合	Anti-Dong Zhuo
+0x1e56284	黄巾の乱  	Yellow Turbans
+0x1e58f48	学問奨励・その後	Promoting Learning: Aftermath
+0x1e58f5c	五将顕彰	Honouring Five Generals
+0x1e58f68	五虎大将	Five Tiger Generals
+0x1e58f74	呉下の阿蒙	The Ameng of Wu
+0x1e58f80	張繍降伏	Zhang Xiu Surrenders
+0x1e58f8c	張繍自立	Zhang Xiu Goes Independent
+0x1e58f98	江東変動	Upheaval in Jiangdong
+0x1e58fa4	五丈原の戦い	Battle of Wuzhang Plains
+0x1e58fb4	街亭の戦い	Battle of Jieting
+0x1e58fc0	夷陵の戦い	Battle of Yiling
+0x1e58fcc	樊城の戦い	Battle of Fan Castle
+0x1e58fd8	匡亭の戦い	Battle of Kuangting
+0x1e58fe4	南蛮造反	Nanman Rebellion
+0x1e58ff0	漢水の戦い	Battle of the Han River
+0x1e58ffc	定軍山の戦い	Battle of Mount Dingjun
+0x1e5900c	覇王袁紹	Yuan Shao the Hegemon
+0x1e59018	漢朝騒乱	Turmoil at the Han Court
+0x1e59024	秦楚の戦い	Battle of Qin and Chu
+0x1e59030	長平の戦い	Battle of Changping
+0x1e5903c	鳴かず飛ばず	Neither Singing nor Flying
+0x1e5904c	威王の宝	King Wei's Treasures
+0x1e59058	刎頸の交わり	Friends unto Death
+0x1e59068	隗より始めよ	Begin with Guo Wei
+0x1e59078	戦国七雄	Seven Warring States
+0x1e59084	抜擢武将イベント	Promoted Officer Event
+0x1e59098	潼関の戦い	Battle of Tong Pass
+0x1e590a4	呂布討伐戦	Campaign Against Lu Bu
+0x1e590b0	信長転生	Nobunaga Reborn
+0x1e590bc	漢帝崩御	Death of the Han Emperor
+0x1e590c8	孫権即位	Sun Quan Takes the Throne
+0x1e590d4	出師の表	Memorial on Deploying Troops
+0x1e590e0	劉備即位	Liu Bei Takes the Throne
+0x1e590ec	漢朝滅亡	Fall of the Han
+0x1e590f8	孫尚香の結婚	Sun Shangxiang's Wedding
+0x1e59108	学問奨励	Promoting Learning
+0x1e59114	江陵攻防戦	Struggle for Jiangling
+0x1e59120	赤壁の戦い	Battle of Red Cliffs
+0x1e5912c	苦肉の計	The Self-Injury Ruse
+0x1e59138	連環の計	The Chain Plan
+0x1e59144	孔明、矢を借る	Kongming Borrows Arrows
+0x1e59154	孔明、群儒と舌戦す	Kongming Debates the Scholars
+0x1e59168	長坂坡の戦い	Battle of Changban
+0x1e59178	三顧の礼・三顧	Three Visits: The Third
+0x1e59188	三顧の礼・二顧	Three Visits: The Second
+0x1e59198	三顧の礼・一顧	Three Visits: The First
+0x1e591a8	徐庶去る	Xu Shu Departs
+0x1e591b4	甄氏流転	Lady Zhen's Fate
+0x1e591c0	十面埋伏の計	Ambush on Ten Sides
+0x1e591d0	官渡の戦い・決着	Battle of Guandu: Decision
+0x1e591e4	官渡の戦い・膠着	Battle of Guandu: Stalemate
+0x1e591f8	関羽出立	Guan Yu Departs
+0x1e59204	白馬・延津の戦い	Battles of Baima and Yanjin
+0x1e59218	関羽降伏	Guan Yu Surrenders
+0x1e59224	二喬婚礼	Wedding of the Two Qiaos
+0x1e59230	盲夏侯	Blind Xiahou
+0x1e59238	呂布の最期	Lu Bu's End
+0x1e59244	袁術皇帝僭称	Yuan Shu Claims the Throne
+0x1e59254	宛城の戦い	Battle of Wan Castle
+0x1e59260	駆虎呑狼の計	The Tiger and Wolf Plan
+0x1e59270	許昌遷都	The Capital Moves to Xuchang
+0x1e5927c	呂布敗走	Lu Bu Flees
+0x1e59288	孫策出陣	Sun Ce Marches Out
+0x1e59294	徐州変遷	Changes in Xu
+0x1e592a0	美女連環の計・暗殺	Beauty Trap: Assassination
+0x1e592b4	美女連環の計・鳳儀亭	Beauty Trap: Phoenix Pavilion
+0x1e592cc	美女連環の計・宴	Beauty Trap: The Banquet
+0x1e592e0	美女連環の計・始計	Beauty Trap: The Scheme
+0x1e592f4	界橋の戦い	Battle of Jieqiao
+0x1e59300	孫堅の死	Death of Sun Jian
+0x1e5930c	反董卓連合崩壊	Anti-Dong Zhuo Alliance Collapses
+0x1e5931c	長安遷都	The Capital Moves to Chang'an
+0x1e59328	反董卓連合結成	Anti-Dong Zhuo Alliance Forms
+0x1e59338	曹操挙兵	Cao Cao Raises an Army
+0x1e59344	帝都大乱	Chaos in the Capital
+0x1e59350	霊帝崩御	Death of Emperor Ling
+0x1e5935c	黄巾平定	Yellow Turbans Suppressed
+0x1e59368	桃園の誓い	Oath of the Peach Garden
+0x1e59374	英雄集結	Heroes Gather
+0x1e59380	益州平定	Pacifying Yi
+0x1e5938c	三顧の礼	Three Visits
+0x1e59398	群雄割拠	Rival Warlords
+0x1e593a4	黄巾の乱	Yellow Turban Rebellion
+0x1e593d0	夷陵	Yiling
+0x1e593d8	長平	Changping
+0x1e593e0	上党	Shangdang
+0x1e593e8	城	Fan Castle
+0x1e593f0	葭萌関	Jiameng Pass
+0x1e593f8	潼関	Tong Pass
+0x1e59400	赤壁	Red Cliffs
+0x1e59408	官渡	Guandu
+0x1e59410	延津	Yanjin
+0x1e59418	白馬	Baima
+0x1e59420	界橋	Jieqiao
+0x1e59428	鉅鹿	Julu
+0x1e59430	司州	Sili
+0x1e59438	下	Xiapi
+0x1e5b018	州	Province
+0x1e574a0	河北	Hebei
+0x1e57498	中原	Central Plains
+0x1e57490	西北	Northwest
+0x1e57488	呉越	Wu-Yue
+0x1e57480	荊楚	Jing-Chu
+0x1e57478	巴蜀	Ba-Shu
+0x1e57470	幽州	You
+0x1e57468	冀州	Ji
+0x1e57460	并州	Bing
+0x1e57458	青州	Qing
+0x1e57450	徐州	Xu
+0x1e57448	州	Yan
+0x1e57440	豫州	Yu
+0x1e57438	司隷	Sili
+0x1e57430	雍州	Yong
+0x1e57428	涼州	Liang
+0x1e57420	揚州	Yang
+0x1e57418	荊州	Jing
+0x1e57410	益州	Yi
+0x1e579dc	%sLv%d	%s Lv%d
+0x1e56594	関羽	Guan Yu
+0x1e5658c	張飛	Zhang Fei
+0x1e56584	呂布	Lu Bu
+0x1e5657c	劉備	Liu Bei
+0x1e56574	曹操	Cao Cao
+0x1e5656c	孫堅	Sun Jian
+0x1e56564	孫策	Sun Ce
+0x1e5655c	孫権	Sun Quan
+0x1e56554	諸葛亮	Zhuge Liang
+0x1e5654c	趙雲	Zhao Yun
+0x1e56544	張遼	Zhang Liao
+0x1e5653c	馬超	Ma Chao
+0x1e56534	周瑜	Zhou Yu
+0x1e5652c	陸遜	Lu Xun
+0x1e56524	姜維	Jiang Wei
+0x1e5651c	徐庶	Xu Shu
+0x1e56514	郭嘉	Guo Jia
+0x1e5650c	司馬懿	Sima Yi
+0x1e56504	夏侯惇	Xiahou Dun
+0x1e564fc	甘寧	Gan Ning
+0x1e564f4	統	Pang Tong
+0x1e564ec	賈	Jia Xu
+0x1e564e4	魏延	Wei Yan
+0x1e564dc	袁紹	Yuan Shao
+0x1e564d4	張角	Zhang Jiao
+0x1e564cc	董卓	Dong Zhuo
+0x1e564c4	許	Xu Chu
+0x1e564bc	典韋	Dian Wei
+0x1e564b4	徐晃	Xu Huang
+0x1e564ac	徳	Pang De
+0x1e564a4	黄忠	Huang Zhong

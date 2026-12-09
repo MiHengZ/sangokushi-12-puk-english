@@ -1,0 +1,802 @@
+va	cat	jp	en	old	new
+0x1ed7a90	0	部隊	Unit	100	150
+0x1ed7ab8	0	隊長	Leader	80	80
+0x1ed7ae0	0	兵科	Unit Type	40	100
+0x1ed7b08	0	兵力	Troops	50	70
+0x1ed7b30	0	傷兵	Wounded	50	100
+0x1ed7b58	0	総大将	Commander	60	120
+0x1ed7b80	0	勢力	Force	80	100
+0x1ed7ba8	0	統率	LDR	40	60
+0x1ed7bd0	0	武力	WAR	40	70
+0x1ed7bf8	0	知力	INT	40	60
+0x1ed7c20	0	戦法	Tactic	100	170
+0x1ed7c48	0	采配	Command	40	100
+0x1ed7c70	0	説明	Description	480	480
+0x1ed7c98	0	潰走中	Routing	60	80
+0x1ed7cc0	0	復活中	Reviving	60	90
+0x1ed7ce8	0	強化中	Strengthened	60	120
+0x1ed7d10	0	弱化中	Weakened	60	100
+0x1ed7d38	0	動揺中	Shaken	60	70
+0x1ed7d60	0	伏兵中	Hiding	60	70
+0x1ed7d88	0	炎上中	Burning	60	80
+0x1ed7db0	0	動揺中カウンタ	Shaken Counter	140	140
+0x1ed7dd8	0	復活中カウンタ	Revival Counter	140	150
+0x1ed7e00	0	視界	Vision	60	70
+0x1ed7e28	0	攻撃目標	Attack Target	100	130
+0x1ed7e50	0	攻撃中角度	Attack Angle	100	120
+0x1ed7e78	0	初回攻撃	First Attack	80	110
+0x1ed7ea0	0	攻撃前	Before Attack	60	120
+0x1ed7ec8	0	攻撃後	After Attack	60	120
+0x1ed7ef0	0	戦闘力	Combat Power	60	130
+0x1ed7f18	0	攻撃力	Attack	60	70
+0x1ed7f40	0	防御力	Defense	60	80
+0x1ed7f68	0	間接攻撃力	Indirect Attack	100	140
+0x1ed7f90	0	射程	Range	70	70
+0x1ed7fb8	0	破壊力	Demolition	60	110
+0x1ed7fe0	0	機動力	Mobility	60	90
+0x1ed8008	0	部隊	Unit	40	60
+0x1ed8030	0	軍団	District	80	110
+0x1ed8058	0	所属	City	40	100
+0x1ed8080	0	目標	Target	40	70
+0x1ed80a8	0	予備兵	Reserves	60	90
+0x1ed80d0	0	攻撃中目標	Current Target	100	140
+0x1ed8120	0	状態	Status	40	70
+0x1ed8148	0	捕縛部隊	Capturing Unit	80	140
+0x1ed8170	0	系統	Line	40	90
+0x1ed8198	0	立場	Standing	40	90
+0x1ed8658	7	都市	City	40	100
+0x1ed8680	7	読み	Reading	50	0
+0x1ed86a8	7	勢力	Force	80	100
+0x1ed86d0	7	太守	Prefect	80	100
+0x1ed86f8	7	軍団	District	80	110
+0x1ed8720	7	現役	Serving	40	80
+0x1ed8748	7	武将	Officer	40	70
+0x1ed8770	7	捕虜	Captive	40	80
+0x1ed8798	7	在野	Free	40	50
+0x1ed87c0	7	未発見	Undiscovered	60	120
+0x1ed87e8	7	特徴	Traits	80	140
+0x1ed8810	7	兵力	Troops	60	70
+0x1ed8838	7	傷兵	Wounded	60	100
+0x1ed8860	7	衝車	Ram	40	60
+0x1ed8888	7	投石	Catapult	40	90
+0x1ed88b0	7	金収入	Gold Income	60	120
+0x1ed88d8	7	兵糧収入	Food Income	80	120
+0x1ed8900	7	金収支	Gold Balance	80	120
+0x1ed8950	7	君主	Ruler	40	60
+0x1ed8978	7	前線	Front Line	40	100
+0x1ed89a0	7	疫病	Plague	40	70
+0x1ed89c8	7	イナゴ	Locusts	60	80
+0x1ed89f0	7	豊作	Good Harvest	40	130
+0x1ed8a18	7	隣接都市	Adjacent City	340	340
+0x1ed8a40	7	地方	Region	40	130
+0x1ed8a68	7	州	Province	40	90
+0x1ed8a90	7	州都	Capital	40	80
+0x1ed8ab8	7	最大施設	Max Facilities	80	130
+0x1ed8ae0	7	城門防御	Gate Defense	80	120
+0x1ed8b08	7	城門防御	Gate Defense	80	120
+0x1ed8b30	7	城門防御	Gate Defense	80	120
+0x1ed8b58	7	関防御	Pass Defense	60	120
+0x1ed8b80	7	防御	Defense	50	80
+0x1ed8ba8	7	アルゴ解禁	Unlock AI	100	100
+0x1ed8bd0	7	分断	Cut Off	40	80
+0x1ed8bf8	7	実質前線	Actual Front	80	120
+0x1ed8c20	7	漢帝	Han Emperor	40	130
+0x1ed8c48	7	配属済施設	Facilities Staffed	100	140
+0x1ed8c70	7	建設済施設	Facilities Built	100	130
+0x1ed8c98	7	建設中施設	Facilities Being Built	100	180
+0x1ed8cc0	7	基本金収入	Base Gold Income	100	160
+0x1ed8ce8	7	基本兵糧収入	Base Harvest	120	120
+0x1ed8d10	7	募兵	Recruit	50	80
+0x1ed8d38	7	命令可能武将数	Officers Able to Act	140	170
+0x1ed8d60	7	実行期間	Duration	80	90
+0x1ed8d88	7	兵糧	Food	80	80
+0x1ed8db0	7	勢力	Force	80	100
+0x1ed8dd8	7	実行期間	Duration	80	90
+0x1ed8e00	7	都市技術数	City Techs	60	100
+0x1ed8e28	7	都市技術１	City Tech 1	100	110
+0x1ed8e50	7	都市技術２	City Tech 2	100	110
+0x1ed8e78	7	都市技術３	City Tech 3	100	110
+0x1ed8ea0	7	都市技術４	City Tech 4	100	110
+0x1ed8ec8	7	都市技術５	City Tech 5	100	110
+0x1ed8ef0	7	都市技術６	City Tech 6	100	110
+0x1ed8f18	7	都市技術７	City Tech 7	100	110
+0x1ed8f40	7	都市技術８	City Tech 8	100	110
+0x1ed8f68	7	都市技術９	City Tech 9	100	110
+0x1ed8f90	7	都市技術10	City Tech 10	100	120
+0x1ed8fb8	7	都市技術11	City Tech 11	100	120
+0x1ed8fe0	7	都市技術12	City Tech 12	100	120
+0x1ed9008	7	都市技術13	City Tech 13	100	120
+0x1ed9030	7	都市技術14	City Tech 14	100	120
+0x1ed9058	7	都市技術15	City Tech 15	100	120
+0x1ed9080	7	重装	Heavy Armor	70	130
+0x1ed90a8	7	大盾	Great Shield	70	120
+0x1ed90d0	7	虎鎧	Tiger Armor	70	120
+0x1ed90f8	7	戦車	Chariot	70	80
+0x1ed9120	7	連弩	Repeating Crossbow	70	180
+0x1ed9148	7	治安	Order	40	70
+0x1ed9170	7	異民族	Tribes	60	90
+0x1ed9198	7	洪水	Flood	40	60
+0x1ed91c0	7	神速技能	Swiftness Skill	80	130
+0x1ed91e8	7	水練技能	Naval Skill	80	100
+0x1ed9210	7	遠射技能	Long Shot Skill	80	140
+0x1ed9238	7	攻城技能	Siege Skill	80	100
+0x1ed9260	7	兵器技能	Siegecraft Skill	80	130
+0x1ed9288	7	防災技術	Disaster Prevention	80	170
+0x1ed92b0	7	市場活性	Market Boost	80	120
+0x1ed92d8	7	農園開発	Farm Development	80	170
+0x1ed9300	7	保安強化	Security Up	80	110
+0x1ed9328	7	栄誉	Honor	80	80
+0x1ed9350	7	量産技術	Mass Production	80	150
+0x1ed9378	7	道路開発	Road Development	80	170
+0x1ed93a0	7	戦車研究	Chariot Research	80	150
+0x1ed93c8	7	連弩研究	Crossbow Research	80	170
+0x1ed93f0	7	大盾研究	Shield Research	80	140
+0x1ed9418	7	虎豹騎育成	Tiger Cavalry Training	100	200
+0x1ed9440	7	築城術	Fortification	80	110
+0x1ed9468	7	築城術・極	Master Fortification	100	170
+0x1ed9558	8	軍医育成	Train Physicians	80	150
+0x1ed9580	8	治療施設	Medical Facility	80	140
+0x1ed95a8	8	軍楽台	Drum Tower	80	120
+0x1ed9620	9	築城妨害	Hinder Building	80	150
+0x1ed9648	9	築城大妨害	Hinder Building+	100	160
+0x1ed96c0	10	兵法陣看破	See Through Camps	100	180
+0x1ed9710	11	製造妨害	Hinder Production	80	170
+0x1ed9738	11	出陣妨害	Hinder Sorties	80	130
+0x1ed9760	11	出陣大妨害	Hinder Sorties+	100	140
+0x1ed9978	40	技術	Technology	100	190
+0x1ed99a0	40	読み	Reading	110	0
+0x1ed99c8	40	市場	Market	50	80
+0x1ed99f0	40	農園	Farm	50	60
+0x1ed9a18	40	兵舎	Barracks	50	80
+0x1ed9a40	40	製造所	Workshop	60	100
+0x1ed9a68	40	計略府	Plot Office	60	100
+0x1ed9a90	40	技法所	Academy	60	90
+0x1ed9ab8	40	求人所	Recruiting Office	60	150
+0x1ed9ae0	40	巡察局	Patrol Office	60	120
+0x1ed9b08	40	系統	Line	40	120
+0x1ed9b30	40	説明	Description	600	600
+0x1ed9b58	40	優先順	Priority	60	80
+0x1ed9b80	40	告知	Notice	100	100
+0x1ed9c48	43	都市技術	City Technology	100	190
+0x1ed9c70	43	読み	Reading	110	0
+0x1ed9c98	43	都市	City	40	100
+0x1ed9cc0	43	系統	Line	40	120
+0x1ed9ce8	43	状態	Status	60	90
+0x1ed9d10	43	市場	Market	50	80
+0x1ed9d38	43	農園	Farm	50	60
+0x1ed9d60	43	兵舎	Barracks	50	80
+0x1ed9d88	43	製造所	Workshop	60	100
+0x1ed9db0	43	計略府	Plot Office	60	100
+0x1ed9dd8	43	技法所	Academy	60	90
+0x1ed9e00	43	求人所	Recruiting Office	60	150
+0x1ed9e28	43	巡察局	Patrol Office	60	120
+0x1ed9e50	43	説明	Description	600	600
+0x1ed9e78	43	事象	Event	40	90
+0x1eda340	47	軍団	District	120	120
+0x1eda368	47	軍団	District	80	110
+0x1eda390	47	読み	Reading	120	0
+0x1eda3b8	47	勢力	Force	80	100
+0x1eda3e0	47	都市	City	40	50
+0x1eda408	47	現役	Serving	40	80
+0x1eda430	47	捕虜	Captive	40	80
+0x1eda458	47	兵力	Troops	80	80
+0x1eda480	47	傷兵	Wounded	80	100
+0x1eda4a8	47	金	Gold	80	80
+0x1eda4d0	47	金収入	Gold Income	80	120
+0x1eda4f8	47	金支出	Gold Spending	80	130
+0x1eda520	47	金収支	Gold Balance	80	120
+0x1eda548	47	予想金	Expected Gold	80	130
+0x1eda570	47	兵糧	Food	80	80
+0x1eda598	47	兵糧収入	Food Income	80	120
+0x1eda5c0	47	兵糧支出	Food Spending	80	130
+0x1eda5e8	47	兵糧収支	Food Balance	80	120
+0x1eda610	47	予想兵糧	Expected Food	80	130
+0x1eda638	47	攻略方針	Capture Policy	80	130
+0x1eda660	47	攻略目標	Capture Target	80	140
+0x1eda688	47	輸送方針	Transport Policy	80	150
+0x1eda6b0	47	輸送目標	Transport Target	80	150
+0x1eda700	47	募兵	Recruit	80	80
+0x1eda728	47	衝車	Ram	50	60
+0x1eda750	47	投石	Catapult	50	90
+0x1eda778	47	前線	Front Line	80	100
+0x1eda7a0	47	総兵力	Total Troops	80	120
+0x1eda7c8	47	逆捕虜	Reverse Captive	60	140
+0x1eda7f0	47	施設建替	Rebuild Facility	80	140
+0x1eda818	47	登用	Employ	40	80
+0x1eda840	47	衝車製造	Rams	80	80
+0x1eda868	47	投石製造	Catapults	80	90
+0x1eda890	47	募兵	Recruit	40	80
+0x1eda8b8	47	巡察	Patrol	40	70
+0x1eda8e0	47	金調達	Procure Gold	60	120
+0x1eda908	47	兵糧調達	Procure Food	80	120
+0x1eda930	47	重装製造	Heavy Arms	80	120
+0x1eda958	47	大盾製造	Great Shields	80	120
+0x1eda980	47	虎鎧製造	Tiger Armor	80	120
+0x1eda9a8	47	戦車製造	Chariots	80	80
+0x1eda9d0	47	連弩製造	Crossbows	80	100
+0x1edaa48	47	重装	Heavy Armor	80	130
+0x1edaa70	47	大盾	Great Shield	80	120
+0x1edaa98	47	虎鎧	Tiger Armor	80	120
+0x1edaac0	47	戦車	Chariot	80	80
+0x1edaae8	47	連弩	Repeating Crossbow	80	180
+0x1edafc0	62	勢力	Force	80	100
+0x1edafe8	62	君主	Ruler	80	100
+0x1edb010	62	軍団	District	40	80
+0x1edb038	62	兵力	Troops	70	70
+0x1edb060	62	傷兵	Wounded	70	100
+0x1edb088	62	金	Gold	80	80
+0x1edb0b0	62	金収入	Gold Income	80	120
+0x1edb0d8	62	金支出	Gold Spending	80	130
+0x1edb100	62	金収支	Gold Balance	80	120
+0x1edb128	62	予想金	Expected Gold	80	130
+0x1edb150	62	兵糧	Food	80	80
+0x1edb178	62	兵糧収入	Food Income	80	120
+0x1edb1a0	62	予想兵糧	Expected Food	80	130
+0x1edb1c8	62	現役	Serving	40	80
+0x1edb1f0	62	捕虜	Captive	40	80
+0x1edb218	62	在野	Free	40	50
+0x1edb240	62	未発見	Undiscovered	40	120
+0x1edb268	62	都市	City	40	50
+0x1edb290	62	信用	Trust	40	60
+0x1edb2b8	62	心証	Favor	40	60
+0x1edb2e0	62	同盟期間	Alliance Term	40	130
+0x1edb308	62	停戦期間	Truce Term	40	110
+0x1edb330	62	要請勢力	Requesting Force	80	150
+0x1edb358	62	要請目標	Request Target	80	140
+0x1edb380	62	援軍攻撃目標	Attack Target	80	130
+0x1edb3a8	62	援軍防衛目標	Defense Target	80	140
+0x1edb3d0	62	要請期間	Request Term	80	130
+0x1edb3f8	62	要請	Request	60	80
+0x1edb420	62	要請	Request	40	80
+0x1edb448	62	目標	Target	80	100
+0x1edb470	62	目標勢力	Target Force	100	120
+0x1edb498	62	目標都市	Target City	80	110
+0x1edb4c0	62	ユーザー	User	80	80
+0x1edb4e8	62	外交解禁	Unlock Diplomacy	80	160
+0x1edb510	62	研究技法	Research Technique	120	180
+0x1edb538	62	研究残日	Research Days Left	40	170
+0x1edb560	62	勢力色	Force Color	60	110
+0x1edb588	62	悪行残日	Misdeed Days Left	40	160
+0x1edb5b0	62	国号	State Name	40	110
+0x1edb5d8	62	国号	State Name	40	110
+0x1edb600	62	国号	State Name	40	110
+0x1edb628	62	国号	State Name	80	110
+0x1edb650	62	発動中	Active	80	80
+0x1edb678	62	効果期間	Effect Term	80	110
+0x1edb6a0	62	連合	Coalition	40	90
+0x1edb6c8	62	標的	Target	40	70
+0x1edb6f0	62	名声	Fame	40	60
+0x1edb718	62	読み	Reading	120	0
+0x1edb740	62	官爵	Title	80	290
+0x1edb768	62	漢帝	Han Emperor	40	130
+0x1edb790	62	総兵力	Total Troops	80	120
+0x1edb7b8	62	衝車	Ram	50	60
+0x1edb7e0	62	投石	Catapult	50	90
+0x1edb808	62	献策済	Proposed	60	90
+0x1edb830	62	秘策強化	Gambit Boost	80	120
+0x1edb858	62	秘策１	Gambit 1	80	90
+0x1edb880	62	秘策２	Gambit 2	80	90
+0x1edb8a8	62	秘策３	Gambit 3	80	90
+0x1edb8d0	62	秘策	Gambit	260	260
+0x1edb8f8	62	秘策	Gambit	40	80
+0x1edb920	62	開発中	Developing	80	110
+0x1edb948	62	開発期間	Development Time	80	170
+0x1edb970	62	関係	Relations	40	90
+0x1edb998	62	期間	Term	40	60
+0x1edb9c0	62	実行期間	Duration	80	90
+0x1edb9e8	62	相性	Compatibility	40	130
+0x1edba10	62	名品	Item	40	60
+0x1edba38	62	捕虜	Captive	40	80
+0x1edba60	62	秘策Ｐ	Gambit Points	60	130
+0x1edba88	62	秘策目標	Gambit Target	80	130
+0x1edbab0	62	タイプ	Type	60	60
+0x1edbb00	62	勢力番号	Force No.	80	100
+0x1edbb28	62	秘策Ｐ上昇	Gambit Points Gain	100	170
+0x1edbb50	62	秘策使用	Use Gambit	80	110
+0x1edbb78	62	秘策解禁	Unlock Gambits	80	140
+0x1edbba0	62	技法研究	Technique Research	80	180
+0x1edbbc8	62	重装	Heavy Armor	80	130
+0x1edbbf0	62	大盾	Great Shield	80	120
+0x1edbc18	62	虎鎧	Tiger Armor	80	120
+0x1edbc40	62	戦車	Chariot	80	80
+0x1edbc68	62	連弩	Repeating Crossbow	80	180
+0x1edbc90	62	発動中	Active	80	80
+0x1edbcb8	62	効果期間	Effect Term	80	110
+0x1edbce0	62	秘策目標	Gambit Target	80	130
+0x1edbd08	62	封印中	Sealed	60	70
+0x1edbd30	62	求賢	Seek Talent	40	95
+0x1edbd58	62	離間	Discord	40	65
+0x1edbd80	62	収奪	Plunder	40	67
+0x1edbda8	62	用衆	Muster	40	60
+0x1edbdd0	62	縮地	Shrink Earth	40	103
+0x1edbdf8	62	占糧	Seize Food	40	87
+0x1edbe20	62	絶道	Cut Roads	40	87
+0x1edbe48	62	折衝	Mediation	40	84
+0x1edbe70	62	封印	Sealed	40	54
+0x1edbe98	62	求財	Seek Wealth	40	100
+0x1edbec0	62	無策	Null	40	41
+0x1edbee8	62	遠望	Far Sight	40	75
+0x1edbf10	62	伏兵	Ambush	40	70
+0x1edbf38	62	空城	Empty Fort	40	94
+0x1edbf60	62	援兵	Reinforce	40	81
+0x1edbf88	62	帰陣	Return	40	61
+0x1edbfb0	62	禁出	No Sortie	40	79
+0x1edbfd8	62	鼓舞	Rally	40	47
+0x1edc000	62	連環	Chain	40	52
+0x1edc028	62	禁帰	No Return	40	90
+0x1edc050	62	毒泉	Poison Spring	40	111
+0x1edc078	62	名工	Craftsman	40	85
+0x1edc0a0	62	烏合	Rabble	40	61
+0x1edc0c8	62	忘技	Forget Tactic	40	108
+0x1edc0f0	62	封都	City Lock	40	81
+0x1edc1e0	63	偽報	False Report	40	102
+0x1edc208	63	穴攻	Tunnel	40	62
+0x1edc230	63	采配	Command	40	100
+0x1edc258	63	治癒	Healing	40	66
+0x1edc280	63	捕縛	Captured	40	78
+0x1edc370	64	求賢	Seek Talent	40	95
+0x1edc398	64	離間	Discord	40	65
+0x1edc3c0	64	収奪	Plunder	40	67
+0x1edc3e8	64	用衆	Muster	40	60
+0x1edc410	64	縮地	Shrink Earth	40	103
+0x1edc438	64	占糧	Seize Food	40	87
+0x1edc460	64	絶道	Cut Roads	40	87
+0x1edc488	64	折衝	Mediation	40	84
+0x1edc4b0	64	封印	Sealed	40	54
+0x1edc4d8	64	求財	Seek Wealth	40	100
+0x1edc500	64	毒泉	Poison Spring	40	111
+0x1edc528	64	名工	Craftsman	40	85
+0x1edc550	64	烏合	Rabble	40	61
+0x1edc578	64	忘技	Forget Tactic	40	108
+0x1edc5a0	64	封都	City Lock	40	81
+0x1edc7f8	88	軍団	District	120	120
+0x1edc820	88	軍団	District	80	110
+0x1edc848	88	読み	Reading	120	0
+0x1edc870	88	勢力	Force	80	100
+0x1edc898	88	金	Gold	80	80
+0x1edc8c0	88	兵糧	Food	80	80
+0x1edcd60	92	異民族	Tribes	80	90
+0x1edcd88	92	読み	Reading	50	0
+0x1edcdb0	92	君主	Ruler	80	100
+0x1edcdd8	92	軍団	District	40	80
+0x1edce00	92	金	Gold	80	80
+0x1edce28	92	兵糧	Food	80	80
+0x1edce50	92	現役	Serving	40	80
+0x1edce78	92	名品	Item	40	60
+0x1edcea0	92	要請勢力	Requesting Force	80	150
+0x1edcec8	92	要請目標	Request Target	80	140
+0x1edcef0	92	登場解禁	Unlock Appearance	80	170
+0x1edcf18	92	要求Ｐ	Pts Needed	60	110
+0x1edcf40	92	国号	State Name	40	110
+0x1edcf68	92	実行期間	Duration	80	90
+0x1edcf90	92	相性	Compatibility	40	130
+0x1edcfb8	92	軍勢	Army	100	100
+0x1edcfe0	92	軍勢所在	Army Location	80	140
+0x1edd008	92	軍勢兵力	Army Troops	80	120
+0x1edd030	92	軍勢武将	Army Officers	80	130
+0x1edd058	92	勢力圏	Territory	520	520
+0x1edd080	92	勢力色	Force Color	60	110
+0x1edd0a8	92	現地登用	Local Employ	380	380
+0x1edd0d0	92	状態	Status	100	100
+0x1edd1c8	98	軍勢	Army	80	80
+0x1edd1f0	98	総大将	Commander	100	120
+0x1edd218	98	部隊	Unit	40	60
+0x1edd240	98	兵力	Troops	70	70
+0x1edd268	98	負傷兵	Wounded	70	100
+0x1edd290	98	軍団	District	140	140
+0x1edd2b8	98	都市	City	80	90
+0x1edd2e0	98	目標地点	Destination	80	110
+0x1edd308	98	通過都市	Cities Passed	100	120
+0x1edd330	98	現在地点	Current Location	50	150
+0x1edd358	98	勢力	Force	40	60
+0x1edd790	100	軍勢	Army	80	80
+0x1edd7b8	100	総大将	Commander	100	120
+0x1edd7e0	100	部隊	Unit	40	60
+0x1edd808	100	兵力	Troops	70	70
+0x1edd830	100	負傷兵	Wounded	70	100
+0x1edd858	100	軍団	District	140	140
+0x1edd880	100	都市	City	80	90
+0x1edd8a8	100	目標地点	Destination	80	110
+0x1edd8d0	100	通過都市	Cities Passed	100	120
+0x1edd8f8	100	現在地点	Current Location	100	150
+0x1edd920	100	勢力	Force	50	60
+0x1edd948	100	勢力	Force	40	60
+0x1edd9c0	102	兵科	Unit Type	80	110
+0x1edd9e8	102	読み	Reading	60	0
+0x1edda10	102	攻撃	Attack	40	70
+0x1edda38	102	遠攻	Ranged	40	80
+0x1edda60	102	破壊	Demolition	40	110
+0x1edda88	102	防御	Defense	40	80
+0x1eddab0	102	機動	Mobility	40	90
+0x1eddad8	102	射程	Range	40	70
+0x1eddb00	102	攻撃前	Before Attack	60	120
+0x1eddb28	102	攻撃後	After Attack	60	120
+0x1eddb50	102	説明	Description	340	340
+0x1eddb78	102	系統	Line	40	120
+0x1eddba0	102	特殊攻撃	Special Attack	100	130
+0x1ede150	105	秘策	Gambit	80	170
+0x1ede178	105	読み	Reading	100	0
+0x1ede1a0	105	説明	Description	440	440
+0x1ede1c8	105	系統	Line	100	100
+0x1ede1f0	105	期間	Term	50	60
+0x1ede218	105	ブースト	Boost	40	60
+0x1ede240	105	献策特技	Proposal Skill	80	120
+0x1ede268	105	種類	Type	40	60
+0x1ede290	105	基礎Ｐ	Base Pts	60	80
+0x1ede2b8	105	防策	Defense Plan	80	120
+0x1ede2e0	105	実行武将	Acting Officer	80	130
+0x1ede308	105	知力	INT	40	60
+0x1ede330	105	消費Ｐ	Cost (Pts)	60	90
+0x1ede3a8	105	開発済	Developed	60	100
+0x1ede3d0	105	現在回数	Current Uses	80	120
+0x1ede3f8	105	最高回数	Max Uses	80	90
+0x1ede420	105	発動	Activate	40	80
+0x1ede560	119	施設	Facility	80	150
+0x1ede5b0	119	所在	Location	40	90
+0x1ede5d8	119	都市特徴	City Traits	80	150
+0x1ede600	119	配属武将	Assigned Officers	80	150
+0x1ede628	119	費用	Cost	50	50
+0x1ede650	119	増築効果	Expansion Effect	340	340
+0x1ede6e0	121	施設種類	Facility Type	120	120
+0x1ede708	121	読み	Reading	120	0
+0x1ede730	121	費用	Cost	40	50
+0x1ede758	121	費用	Cost	40	50
+0x1ede780	121	生産量	Output	60	80
+0x1ede7a8	121	必要技法	Technique Needed	100	170
+0x1ede7d0	121	関連能力	Related Abilities	60	150
+0x1ede7f8	121	関連特技	Related Skills	120	120
+0x1ede820	121	関連特技	Related Skills	120	120
+0x1ede848	121	関連特技	Related Skills	120	120
+0x1ede870	121	説明	Description	340	340
+0x1edece8	123	名品	Item	120	200
+0x1eded10	123	読み	Reading	140	0
+0x1eded38	123	所有勢力	Owning Force	80	130
+0x1eded60	123	所有武将	Owner	80	100
+0x1eded88	123	価値	Value	40	60
+0x1ededb0	123	種類	Type	40	130
+0x1ededd8	123	状態	Status	100	100
+0x1edee00	123	効果	Effect	90	120
+0x1edee28	123	修得特技	Skills Learned	80	130
+0x1edee50	123	効果	Effect	80	120
+0x1edee78	123	効果	Effect	40	70
+0x1edeea0	123	所在都市	Location	80	90
+0x1edeec8	123	心証	Favor	80	80
+0x1edeef0	123	成功見込	Chance	80	80
+0x1edf408	132	国号	State Name	40	110
+0x1edf430	132	読み	Reading	40	0
+0x1edf458	132	説明	Description	600	600
+0x1edf480	132	血縁番号	Kin Number	80	120
+0x1edf538	134	武将	Officer	100	120
+0x1edf560	134	読み	Reading	140	0
+0x1edf588	134	コスト	Cost	60	60
+0x1edf5b0	134	統率	LDR	60	60
+0x1edf5d8	134	武力	WAR	60	70
+0x1edf600	134	知力	INT	60	60
+0x1edf628	134	兵科	Unit Type	60	110
+0x1edf650	134	兵力	Troops	80	80
+0x1edf678	134	戦法	Tactic	140	170
+0x1edf6a0	134	説明	Description	520	520
+0x1edf6c8	134	武将	Officer	100	120
+0x1edf748	138	対戦相手	Opponent	320	320
+0x1edf770	138	勝敗	Result	40	70
+0x1edf798	138	日時	Date	110	110
+0x1edf800	140	勢力名	Force Name	120	120
+0x1edf828	140	順位	Rank	80	80
+0x1edf850	140	勇名	Renown	80	80
+0x1edf878	140	対戦数	Battles	80	80
+0x1edf8a0	140	勝利数	Wins	80	80
+0x1edf8c8	140	敗北数	Losses	80	80
+0x1edf8f0	140	パラム	Params	80	80
+0x1edfe68	142	武将	Officer	80	120
+0x1edfe90	142	読み	Reading	120	0
+0x1edff08	142	経験	Experience	40	100
+0x1edff30	142	統率	LDR	40	60
+0x1edff58	142	武力	WAR	40	70
+0x1edff80	142	知力	INT	40	60
+0x1edffa8	142	兵科	Unit Type	40	100
+0x1edffd0	142	兵力	Troops	50	70
+0x1edfff8	142	戦法	Tactic	100	170
+0x1ee0020	142	采配	Command	40	100
+0x1ee0048	142	説明	Description	480	480
+0x1ee0098	142	特殊合成	Special Combination	80	180
+0x1ee00c0	142	豪傑	Champion	40	86
+0x1ee00e8	142	一騎	Duelist	40	60
+0x1ee0110	142	神速	Swiftness	40	75
+0x1ee0138	142	水練	Naval	40	51
+0x1ee0160	142	遠射	Long Shot	40	84
+0x1ee0188	142	攻城	Siege	40	45
+0x1ee01b0	142	冷静	Calm	40	47
+0x1ee01d8	142	軍師	Strategist	40	76
+0x1ee0200	142	鬼謀	Schemer	40	71
+0x1ee0228	142	編制	Organize	40	90
+0x1ee0250	142	系統	Line	40	120
+0x1ee0900	156	武将	Officer	80	120
+0x1ee0928	156	読み	Reading	120	0
+0x1ee0950	156	姓	Surname	40	90
+0x1ee0978	156	名	Given Name	40	120
+0x1ee09a0	156	字	Style	40	60
+0x1ee09c8	156	字	Style	80	80
+0x1ee09f0	156	字	Style	40	60
+0x1ee0a18	156	姓読み	Surname Kana	120	0
+0x1ee0a40	156	名読み	Given Name Kana	120	0
+0x1ee0a68	156	字読み	Style Kana	60	0
+0x1ee0a90	156	性別	Gender	40	80
+0x1ee0ab8	156	登場年	Debut Year	60	110
+0x1ee0ae0	156	生年	Born	40	60
+0x1ee0b08	156	没年	Died	40	60
+0x1ee0b30	156	死因	Cause of Death	60	140
+0x1ee0b58	156	統率	LDR	40	60
+0x1ee0b80	156	武力	WAR	40	70
+0x1ee0ba8	156	知力	INT	40	60
+0x1ee0bd0	156	政治	POL	40	60
+0x1ee0bf8	156	統率	LDR	40	60
+0x1ee0c20	156	武力	WAR	40	70
+0x1ee0c48	156	知力	INT	40	60
+0x1ee0c70	156	政治	POL	40	60
+0x1ee0c98	156	兵科	Unit Type	40	110
+0x1ee0cc0	156	戦法	Tactic	100	170
+0x1ee0ce8	156	説明	Description	480	480
+0x1ee0d10	156	勇猛	Bold	40	60
+0x1ee0d38	156	俸禄	Salary	40	70
+0x1ee0d60	156	官爵	Title	80	290
+0x1ee0d88	156	身分	Status	40	70
+0x1ee0db0	156	相性	Compatibility	40	130
+0x1ee0dd8	156	血縁	Kin	80	80
+0x1ee0e00	156	父親	Father	80	80
+0x1ee0e28	156	母親	Mother	80	80
+0x1ee0e50	156	配偶	Spouse	40	70
+0x1ee0e78	156	配偶者	Spouse	100	100
+0x1ee0ea0	156	配偶者	Spouse	100	100
+0x1ee0ec8	156	配偶者	Spouse	100	100
+0x1ee0ef0	156	配偶者	Spouse	280	280
+0x1ee0f18	156	義兄	Sworn Brother	80	130
+0x1ee0f40	156	親愛	Liked	40	60
+0x1ee0f68	156	親愛武将	Liked Officers	80	130
+0x1ee0f90	156	親愛武将	Liked Officers	80	130
+0x1ee0fb8	156	親愛武将	Liked Officers	80	130
+0x1ee0fe0	156	親愛武将	Liked Officers	80	130
+0x1ee1008	156	親愛武将	Liked Officers	80	130
+0x1ee1030	156	嫌悪	Disliked	40	80
+0x1ee1058	156	嫌悪武将	Disliked Officers	80	150
+0x1ee1080	156	嫌悪武将	Disliked Officers	80	150
+0x1ee10a8	156	嫌悪武将	Disliked Officers	80	150
+0x1ee10d0	156	嫌悪武将	Disliked Officers	80	150
+0x1ee10f8	156	嫌悪武将	Disliked Officers	80	150
+0x1ee1120	156	口調	Speech	60	70
+0x1ee1148	156	音声	Voice	60	60
+0x1ee1198	156	義理	Duty	40	60
+0x1ee11c0	156	忠誠	Loyalty	40	80
+0x1ee11e8	156	仕官	Service	40	70
+0x1ee1210	156	軍団	District	80	110
+0x1ee1238	156	所在	Location	100	100
+0x1ee1260	156	施設	Facility	60	90
+0x1ee1288	156	行動済	Done	40	60
+0x1ee12b0	156	仕官拒否勢力	Refuses to Serve	120	140
+0x1ee12d8	156	傷病	Ill/Injured	40	100
+0x1ee1300	156	格付	Grade	40	70
+0x1ee1328	156	年齢	Age	40	50
+0x1ee1350	156	名品	Item	40	60
+0x1ee1378	156	指揮兵力	Command Troops	80	160
+0x1ee13a0	156	列伝	Biography	200	200
+0x1ee13c8	156	勢力	Force	80	100
+0x1ee1418	156	君主	Ruler	40	60
+0x1ee1440	156	軍団長	Viceroy	60	80
+0x1ee1468	156	太守	Prefect	40	70
+0x1ee1490	156	現役	Serving	40	80
+0x1ee14b8	156	在野	Free	40	50
+0x1ee14e0	156	未登場	Not Yet Active	60	140
+0x1ee1508	156	未発見	Undiscovered	60	120
+0x1ee1530	156	捕虜	Captive	40	80
+0x1ee1558	156	死亡	Dead	40	60
+0x1ee1580	156	４能力	4 Abilities	60	100
+0x1ee15a8	156	最高能力	Best Ability	80	110
+0x1ee15d0	156	病死	Died of Illness	40	130
+0x1ee15f8	156	男性	Male	40	60
+0x1ee1620	156	女性	Women	40	80
+0x1ee1648	156	見込	Chance	70	80
+0x1ee1698	156	軍師	Strategist	40	76
+0x1ee16c0	156	長兄	Eldest Brother	40	130
+0x1ee16e8	156	義兄弟	Sworn Brothers	40	140
+0x1ee1710	156	配偶者	Spouse	40	70
+0x1ee1738	156	勢力	Force	40	100
+0x1ee1760	156	異民族	Tribes	40	70
+0x1ee1788	156	出陣	Sortie	40	60
+0x1ee17b0	156	一般	Regular	40	80
+0x1ee17d8	156	官爵	Title	80	290
+0x1ee1800	156	国名	State Name	100	110
+0x1ee1828	156	所属	City	40	90
+0x1ee1850	156	待遇	Treatment	40	100
+0x1ee1878	156	命令	Orders	80	110
+0x1ee18a0	156	目標	Target	120	120
+0x1ee18c8	156	期間	Term	40	60
+0x1ee18f0	156	新武将	Created Officer	60	140
+0x1ee1918	156	実行期間	Duration	80	90
+0x1ee1940	156	加増俸禄	Salary Raise	80	110
+0x1ee1968	156	総大将	Commander	60	120
+0x1ee1990	156	軍勢	Army	80	80
+0x1ee19b8	156	兵力	Troops	50	70
+0x1ee19e0	156	兵科	Unit Type	40	110
+0x1ee1a08	156	義兄弟	Sworn Brothers	80	140
+0x1ee1a30	156	相性武将	Compatible Officers	80	170
+0x1ee1a58	156	派遣済	Dispatched	60	110
+0x1ee1a80	156	年齢	Age	40	50
+0x1ee1aa8	156	字	Style	80	80
+0x1ee1ad0	156	位階	Rank	40	60
+0x1ee1af8	156	編集	Edit	40	50
+0x1ee1b20	156	商才	Commerce	40	80
+0x1ee1b48	156	耕作	Farming	40	80
+0x1ee1b70	156	名士	Renown	40	60
+0x1ee1b98	156	兵心	Morale	40	70
+0x1ee1bc0	156	練兵	Drill	40	30
+0x1ee1be8	156	収集	Collect	40	70
+0x1ee1c10	156	人脈	Contacts	40	60
+0x1ee1c38	156	監視	Vigilance	40	90
+0x1ee1c60	156	補修	Repair	40	40
+0x1ee1c88	156	弁舌	Eloquence	40	100
+0x1ee1cb0	156	豪傑	Champion	40	70
+0x1ee1cd8	156	一騎	Duelist	40	70
+0x1ee1d00	156	神速	Swiftness	40	70
+0x1ee1d28	156	水練	Naval	40	50
+0x1ee1d50	156	遠射	Long Shot	40	80
+0x1ee1d78	156	攻城	Siege	40	50
+0x1ee1da0	156	兵器	Siegecraft	40	80
+0x1ee1dc8	156	冷静	Calm	40	40
+0x1ee1df0	156	軍師	Strategist	40	80
+0x1ee1e18	156	鬼謀	Schemer	40	70
+0x1ee1e40	156	予備	Reserve	40	80
+0x1ee1e68	156	予備	Reserve	40	80
+0x1ee1e90	156	予備	Reserve	40	80
+0x1ee1eb8	156	予備	Reserve	40	80
+0x1ee1ee0	156	予備	Reserve	40	80
+0x1ee1f08	156	予備	Reserve	40	80
+0x1ee1f30	156	予備	Reserve	40	80
+0x1ee1f58	156	予備	Reserve	40	80
+0x1ee1f80	156	予備	Reserve	40	80
+0x1ee1fa8	156	予備	Reserve	40	80
+0x1ee1fd0	156	心証	Favor	80	80
+0x1ee1ff8	156	成功見込	Chance	80	80
+0x1ee2048	156	素忠誠	Base Loyalty	60	120
+0x1ee2098	156	采配	Command	40	100
+0x1ee20c0	156	被捕縛	Captured	60	90
+0x1ee20e8	156	君主	Ruler	80	100
+0x1ee2110	156	選択済	Selected	60	80
+0x1ee2138	156	所属勢力	Force	80	80
+0x1ee2160	156	秘策数	Gambits	60	80
+0x1ee2188	156	秘策１	Gambit 1	80	90
+0x1ee21b0	156	秘策２	Gambit 2	80	90
+0x1ee21d8	156	秘策３	Gambit 3	80	90
+0x1ee2200	156	秘策４	Gambit 4	80	90
+0x1ee2228	156	秘策５	Gambit 5	80	90
+0x1ee2250	156	山賊	Bandits	40	80
+0x1ee2278	156	南蛮	Nanman	40	90
+0x1ee22a0	156	烏丸	Wuhuan	40	90
+0x1ee22c8	156	匈奴	Xiongnu	40	90
+0x1ee22f0	156	山越	Shanyue	40	80
+0x1ee2340	156	系統	Line	40	70
+0x1ee2368	156	系統	Line	40	70
+0x1ee2390	156	出陣	Sortie	40	60
+0x1ee23b8	156	参軍	Adviser	40	80
+0x1ee23e0	156	参軍効果	Adviser Effect	80	130
+0x1ee2408	156	秘策(消費)	Gambits (Cost)	430	700
+0x1ee2430	156	兵力	Troops	50	70
+0x1ee2458	156	立場	Standing	40	90
+0x1ee2480	156	系統	Line	40	70
+0x1ee24a8	156	求賢	Seek Talent	40	120
+0x1ee24d0	156	離間	Discord	40	50
+0x1ee24f8	156	収奪	Plunder	40	110
+0x1ee2520	156	用衆	Muster	40	60
+0x1ee2548	156	縮地	Shrink Earth	40	130
+0x1ee2570	156	占糧	Seize Food	40	120
+0x1ee2598	156	絶道	Cut Roads	40	110
+0x1ee25c0	156	折衝	Mediation	40	80
+0x1ee25e8	156	封印	Sealed	40	40
+0x1ee2610	156	求財	Seek Wealth	40	100
+0x1ee2638	156	無策	Null	40	40
+0x1ee2660	156	遠望	Far Sight	40	80
+0x1ee2688	156	伏兵	Ambush	40	80
+0x1ee26b0	156	空城	Empty Fort	40	80
+0x1ee26d8	156	援兵	Reinforce	40	100
+0x1ee2700	156	帰陣	Return	40	80
+0x1ee2728	156	禁出	No Sortie	40	100
+0x1ee2750	156	鼓舞	Rally	40	60
+0x1ee2778	156	連環	Chain	40	90
+0x1ee27a0	156	禁帰	No Return	40	100
+0x1ee27c8	156	毒泉	Poison Spring	40	120
+0x1ee27f0	156	名工	Craftsman	40	120
+0x1ee2818	156	烏合	Rabble	40	80
+0x1ee2840	156	忘技	Forget Tactic	40	110
+0x1ee2868	156	封都	City Lock	40	110
+0x1ee2958	157	偽報	False Report	40	140
+0x1ee2980	157	穴攻	Tunnel	40	60
+0x1ee29a8	157	采配	Command	40	110
+0x1ee29d0	157	治癒	Healing	40	70
+0x1ee29f8	157	捕縛	Captured	40	100
+0x1ee2ae8	158	求賢	Seek Talent	40	95
+0x1ee2b10	158	離間	Discord	40	65
+0x1ee2b38	158	収奪	Plunder	40	67
+0x1ee2b60	158	用衆	Muster	40	60
+0x1ee2b88	158	縮地	Shrink Earth	40	103
+0x1ee2bb0	158	占糧	Seize Food	40	87
+0x1ee2bd8	158	絶道	Cut Roads	40	87
+0x1ee2c00	158	折衝	Mediation	40	84
+0x1ee2c28	158	封印	Sealed	40	54
+0x1ee2c50	158	求財	Seek Wealth	40	100
+0x1ee2c78	158	毒泉	Poison Spring	40	111
+0x1ee2ca0	158	名工	Craftsman	40	85
+0x1ee2cc8	158	烏合	Rabble	40	61
+0x1ee2cf0	158	忘技	Forget Tactic	40	108
+0x1ee2d18	158	封都	City Lock	40	81
+0x1ee2e08	159	編集	Edit	40	50
+0x1ee3a00	310	陳情	Petitions	240	240
+0x1ee3a28	310	負傷の危険	Risk of Injury	100	130
+0x1ee3a50	310	修得特技	Skills Learned	80	130
+0x1ee3a78	310	名声	Fame	40	60
+0x1ee3aa0	310	費用	Cost	90	90
+0x1ee3ac8	310	上昇能力	Raised Ability	80	130
+0x1ee3af0	310	必要能力	Required Abilities	80	160
+0x1ee3f68	312	官爵	Title	80	290
+0x1ee3f90	312	読み	Reading	120	0
+0x1ee3fb8	312	位階	Rank	40	60
+0x1ee3fe0	312	武将	Officer	80	120
+0x1ee4008	312	統率	LDR	40	60
+0x1ee4030	312	武力	WAR	40	70
+0x1ee4058	312	政治	POL	40	60
+0x1ee4080	312	知力	INT	40	60
+0x1ee40a8	312	必要名声	Fame Needed	80	130
+0x1ee40d0	312	勢力	Force	140	140
+0x1ee40f8	312	指揮兵力	Command Troops	80	160
+0x1ee4170	312	就任条件	Requirements	500	500
+0x1ee4198	312	君主限定	Ruler Only	80	110
+0x1ee4618	319	都市	City	50	50
+0x1ee4640	319	施設	Facility	50	80
+0x1ee4668	319	武将	Officer	50	70
+0x1ee4690	319	成果	Results	50	80
+0x1ee46b8	319	都市	City	40	50
+0x1ee46e0	319	金	Gold	60	60
+0x1ee4708	319	兵糧	Food	60	60
+0x1ee4730	319	兵力	Troops	60	70
+0x1ee4758	319	投石	Catapult	40	90
+0x1ee4780	319	衝車	Ram	40	60
+0x1ee47a8	319	名声	Fame	40	60
+0x1ee47d0	319	重装	Heavy Armor	60	130
+0x1ee47f8	319	大盾	Great Shield	60	120
+0x1ee4820	319	虎鎧	Tiger Armor	60	120
+0x1ee4848	319	戦車	Chariot	60	80
+0x1ee4870	319	連弩	Repeating Crossbow	60	180
+0x1ee4ce8	321	特技	Skill	40	100
+0x1ee4d10	321	読み	Reading	60	0
+0x1ee4d38	321	説明	Description	600	600
+0x1ee4d60	321	説明	Description	200	200
+0x1ee4e18	323	戦法	Tactic	100	170
+0x1ee4e40	323	読み	Reading	140	0
+0x1ee4e68	323	説明	Description	480	480
+0x1ee4e90	323	消費采配	Command Cost	80	140
+0x1ee4eb8	323	範囲	Area	60	60
+0x1ee4ee0	323	範囲種類	Area Type	80	100
+0x1ee4f08	323	範囲縦半径	Area Height	100	110
+0x1ee4f30	323	範囲横半径	Area Width	100	110
+0x1ee4f58	323	範囲距離	Area Distance	80	130
+0x1ee4f80	323	統率	LDR	40	60
+0x1ee4fa8	323	武力	WAR	40	70
+0x1ee4fd0	323	戦闘力	Combat Power	60	130
+0x1ee4ff8	323	防御	Defense	40	80
+0x1ee5020	323	機動力	Mobility	60	90
+0x1ee5048	323	戦意	Morale	40	70
+0x1ee5070	323	兵力	Troops	40	70
+0x1ee5098	323	基礎効果時間	Base Duration	120	130
+0x1ee50c0	323	効果時間係数	Duration Factor	120	140
+0x1ee50e8	323	ダメージ系統	Damage Type	240	240
+0x1ee5110	323	挟撃無効	Immune to Pincer	80	160
+0x1ee5138	323	継続	Continue	40	90
+0x1ee51b0	323	編集	Edit	40	50
+0x1ee55f0	326	技法	Technique	80	180
+0x1ee5618	326	読み	Reading	140	0
+0x1ee5640	326	系統	Line	40	120
+0x1ee5668	326	費用	Cost	60	60
+0x1ee56b8	326	必要技法	Technique Needed	100	170
+0x1ee56e0	326	説明	Description	600	600
+0x1ee5708	326	状況	Situation	60	90
+0x1ee5730	326	難易度	Difficulty	60	90
+0x1ee5758	326	固有	Unique	40	80
+0x1ee57a8	326	心証	Favor	80	80
+0x1ee57d0	326	成功見込	Chance	80	80

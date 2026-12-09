@@ -1,0 +1,34 @@
+# Game executables: Koei's code (unpacked copy, test builds) - rebuildable, never shared
+*.exe
+work/
+
+# Koei's files: extracted game data, backups, text dumps (regenerate locally with the tools; never published)
+extract/
+backup/
+dumps/
+
+# Built game files
+*.s12
+*.LZP
+*.lzp
+*.g1t
+out/PK/
+
+# Release packages go under GitHub Releases, not in the repo.
+# Only the source code of the current release is kept.
+release/*
+!release/San12WPK_EN_Patch_1.0/
+release/San12WPK_EN_Patch_1.0/*
+!release/San12WPK_EN_Patch_1.0/source/
+
+# Leftovers from development, not part of the patch
+mock/
+tools/title_logo.py
+tools/rtk12_dev.ps1
+
+# System / Python clutter
+__pycache__/
+*.pyc
+*.so
+Thumbs.db
+desktop.ini

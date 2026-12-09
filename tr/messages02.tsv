@@ -1,0 +1,69 @@
+id	part	en
+595	0	* Punishing a Patrol Office officer loses that facility's fame effect
+641	0	There are no cities you can attack.
+642	0	No officers are available to sortie.
+643	0	A sortie needs at least {V1} food.
+644	0	A sortie needs at least {V1} troops.
+645	0	You cannot sortie because of the enemy's "{V1}".
+646	0	There are no cities or forces to ask for reinforcements.
+647	0	An army has already been sent to that city.
+648	0	You cannot attack: you are allied with its ruling force.
+649	0	You cannot attack: you have a truce with its ruling force.
+650	0	Breaking {V1}'s request to attack {V2}|will greatly lower your fame.|Is that all right?
+651	0	{25}{32}No officers are available to sortie.
+651	1	{25}{33}There is not enough food to sortie.
+651	2	{25}{34}There are not enough troops to sortie.
+651	3	{25}{35}You are allied or at truce with {V1}.
+651	4	This city cannot send reinforcements.
+652	0	{25}{32}No officers are available to sortie.
+652	1	{25}{33}There is not enough food to sortie.
+652	2	{25}{34}There are not enough troops to sortie.
+652	3	{25}{35}You are allied or at truce with {V1}.
+652	4	{25}{36}You cannot sortie because of "{V1}".
+652	5	This city cannot send reinforcements.
+653	0	You cannot ask because of the enemy's "{V1}".
+654	0	Reinforcements are requested automatically from coalition members.
+655	0	The target is an empty city; reinforcements cannot be requested.
+656	0	Reinforcements cannot take reserves.
+657	0	There are no troops or food left.
+658	0	A unit needs at least {V1} troops.
+659	0	Not enough equipment.
+660	0	{25}{30}Basic spear unit|Slow, but good demolition
+660	1	{25}{31}Basic cavalry unit|Fast, but poor demolition
+660	2	{25}{32}Basic archer unit|Can attack from range
+660	3	{25}{33}Very high defense|and demolition
+660	4	{25}{34}Ranged attacks with|high demolition
+660	5	{25}{35}Stronger than Light Spear|but less mobile
+660	6	{25}{36}Stronger than Light Cavalry|but less mobile
+660	7	{25}{37}Stronger than Light Bow|but less mobile
+660	8	{25}{38}Tougher than Heavy Spear|Hits, moves like Light Spear
+660	9	{25}{39}Better than Light Cavalry|in all but mobility
+660	10	{25}{31}{30}Area attacks on|everything around it
+660	11	{25}{31}{31}Fast ranged attacks and|a strong special attack
+660	12	{25}{31}{32}Tribal unit that can|attack from range
+660	13	{25}{31}{33}Tribal unit with good|defense and mobility
+660	14	{25}{31}{34}Tribal: strong special attack|and area attacks
+660	15	{25}{31}{35}Tribal unit: area attacks|and high demolition
+660	16	{25}{31}{36}Mobile tribal unit with|a strong special attack
+660	17	{25}{31}{37}Mobile tribal unit with|poison arrow attacks
+660	18	A versatile unit useful|in many situations
+661	0	There are no Rams.
+662	0	There are no Catapults.
+663	0	You have not requested reinforcements.|Is that all right?
+664	0	Some of the officers are assigned to facilities.|Development, research and production will stop.|Is that all right?
+665	0	Some of the officers are assigned to facilities.|You will lose income from those facilities.|Is that all right?
+666	0	No reserves have been set. If your HQ is attacked|you lose, and units cannot sortie again.|Is that all right?
+667	0	With this army, food will drop below {V1}.|Are you sure?
+668	0	The Plot Office will be left without officers,|and the active {V1} will lose its effect.|Are you sure?
+669	0	Sortieing will count as breaking {V1}'s request,|and your fame will fall.|Are you sure?
+670	0	{V1} will be left without officers,|defenseless against enemy invasion.|Are you sure?
+671	0	{V1} will be left without troops,|defenseless against enemy invasion.|Are you sure?
+672	0	Call off the reinforcements.|Is that all right?
+682	0	Because of {V1}'s city technology,|reserves are limited to {V2}.
+683	0	No officers can be made adviser.
+691	0	{V1} is an allied city,|so the invasion is called off.
+692	0	{V2} of {V1}|has begun an invasion|of our {V3}!
+693	1	{V2} of {V1}|has begun an invasion|of the empty city {V3}.
+697	0	Up to {V1} units can be sent as reinforcements.
+698	0	{V1} belongs to a delegated district,|so its army will be organized automatically.|Is that all right?
+699	0	Call off the reinforcements.|Breaking your promise will lower|your fame by {V1}. Is that all right?

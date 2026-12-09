@@ -1,0 +1,28 @@
+file	id	en
+01	179	Sets the game's difficulty.|The computer gets tougher from "Beginner" to "Intermediate" to "Advanced".
+01	180	Sets how easily officers die in battle and in duels.|"Off": historical and created officers never die.|"Standard": officers die at a moderate rate.|"Many": officers die frequently.
+01	181	Sets how women such as Diaochan appear in the game.|"As Officers": Diaochan, Daqiao, Lady Zhen and all other women appear as officers.|"Events Only": they appear only as event characters, like Sima Hui.|Created female officers and Zhurong always appear as officers.
+01	182	Sets whether historical events occur.|"On": historical events occur.|"Off": only events needed for play, such as title appointments, occur.|"On" cannot be chosen for fictional scenarios such as Heroes Gather.
+01	183	Sets whether new officers can be promoted.|"On": you can promote officers and employ fictional officers.|"Off": no promotions, and fictional officers cannot be employed.
+01	184	Sets whether you watch battles between other forces.|"Ask to Watch": you are asked whenever a battle occurs.|"Ask for Delegated": you are asked only when a delegated corps fights.|"Results Only": battles are not shown, only their results.
+01	185	Sets officer lifespans. "Historical" follows history; officers who historically died in battle or were executed may live past their real death year. "Long" makes lifespans longer overall. "Off" means no officer dies of old age. Only "Off" can be chosen for fictional scenarios such as Heroes Gather.
+01	186	Sets where officers appear.|"Historical": free officers appear in their historical cities, as set for each scenario.|"Fictional": the city where each officer appears is randomized.|Created officers always appear in the city set for them.
+01	187	Sets whether the basic rules of strategy are explained.|"On": rule tips are shown on the main screen and when using commands. (Each tip is shown only once per game.)|"Off": no tips are shown.
+01	188	Sets the amount of gold income.|"More for Own Force": only your force earns more gold.|"More for Others": only other forces earn more gold.|"More": every force earns more gold.
+01	189	Sets the amount of food income.|"More for Own Force": only your force harvests more food.|"More for Others": only other forces harvest more food.|"More": every force harvests more food.
+01	190	Sets the number of troops gained by recruiting.|"More for Own Force": only your force recruits more troops.|"More for Others": only other forces recruit more troops.|"More": every force recruits more troops.
+01	191	Sets whether items made with Register New Item appear.|"Appear": the item appears in the game, held by its owner, once that officer has appeared.|The item does not appear if its owner is dead or not set, or with "Do Not Appear".
+01	192	Sets whether changes made in Edit Officers and Edit Tactics are used.|"Both": both kinds of changes are used.|"Officers Only" / "Tactics Only": only the chosen kind is used.|"Neither": no changes are used.
+01	193	Sets whether forces, cities, officers, etc. can be edited during play.|"On": editing is available during play.|"Off": editing is not available during play.|This setting cannot be changed during play.
+01	194	Sets whether troop numbers are shown on the main screen.|"On": each city's troops are shown on its map marker, in thousands.|"Off": troop numbers are not shown.
+01	195	Sets the control type.|"Mouse": controls work with the mouse only.|"Touch": controls are suited to touch input.
+01	196	Sets how tactics and duels are shown in battle.|"Simple Tactics": tactics use short effects and time does not stop.|"Simple Duels": duels use short effects and cannot be controlled.|"Simple Battles": both tactics and duels are simplified.
+01	197	Sets the scrolling speed of the battle map.|"Slow": the screen scrolls slower than normal.|"Fast": the screen scrolls faster than normal.
+01	198	Sets whether the game pauses while you give orders to units in battle.|"No": the battle keeps running while a unit is selected.|"Yes": the battle pauses while a unit is selected.
+01	199	Sets whether the computer commands your units in battle.|"No": you control your units.|"Yes": the computer controls them, but you can still give orders; once an order is carried out, the computer takes over again.
+01	200	Sets the screen size. Larger sizes show a bigger picture but make the game run slower.
+01	201	Sets how fast messages are shown.|"Stop": messages stay until you click.
+01	202	Sets whether movies are played.|"OFF": no movies are played, and gambits etc. use short effects.
+01	203	Sets the music volume.|Move the slider: 0 is the lowest, 100 the highest.
+01	204	Sets the sound effects volume.|Move the slider: 0 is the lowest, 100 the highest.
+01	205	Sets the voice volume.|Move the slider: 0 is the lowest, 100 the highest.

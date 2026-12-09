@@ -1,0 +1,18 @@
+T={
+0:'Other Settings',1:'Intercepting Reinforcements',2:'Intercepting Main Army',3:'Invading Reinforcements',4:'Invading Main Army',
+5:'Battle: Eight Trigrams',6:'Battle: Great Wall',7:'Battle: Mountains',8:'Battle: River Crossing',9:'Battle: Plains',
+52:'Force',53:'Stratagem',54:'Reserves',55:'Officer',56:'Troops',57:'Unit Type',58:'Reset',59:'Tribes',60:'City Technology',61:'Adviser',
+62:'Tiger Cavalry',63:'Subjugation',
+65:'x%d.%d',66:'Duration',67:'Area of Effect',68:'Command Cost',69:'Power',70:'Defense Down',71:'Demolition Down',72:'Attack Down',
+73:'Combat Power Down',74:'INT Down',75:'WAR Down',76:'LDR Down',77:'Recovery',78:'Vision Change',79:'Range Change',80:'Mobility Change',
+81:'Defense Up',82:'Demolition Up',83:'Attack Up',84:'Combat Power Up',85:'Area Up',86:'Enhance',87:'Edit 3',88:'Edit 2',89:'Edit 1',
+90:'Hindrance',91:'Defense',92:'Development',93:'Special',94:'(Plot Office %3d/%3d)',95:'Stratagem Pts Gain',
+96:'\\e[%dx%d\\e[0x(%d/mo.)',97:'Unavailable',98:'Raiding',99:'Preparing Raid',100:'Available',101:'Buy Food',102:'Hire Troops',
+103:'Withdraw Army',104:'Raid City',105:'Army Location',106:'Army Troops',107:'All Cities',108:'Sealed',109:'Lost',110:'Battle Use',
+111:'Against Others',112:'Own Force',113:'No Defense',114:'Defended',115:'Defense Plan',116:'Stratagem Success',117:'Stratagem Pts Left',
+118:'%s　Stratagem Pts',119:'Unassigned',120:'Item Edit',121:'Corps Edit',122:'Force Edit',123:'City Edit',124:'Defense Success',
+125:'* Fame excluding items',126:'Base Fame',127:'Disliked',128:'Liked',129:'Arms',130:'Description',131:'Exclusive',
+132:'Han River Basin',133:'Huai River Basin',134:'Lower Yangtze',135:'Middle Yangtze',136:'Upper Yangtze',137:'Lower Yellow River',
+138:'Wei River Basin',139:'Liao and Ru Rivers',140:'Eight Trigrams',141:'Great Wall',142:'Mountains',143:'Marsh',144:'Plains',
+145:'Very High',156:'Item 2',157:'Item 1',158:'User Registration',159:'Special Edition 2',
+}

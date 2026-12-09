@@ -1,0 +1,401 @@
+rec	jp	surname	given
+0	愛		Ai
+1	安	An	An
+2	伊	Yi	
+3	威		Wei
+4	異		Yi
+5	維		Wei
+6	郁	Yu	Yu
+7	尹	Yin	
+8	允		Yun
+9	胤		Yin
+10	殷	Yin	Yin
+11	于	Yu	
+12	宇		Yu
+13	雲		Yun
+14	衛	Wei	
+15	英		Ying
+16	瑛		Ying
+17	栄		Rong
+18	嬰		Ying
+19	盈		Ying
+20	越		Yue
+21	袁	Yuan	
+22	閻	Yan	
+23	燕	Yan	Yan
+24	媛		Yuan
+25	婉		Wan
+26	艶		Yan
+27	延		Yan
+28	衍		Yan
+29	淵		Yuan
+30	援		Yuan
+31	王	Wang	
+32	鴎	Ou	
+33	応		Ying
+34	横		Heng
+35	温	Wen	Wen
+36	恩		En
+37	花	Hua	Hua
+38	何	He	He
+39	華	Hua	Hua
+40	賈	Jia	
+41	和	He	He
+42	霞		Xia
+43	嘉		Jia
+44	賀	He	He
+45	娥		E
+46	雅		Ya
+47	郭	Guo	
+48	霍	Huo	
+49	恪		Ke
+50	楽	Yue	Le
+51	岳	Yue	Yue
+52	関	Guan	
+53	簡	Jian	
+54	韓	Han	
+55	甘	Gan	
+56	管	Guan	
+57	環		Huan
+58	幹		Gan
+59	桓		Huan
+60	侃		Kan
+61	顔	Yan	Yan
+62	紀	Ji	Ji
+63	姫	Ji	Ji
+64	喜		Xi
+65	煕		Xi
+66	毅		Yi
+67	機		Ji
+68	魏	Wei	
+69	儀		Yi
+70	義		Yi
+71	儀		Yi
+72	菊		Ju
+73	吉	Ji	Ji
+74	丘	Qiu	Qiu
+75	邱	Qiu	
+76	休		Xiu
+77	牛	Niu	
+78	許	Xu	
+79	拠		Ju
+80	魚	Yu	
+81	姜	Jiang	
+82	鞏	Gong	
+83	橋	Qiao	
+84	杏		Xing
+85	匡		Kuang
+86	享		Xiang
+87	恭		Gong
+88	嬌		Jiao
+89	矯		Jiao
+90	業		Ye
+91	玉		Yu
+92	金	Jin	Jin
+93	琴		Qin
+94	訓		Xun
+95	勲		Xun
+96	荊	Jing	
+97	恵		Hui
+98	慧		Hui
+99	経		Jing
+100	瑩		Ying
+101	景		Jing
+102	珪		Gui
+103	卿		Qing
+104	慶		Qing
+105	桂		Gui
+106	霓		Ni
+107	闕	Que	
+108	月		Yue
+109	娟		Juan
+110	謙		Qian
+111	賢		Xian
+112	建		Jian
+113	憲		Xian
+114	騫		Qian
+115	阮	Ruan	
+116	厳	Yan	Yan
+117	妍		Yan
+118	玄		Xuan
+119	胡	Hu	
+120	扈	Hu	
+121	顧	Gu	
+122	辜	Gu	
+123	固		Gu
+124	虎		Hu
+125	呉	Wu	
+126	伍	Wu	
+127	高	Gao	Gao
+128	江	Jiang	Jiang
+129	孔	Kong	
+130	康	Kang	Kang
+131	侯	Hou	
+132	黄	Huang	
+133	項	Xiang	
+134	洪	Hong	Hong
+135	香		Xiang
+136	興		Xing
+137	弘		Hong
+138	貢		Gong
+139	皓		Hao
+140	昂		Ang
+141	紘		Hong
+142	晃		Huang
+143	宏		Hong
+144	巧		Qiao
+145	虹		Hong
+146	紅		Hong
+147	国	Guo	Guo
+148	左	Zuo	
+149	莎		Sha
+150	蔡	Cai	
+151	柴	Chai	
+152	崔	Cui	
+153	采		Cai
+154	彩		Cai
+155	索	Suo	Suo
+156	珊		Shan
+157	粲		Can
+158	史	Shi	
+159	施	Shi	Shi
+160	士	Shi	
+161	芝		Zhi
+162	時	Shi	
+163	質		Zhi
+164	謝	Xie	
+165	車	Che	
+166	芍		Shao
+167	朱	Zhu	
+168	珠		Zhu
+169	寿		Shou
+170	周	Zhou	Zhou
+171	秀		Xiu
+172	修		Xiu
+173	繍		Xiu
+174	秋		Qiu
+175	綉		Xiu
+176	充		Chong
+177	柔		Rou
+178	宿	Su	Su
+179	祝	Zhu	Zhu
+180	菽		Shu
+181	淑		Shu
+182	粛		Su
+183	濬		Jun
+184	俊		Jun
+185	峻		Jun
+186	春		Chun
+187	荀	Xun	
+188	遵		Zun
+189	順		Shun
+190	詢		Xun
+191	緒		Xu
+192	徐	Xu	
+193	焦	Jiao	
+194	蕭	Xiao	
+195	葉	Ye	
+196	蒋	Jiang	
+197	向	Xiang	
+198	鍾	Zhong	
+199	尚	Shang	Shang
+200	椒		Jiao
+201	昭		Zhao
+202	紹		Shao
+203	承		Cheng
+204	松		Song
+205	翔		Xiang
+206	祥		Xiang
+207	勝		Sheng
+208	晶		Jing
+209	常	Chang	Chang
+210	続		Xu
+211	寔		Shi
+212	申	Shen	
+213	秦	Qin	Qin
+214	甄	Zhen	
+215	辛	Xin	
+216	審	Shen	
+217	沈	Shen	Shen
+218	進		Jin
+219	震		Zhen
+220	信		Xin
+221	真		Zhen
+222	慎		Shen
+223	任	Ren	Ren
+224	仁		Ren
+225	任		Ren
+226	翠		Cui
+227	遂		Sui
+228	蕊		Rui
+229	瑞		Rui
+230	鄒	Zou	
+231	嵩		Song
+232	成	Cheng	Cheng
+233	菁		Jing
+234	靖		Jing
+235	政		Zheng
+236	盛		Sheng
+237	清		Qing
+238	静		Jing
+239	青		Qing
+240	石	Shi	
+241	績		Ji
+242	薛	Xue	
+243	雪		Xue
+244	銭	Qian	
+245	宣	Xuan	Xuan
+246	鮮		Xian
+247	遷		Qian
+248	潜		Qian
+249	嬋		Chan
+250	蝉		Chan
+251	全	Quan	Quan
+252	然		Ran
+253	蘇	Su	
+254	素		Su
+255	宋	Song	
+256	曹	Cao	
+257	曽	Zeng	
+258	則		Ze
+259	孫	Sun	
+260	娜		Na
+261	戴	Dai	
+262	泰		Tai
+263	岱		Dai
+264	黛		Dai
+265	沢		Ze
+266	達		Da
+267	譚		Tan
+268	端		Duan
+269	丹		Dan
+270	段	Duan	
+271	雉		Zhi
+272	忠		Zhong
+273	疇		Chou
+274	張	Zhang	
+275	趙	Zhao	
+276	晁	Chao	
+277	超		Chao
+278	直		Zhi
+279	陳	Chen	
+280	珍		Zhen
+281	鄭	Zheng	
+282	丁	Ding	
+283	程	Cheng	
+284	悌		Ti
+285	貞		Zhen
+286	典	Dian	Dian
+287	田	Tian	
+288	杜	Du	
+289	鄧	Deng	
+290	唐	Tang	Tang
+291	竇	Dou	
+292	陶	Tao	Tao
+293	董	Dong	
+294	統		Tong
+295	登		Deng
+296	通		Tong
+297	騰		Teng
+298	徳		De
+299	巴	Ba	
+300	覇		Ba
+301	馬	Ma	
+302	裴	Pei	
+303	梅	Mei	Mei
+304	白	Bai	Bai
+305	柏	Bo	
+306	樊	Fan	
+307	潘	Pan	
+308	班	Ban	
+309	范	Fan	
+310	範		Fan
+311	万	Wan	
+312	費	Fei	
+313	菲		Fei
+314	翡		Fei
+315	糜	Mi	
+316	薇		Wei
+317	弼		Bi
+318	彪		Biao
+319	表		Biao
+320	豹		Bao
+321	苗	Miao	Miao
+322	傅	Fu	
+323	阜		Fu
+324	武	Wu	Wu
+325	芬		Fen
+326	聞	Wen	
+327	文	Wen	Wen
+328	平		Ping
+329	碧		Bi
+330	歩	Bu	
+331	甫		Fu
+332	方	Fang	Fang
+333	法	Fa	
+334	彭	Peng	
+335	鮑	Bao	Bao
+336	芳		Fang
+337	苞		Bao
+338	豊		Feng
+339	封		Feng
+340	奉		Feng
+341	鵬		Peng
+342	宝		Bao
+343	房	Fang	
+344	瑁		Mao
+345	穆	Mu	Mu
+346	墨	Mo	
+347	牧		Mu
+348	勃		Bo
+349	満	Man	Man
+350	密		Mi
+351	毛	Mao	
+352	孟	Meng	Meng
+353	蒙	Meng	Meng
+354	融		Rong
+355	雄		Xiong
+356	裕		Yu
+357	余	Yu	
+358	楊	Yang	Yang
+359	雍	Yong	Yong
+360	姚	Yao	Yao
+361	羊	Yang	
+362	蓉		Rong
+363	耀		Yao
+364	曄		Ye
+365	瑶		Yao
+366	膺		Ying
+367	羅	Luo	
+368	雷	Lei	
+369	蘭		Lan
+370	鸞		Luan
+371	李	Li	
+372	莉		Li
+373	陸	Lu	
+374	劉	Liu	
+375	隆		Long
+376	立		Li
+377	呂	Lu	
+378	梁	Liang	Liang
+379	廖	Liao	Liao
+380	凌	Ling	Ling
+381	涼	Liang	Liang
+382	亮		Liang
+383	良		Liang
+384	緑		Lu
+385	林	Lin	Lin
+386	倫		Lun
+387	琳		Lin
+388	累		Lei
+389	冷	Leng	
+390	麗		Li
+391	怜		Ling
+392	玲		Ling
+393	齢		Ling
+394	連	Lian	Lian
+395	蓮		Lian
+396	魯	Lu	Lu
+397	廬	Lu	
+398	路	Lu	
+399	朗		Lang

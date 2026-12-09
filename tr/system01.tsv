@@ -1,0 +1,74 @@
+id	part	en
+0	0	No officers are available.
+1	0	No officer has been selected to carry this out.
+2	0	No target officer has been selected.
+3	0	No target city has been selected.
+4	0	No target force has been selected.
+5	0	No officer has been selected.
+6	0	Not enough gold.
+7	0	Not enough food.
+8	0	Nothing has been changed.
+9	0	Nothing has been updated.
+10	0	The data has not been saved.|Is that all right?
+11	0	The updated data has not been applied.|Is that all right?
+12	0	You cannot save during the tutorial.
+13	0	This cannot be done during Demo Play.
+14	0	The data will be overwritten.|Is that all right?
+15	0	Overwrite the data in slot {V1}.
+16	0	Save the data to slot {V1}.
+17	0	The data has been saved.
+18	0	Failed to save the data ({V1}).
+19	0	You cannot load during the tutorial.
+20	0	Failed to load the data ({V1}).
+21	0	Return to the Start Menu.|Is that all right?
+22	0	Demo Play is not available during the tutorial.
+23	0	Demo Play is already running.
+24	0	Your force will be handed to the computer.|Is that all right?
+25	0	Quit the game.|Is that all right?
+26	0	Stop Demo Play and choose a force to play.|Is that all right?
+27	0	You will play as {V1}.|Is that all right?
+28	0	As gambits have now been used {V1} times in total,|the bonus officers {V2}, {V3} and {V4}|have been added as Created Officers.
+29	0	As the Officer Encyclopedia now holds over {V1} officers,|the bonus officers {V2}, {V3} and {V4}|have been added as Created Officers.
+30	0	As the Officer Encyclopedia now holds over {V1} officers,|the bonus officers {V2}, {V3} and {V4}|have been added as Created Officers.
+31	0	As every officer is now in the Officer Encyclopedia,|the bonus officers {V1}, {V2} and {V3}|have been added as Created Officers.
+32	0	{V2}, held captive in {V1},|has been released.
+33	0	{25}{31}Because of the alliance with {V1},|{V2}'s Capture Policy|has been changed to "No Attacks".
+33	1	{25}{32}Because of the truce with {V1},|{V2}'s Capture Policy|has been changed to "No Attacks".
+33	2	{25}{33}As no city can attack the target {V1},|{V2}'s Capture Policy|has been changed to "No Attacks".
+33	3	{V1}As the target {V2} has been captured,|{V3}'s Capture Policy|has been changed to "No Attacks".
+33	4	As the target {V1} has fallen to another force,|{V2}'s Capture Policy|has been changed to "No Attacks".
+34	0	{3e}{25}{30}As the route to the destination {V1} has been cut,|{V2}'s Transport Policy|has been changed to "No Transport".
+34	1	As the destination {V1} has fallen to another force,|{V2}'s Transport Policy|has been changed to "No Transport".
+35	0	{V1}'s fame rose by {V2}|and is now {V3}.
+36	0	{V1}'s fame fell by {V2}|and is now {V3}.
+37	0	Automatically raise the pay of officers who want a raise
+38	0	Production of {V2} in {V1}|has been stopped.
+39	0	Development of the gambit "{V2}" in {V1}|has been stopped.
+40	0	Research of the technique "{V2}" in {V1}|has been stopped.
+64	0	{V1} will be the successor.|Is that all right?
+65	0	{V1} will be the successor.|Is that all right?|(You will control a different district.)
+66	0	{V2} has succeeded {V1}|and become ruler.
+67	0	{V2} has replaced {V1}|as viceroy.
+68	0	With no officer to succeed {V1} as viceroy,|{V2}'s district has been dissolved.
+69	0	In {V1}, month {V2},|{V3} has been destroyed.
+70	0	With the fall of {V2}, the anti-{V1} alliance|has served its purpose.
+71	0	Having lost member after member,|the anti-{V1} alliance has finally disbanded.
+72	0	The great heroes have all been called to Heaven,|and with no conqueror to follow them,|the land sinks deeper into chaos...
+73	0	In {V1}, month {V2},|{V3} has unified the land.
+74	0	{25}{30}{V1} is cut off from the ruler's city, {V2},|and its soldiers are growing uneasy.
+74	1	{V1} is cut off from the ruler's city, {V2},|and some of {V3}'s soldiers have fled in fear.
+75	0	{V1}{V2} has become the ruler's city|and is no longer cut off.
+75	1	{V1} is now linked to the ruler's city, {V2},|and is no longer cut off.
+76	0	In {V1}, month {V2}, {V3}|brought the Later Han dynasty to an end.
+77	0	In {V1}, month {V2},|{V3} has taken the Later Han Emperor under his wing.
+1246	0	Tactics Camp
+1247	0	Unit attack/defense up|Can pass units while routed|Gate strength greatly up
+1248	0	Unit attack/defense up|Can pass units while routed|Gate strength greatly up|Unit vision up
+1249	0	Unit attack/defense up|Can pass units while routed|Gate strength greatly up|Unit mobility up
+1250	0	Unit attack/defense up|Can pass units while routed|Gate strength greatly up|Wounded in camp recover
+1251	0	Unit attack/defense up|Can pass units while routed|Unit troops slowly fall
+1252	0	Unit attack/defense up|Can pass units while routed
+1253	0	Support Camp
+1254	0	Spear attack up
+1255	0	Bow attack up
+1256	0	Cavalry attack up

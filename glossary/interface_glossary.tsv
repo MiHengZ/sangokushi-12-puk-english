@@ -1,0 +1,264 @@
+category	japanese	english	short	notes
+Stats	統率	Leadership		RTK X+ abbreviation set
+Stats	武力	War		
+Stats	知力	Intelligence		
+Stats	政治	Politics		
+Stats	魅力	Charisma		
+Stats	能力	Abilities		
+Stats	忠誠	Loyalty		
+Stats	年齢	Age		
+Stats	寿命	Lifespan		settings: Lifespans
+Stats	生年	Born		
+Stats	没年	Died		
+Stats	生没	Lifetime		birth–death years
+Stats	俸禄	Salary		
+Stats	名声	Fame		force reputation (top bar)
+Stats	経験	Experience		
+Stats	身分	Status		
+Stats	所属	Force		force an officer serves
+Stats	所在	Location		
+Stats	官爵	Title		court rank granted to officers
+Stats	位階	Rank		
+Stats	特技	Skill		
+Stats	潜在	Potential		
+Stats	親愛	Liked		officers they like
+Stats	嫌悪	Disliked		
+Stats	血縁	Kin		
+Stats	義兄弟	Sworn Brothers		
+Stats	配偶者	Spouse		
+Stats	父親	Father		
+Stats	母親	Mother		
+Stats	読み	Reading		Japanese pronunciation field
+Stats	姓名	Name		
+Stats	列伝	Biography		
+People	武将	Officer		Koei standard
+People	君主	Ruler		
+People	太守	Prefect		city governor
+People	都督	Viceroy		corps commander
+People	軍師	Strategist		
+People	参軍	Adviser		officer accompanying an army
+People	配下	Subordinate		
+People	現役	Serving		officers in service (city panel)
+People	在野	Free		unaffiliated officers
+People	捕虜	Captive		
+People	新武将	Created Officer		player-made officers
+People	名士	Notable		
+People	義勇兵	Volunteers		
+People	山賊	Bandits		
+People	異民族	Tribes		non-Han peoples
+People	総大将	Commander		
+Forces	勢力	Force		Koei standard
+Forces	自勢力	Own Force		
+Forces	全勢力	All Forces		
+Forces	勢力圏	Territory		
+Forces	勢力名	Force Name		
+Forces	軍団	District		
+Forces	委任軍団	Delegated District		
+Forces	本拠	Capital		
+Forces	国号	State Name		
+Forces	軍勢	Army		
+Forces	主軍	Main Army		
+Forces	援軍	Reinforcements		
+Forces	連合	Coalition		
+Forces	連合軍	Coalition Army		
+Cities	都市	City		
+Cities	大都市	Major City		city size shown in panel (大都市)
+Cities	州都	Provincial Capital		
+Cities	地方	Region		
+Cities	施設	Facility		
+Cities	空地	Empty Lot		map label
+Cities	市場	Market		
+Cities	農園	Farm		
+Cities	兵舎	Barracks		
+Cities	技法所	Academy		where techniques are researched
+Cities	計略府	Plot Office		facility for stratagems
+Cities	巡察局	Patrol Office		
+Cities	求人所	Recruiting Office		officer search facility
+Cities	製造所	Workshop		
+Cities	建設	Build		
+Cities	増築	Expand		
+Cities	建設中	Building		
+Cities	増築中	Expanding		
+Cities	都市技術	City Technology		
+Cities	都市特徴	City Traits		
+Cities	治安	Order		public order
+Cities	防御	Defense		
+Cities	兵力	Troops		
+Cities	総兵力	Total Troops		
+Cities	予備兵	Reserves		
+Cities	傷兵	Wounded		
+Cities	募兵	Recruit	Recruit	troops; 募兵量 = Recruit (fixed by panel width)
+Cities	金	Gold		
+Cities	兵糧	Food		
+Cities	金収入	Gold Income		
+Cities	兵糧収入	Harvest	Harvest	panel label ≤80 px
+Cities	金収支	Gold Balance	Gold +/-	panel label ≤60 px; full term for wider places
+Cities	配属	Assigned		
+Cities	最大	Max		
+Cities	隣接都市	Adjacent City		
+Cities	医療都市	Medical City		
+Military	部隊	Unit		Koei standard
+Military	自部隊	Own Unit		
+Military	出陣	Sortie		
+Military	帰還	Return		
+Military	帰陣	Return to Camp		
+Military	退却	Retreat		
+Military	壊滅	Routed		unit destroyed
+Military	捕縛	Captured		
+Military	討死	Killed in Battle	Battle Deaths	setting label: Battle Deaths
+Military	侵攻	Invasion		
+Military	迎撃	Interception		
+Military	攻撃側	Attackers		
+Military	守備側	Defenders		
+Military	本陣	Headquarters		battle map
+Military	城門	Gate		
+Military	城壁	Wall		
+Military	陣	Camp		battle-map structures
+Military	兵法陣	Tactics Camp		
+Military	強化陣	Fortified Camp		
+Military	中立陣	Neutral Camp		
+Military	兵科	Unit Type		
+Military	兵科相性	Type Matchup		
+Military	系統	Line		e.g. 槍兵系統 Spear line
+Military	槍兵	Spearmen		
+Military	弓兵	Archers		
+Military	騎兵	Cavalry		
+Military	兵器	Siege		
+Military	兵装	Arms		special equipment
+Military	衝車	Ram		
+Military	投石	Catapult		
+Military	連弩	Repeating Crossbow		
+Military	戦象	Elephants		
+Military	藤甲	Rattan Armor		
+Military	大盾	Great Shield		
+Military	重装	Heavy		prefix: 重槍 Heavy Spear etc.
+Military	軽装	Light		prefix: 軽騎 Light Cavalry etc.
+Military	戦法	Tactic		unit special moves
+Military	秘策	Stratagem		RTK12 strategic plans
+Military	秘策Ｐ	Stratagem Points		
+Military	技法	Technique		researched upgrades
+Military	技札	Tech Card		
+Military	手札	Hand		cards held
+Military	采配	Command		battle command points
+Military	采配ポイント	Command Points		
+Military	一騎討ち	Duel		
+Military	伏兵	Ambush		
+Military	火計	Fire Attack		
+Military	突撃	Charge		
+Military	突破	Breakthrough		
+Military	攻城	Siege		
+Military	攻撃	Attack		
+Military	攻撃力	Attack		
+Military	防御力	Defense		
+Military	破壊力	Demolition		damage to gates/walls
+Military	戦闘力	Combat Power		
+Military	機動力	Mobility		
+Military	射程	Range		
+Military	視界	Vision		
+Military	体力	Stamina		
+Military	戦意	Morale		
+Military	指揮兵力	Command Troops		max troops an officer can lead
+Military	状態	Status		
+Military	動揺状態	Shaken		
+Military	潰走状態	Routed		
+Military	被挑発状態	Provoked		
+Military	憤怒状態	Enraged		
+Military	伏兵状態	Hidden		
+Military	封印	Sealed		
+Military	効果	Effect		
+Military	効果範囲	Area of Effect		
+Military	効果時間	Duration		
+Military	威力	Power		
+Military	範囲	Area		
+Military	地形	Terrain		
+Military	勝利	Victory		
+Military	敗北	Defeat		
+Military	引分	Draw		
+Diplomacy	外交	Diplomacy		command menu
+Diplomacy	同盟	Alliance		
+Diplomacy	停戦	Truce		
+Diplomacy	交渉	Negotiation		
+Diplomacy	貢物	Tribute		
+Diplomacy	勧告	Demand Surrender		
+Diplomacy	心証	Favor		attitude toward a force
+Diplomacy	信用	Trust		
+Diplomacy	同盟期間	Alliance Term		
+Diplomacy	停戦期間	Truce Term		
+Diplomacy	異民族外交	Tribal Diplomacy		
+Commands	軍事	Military		command bar
+Commands	人材	Personnel		command bar
+Commands	賞罰	Rewards		command bar (reward/punish)
+Commands	進行	Proceed		ends the turn
+Commands	内政	Domestic		
+Commands	登用	Employ		recruit an officer
+Commands	探索	Search		
+Commands	追放	Dismiss		
+Commands	処罰	Punish		
+Commands	処断	Judge		captive handling
+Commands	解放	Release		
+Commands	加増	Raise Salary		
+Commands	昇格	Promote		
+Commands	降格	Demote		
+Commands	授与	Grant		
+Commands	没収	Confiscate		
+Commands	献策	Proposals		advisers' suggestions
+Commands	軍議	Council		
+Commands	陳情	Petitions		
+Commands	命令	Orders		
+Commands	方針	Policy		
+Commands	輸送	Transport		
+Commands	移動	Move		
+Commands	巡察	Patrol		
+Commands	研究	Research		
+Commands	開発	Develop		
+Commands	製造	Produce		
+Commands	合成	Combine		
+Commands	編制	Organize		
+Commands	武将抜擢	Promotions		setting; meaning: raising unknown officers
+Interface	決定	OK		
+Interface	戻る	Back		
+Interface	中止	Cancel		
+Interface	取消	Cancel		
+Interface	確認	Confirm		
+Interface	選択	Select		
+Interface	変更	Change		
+Interface	編集	Edit		
+Interface	一覧	List		
+Interface	情報	Info		
+Interface	説明	Description		
+Interface	全て	All		
+Interface	自動	Auto		
+Interface	最小	Min		
+Interface	初期化	Reset		
+Interface	再生	Play		
+Interface	停止	Stop		
+Interface	速い	Fast		
+Interface	遅い	Slow		
+Interface	通常	Normal		
+Interface	標準	Standard		
+Interface	あり	On		also "Yes/Present" in lists
+Interface	なし	Off		also "None" in lists
+Interface	メイン	Main		
+Interface	ヘルプ	Help		
+Interface	実績	Achievements		
+Interface	名鑑	Encyclopedia		
+Interface	武将名鑑	Officer Encyclopedia		
+Interface	環境設定	Options		
+Interface	セーブ	Save		
+Interface	ロード	Load		
+Interface	史実	Historical		
+Interface	仮想	Fictional		
+Events	疫病	Plague		
+Events	イナゴ	Locusts		
+Events	豊作	Good Harvest		
+Events	洪水	Flood		
+Events	災害	Disaster		
+Events	病死	Died of Illness		
+Events	死亡	Death		
+Items	名品	Item		treasures that officers carry; same word everywhere
+Items	新名品	New Item	New Items	settings label (plural there)
+Items	名馬	Famous Horse		
+Items	玉璽	Imperial Seal		
+Items	兵書	Military Text		item type: treatises on warfare
+Items	史書	Historical Text		item type: histories and chronicles
+Items	経書	Classical Text		item type: Confucian classics

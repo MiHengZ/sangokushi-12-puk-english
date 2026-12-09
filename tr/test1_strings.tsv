@@ -1,0 +1,89 @@
+﻿va	japanese	english
+0x1e56b68	セーブ	Save
+0x1e56b60	ロード	Load
+0x1e56b54	環境設定	Options
+0x1e56de4	戦闘演習	Battle Practice
+0x1e56b2c	実績	Achievements
+0x1e56df0	ヘルプ	Help
+0x1e56b40	スタートメニュー	Start Menu
+0x1e56b34	デモプレイ	Demo Play
+0x1e56dd8	ゲーム終了	Quit Game
+0x1e56e24	編集	Edit
+0x1e57050	ゲーム設定	Game Settings
+0x1e5733c	ゲーム設定１	Game Settings 1
+0x1e5732c	ゲーム設定２	Game Settings 2
+0x1e5731c	ゲーム設定３	Game Settings 3
+0x1e5730c	戦闘環境設定	Battle Settings
+0x1e572fc	システム設定	System Settings
+0x1e57040	担当勢力：%s	Your Force: %s
+0x1e4bd74	難易度	Difficulty
+0x1e4bdb0	初級	Beginner
+0x1e4bdb8	中級	Intermediate
+0x1e4bdc0	上級	Advanced
+0x1e57778	寿命	Lifespans
+0x1e572f4	女性	Women
+0x1e572e8	登場都市	Officer Cities
+0x1e572d8	歴史イベント	Hist. Events
+0x1e58400	討死	Battle Deaths
+0x1e572cc	武将抜擢	Promotions
+0x1e57214	新名品	New Items
+0x1e571f8	ゲーム中編集	Edit in Game
+0x1e57208	編集反映	Apply Edits
+0x1e572c0	戦略解説	Strategy Tips
+0x1e572ac	兵力情報	Troop Info
+0x1e572b8	金収入	Gold Income
+0x1e572a0	他国の戦闘	Other Battles
+0x1e57294	操作タイプ	Controls
+0x1e57284	スクロール速度	Scroll Speed
+0x1e57274	選択中の停止	Pause on Select
+0x1e57268	戦闘演出	Battle Effects
+0x1e5725c	画面モード	Screen Mode
+0x1e5724c	メッセージ速度	Message Speed
+0x1e57240	ムービー	Movies
+0x1e57234	ＢＧＭ音量	Music Volume
+0x1e57228	効果音音量	Sound Volume
+0x1e5721c	ボイス音量	Voice Volume
+0x1e58c94	なし	Off
+0x1e58acc	あり	On
+0x1e571f0	史実	Historical
+0x1e571c0	仮想	Fictional
+0x1e571e8	長寿	Long
+0x1e571d8	武将として登場	As Officers
+0x1e571c8	イベントのみ	Events Only
+0x1e571b4	登場する	Appear
+0x1e571a8	登場しない	Do Not Appear
+0x1e5719c	両方反映	Both
+0x1e5718c	武将のみ反映	Officers Only
+0x1e5717c	戦法のみ反映	Tactics Only
+0x1e5716c	両方反映なし	Neither
+0x1e57164	標準	Standard
+0x1e5715c	多い	Many
+0x1e57134	多め	More
+0x1e5714c	自勢力のみ多め	More for Own Force
+0x1e5713c	他勢力のみ多め	More for Others
+0x1e57124	観戦するか選択	Ask to Watch
+0x1e57110	委任軍団のみ選択	Ask for Delegated
+0x1e57100	結果のみ表示	Results Only
+0x1e570f4	マウス準拠	Mouse
+0x1e570e8	タッチ準拠	Touch
+0x1e570e0	速い	Fast
+0x1e570d8	遅い	Slow
+0x1e570a0	停止	Stop
+0x1e570a8	戦闘演出簡易	Simple Battles
+0x1e570b8	一騎討ち簡易	Simple Duels
+0x1e570c8	戦法演出簡易	Simple Tactics
+0x1e57090	ＯＮ	On
+0x1e57098	ＯＦＦ	Off
+0x1e5705c	%6d X %4d ウィンドウ	%6d x %4d Window
+0x1e57074	%6d X %4d フルスクリーン	%6d x %4d Full Screen
+0x1e57d88	兵糧収入	Harvest
+0x1e58190	募兵量	Recruit
+0x1e57c5c	通常	Normal
+0x1e58a14	普通	Normal
+0x1e29efc	しない	No
+0x1e29ef4	する	Yes
+0x1e58608	変更	Change
+0x1e58c3c	最小	Min
+0x1e58c44	最大	Max
+0x1e58c7c	戻る	Back
+0x1e58c8c	決定	OK

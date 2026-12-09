@@ -1,0 +1,178 @@
+file	id	en
+02	182	Lord {02}{0a}2, your orders?
+02	183	Develop a gambit
+02	184	Call for gambit proposals
+02	185	Use a gambit
+02	186	Cancel an active gambit
+02	187	Sortie or transport
+02	188	Send troops against an enemy city
+02	189	Transport supplies to another city
+02	190	Subjugate the tribes in the city
+02	191	Move officers
+02	192	Move officers to another city
+02	193	Summon officers from other cities
+02	194	Send envoys to other forces or tribes
+02	195	Send a diplomatic envoy to another force
+02	196	Send a diplomatic envoy to a tribe
+02	197	There are no tribes to negotiate with
+02	198	Reward or punish officers
+02	199	Grant or confiscate items
+02	200	Raise your officers' salaries
+02	201	Appoint or remove titles
+02	202	Execute, dismiss or release
+02	203	Organize and command delegated corps
+02	204	Create a delegated corps
+02	205	Change the cities delegated to a corps
+02	206	Set the policy of a delegated corps
+02	207	End your orders and advance the turn
+02	208	Only possible in your own corps' cities
+02	209	Choose the force to target with the gambit
+02	210	Seal Plan cannot be used on a force using Seal Plan
+02	214	There is no city to move to
+02	215	There are no results
+05	1785	End the scenario opening?|Are you sure?
+02	1001	End without sending reinforcements?|Are you sure?
+02	1002	You cannot create any more corps
+02	1003	There are no cities that can be delegated
+02	1004	There are no officers in the cities that can be delegated
+02	1005	Create a new delegated corps
+02	1006	No cities have been chosen for the corps
+02	1007	There are no cities that can be targeted
+02	1008	There are no cities to transport to
+02	1009	No cities to delegate have been chosen
+02	1010	There is no viceroy to entrust the corps to
+02	1011	Add this city to the new corps
+02	1012	Leave city conquest to the viceroy
+02	1013	Choose a city as the conquest target
+02	1014	Forbid city conquest
+02	1015	Leave transport to the viceroy
+02	1016	Choose a city as the transport target
+02	1017	Forbid transport
+02	1018	Create the corps
+02	1020	There are no corps to organize
+02	1021	Change which corps a city belongs to
+02	1022	{02}{0a}2 District will be disbanded and its cities|will join {02}{0b}2 District.|Is that all right?
+02	1023	Change which corps a city belongs to
+02	1024	There are no corps to give a policy to
+02	1025	Nothing has been changed
+02	1026	Your changes will not be saved.|Is that all right?
+02	1027	Choose a corps to give a policy to
+02	1028	Change the corps' policy
+02	1029	The policy of {02}{0a}2 District|has been changed
+02	1030	No further research is possible
+02	1031	Not enough officers to research
+02	1032	Not enough academies
+02	1033	Not enough gold
+02	1034	* Yellow techniques have not yet been researched by any other force
+02	1036	There are no officers who can be changed
+02	1037	Choose two officers to research
+02	218	There are no gambits that can be used
+02	220	Cannot be carried out due to Seal Plan
+02	225	There are no facilities to assign to all at once
+02	226	There are no officers to assign all at once
+02	227	There are no officers who can sortie
+02	230	Not enough gold to build
+02	231	Not enough gold to rebuild
+02	232	There is nothing to order
+02	237	Not enough gold to expand
+02	238	Cannot expand while under construction
+02	240	Cannot expand any further
+02	241	Cannot assign officers while under construction
+02	242	Cannot assign officers to an empty lot
+02	243	An empty lot cannot be expanded
+02	245	There are no officers who can manufacture
+02	246	There are no arms that can be manufactured
+02	249	Not enough officers who can research
+02	250	Not enough academies
+02	251	Not enough gold
+02	253	Not enough officers
+02	254	Not enough gambit halls
+02	255	Not enough gold
+02	261	There are no officers who can be assigned
+02	262	There are no facilities to assign officers to
+02	264	There are no facilities in the city that can be expanded
+02	271	No force is using a gambit
+02	275	There are no officers who can move
+02	276	There are no cities to move to
+02	277	The ruler and viceroys cannot move to other corps' cities
+02	282	There are no cities to summon from
+02	283	There are no officers who can be summoned
+02	285	There are no officers who can serve as envoys
+02	286	There are no forces to negotiate with
+02	291	Not enough gold
+02	298	There are no officers who can be changed
+02	301	No gambit to discard has been chosen
+02	408	Not enough Gambit Points
+02	409	No proposal has been chosen
+02	470	Not enough gold
+02	481	No facility to expand has been chosen
+02	483	There are no facilities
+02	484	Officers cannot be assigned to this facility all at once
+02	486	No officer to assign has been chosen
+02	487	No policy has been given
+02	494	Siege weapons cannot be manufactured at present
+02	496	No city technology has been acquired
+02	529	There are no officers who can transport
+02	530	There are no cities to transport to
+02	531	There are no troops or supplies to transport
+02	560	No assignments have been changed
+02	590	There are no officers whose salary can be raised
+02	594	You cannot make promises you have no means to pay
+02	596	There are no officers who can be punished
+02	614	There are no items to grant or confiscate
+02	615	There are no officers to grant or confiscate items
+02	616	There are no items to grant
+02	617	There are no items to confiscate
+02	618	No items have been changed
+02	628	There are no titles to grant or confiscate
+02	629	There are no officers to grant or confiscate titles
+02	630	There are no titles to grant
+02	631	There are no officers who can be granted titles
+02	632	No title has been chosen
+02	633	There are no officers eligible for promotion
+02	634	There are no officers who can be granted a new title
+02	635	There are no officers whose titles can be confiscated
+02	636	No titles have been changed
+02	688	At present, no officers can benefit|from ability gains through|resolved petitions
+02	885	Make no demands
+02	886	They have no gold
+02	887	You cannot receive any more gold
+02	888	They have no food
+02	889	You cannot receive any more food
+02	890	They have no items
+02	891	There are no captives to release
+02	893	There are no techniques to demand
+02	894	There are no troops in the envoy's home city
+02	898	There are no gambits to demand
+02	899	You cannot demand any more gambits
+02	901	You are not allied with the target force
+02	902	There are no invasion targets to ask for reinforcements
+02	912	Offer no terms
+02	913	Calling for surrender: no price is offered
+02	914	There is no gold to give
+02	916	There is no food to give
+02	918	There are no items to give
+02	919	There are no techniques to teach
+02	920	Techniques cannot be traded for techniques
+02	921	There are no gambits to give
+02	922	You cannot offer any more gambits
+02	923	Gold cannot be traded for gold
+02	924	Food cannot be traded for food
+02	925	Troops cannot be traded for troops
+02	926	Gambits cannot be traded for gambits
+02	927	No terms have been entered
+02	936	Their favor has not reached the required level
+02	938	You are not currently in a truce with them
+02	954	They have no demands
+02	965	They have nothing to offer
+02	972	No tribute has been chosen
+02	1090	There are no facilities in your force
+02	1092	There are no promising people at this facility
+02	1132	No training has been chosen
+02	1210	No destination has been chosen
+02	1369	There are no tribal armies to subjugate
+02	1382	Not enough troops for a raid
+02	1385	There are no cities to raid
+02	1387	No tribal armies have appeared
+02	1388	Not enough gold
+02	1423	Cannot request while raiding an allied city

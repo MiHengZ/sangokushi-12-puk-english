@@ -1,0 +1,144 @@
+atlas	row	col	jp	en
+20	0	0	シナリオ選択	Select Scenario
+20	0	1	勢力選択	Select Force
+20	0	2	環境設定	Options
+20	0	3	設定確認	Confirm Settings
+20	1	0	新武将管理	Created Officers
+20	1	1	登場設定	Appearance Settings
+20	1	2	新勢力管理	Created Forces
+20	1	3	君主選択	Select Ruler
+20	2	0	本拠選択	Select Home City
+20	2	1	支配都市設定	Set Ruled Cities
+20	2	2	配置設定	Place Officers
+20	2	3	配置取消	Cancel Placement
+20	3	0	新武将登録	Register Officer
+20	3	1	新武将編集	Edit Created Officer
+20	3	2	顔選択	Select Portrait
+20	3	3	戦法選択	Select Tactic
+20	4	0	特技選択	Select Skill
+20	4	1	父親選択	Select Father
+20	4	2	母親選択	Select Mother
+20	4	3	配偶者選択	Select Spouse
+20	5	0	義兄弟選択	Select Sworn Sibling
+20	5	1	相性武将選択	Select Affinity
+20	5	2	親愛武将選択	Select Liked Officers
+20	5	3	嫌悪武将選択	Select Disliked Officers
+20	6	0	新武将変更	Edit Officer
+20	6	1	新武将削除	Delete Officer
+20	6	2	生年一括編集	Edit All Birth Years
+20	6	3	基点武将選択	Select Reference Officer
+20	7	0	データ出力	Export Data
+20	7	1	データ読込	Import Data
+20	7	2	三國志11読込	Import RTK XI Data
+20	8	0	武将事典	Officer Lexicon
+20	8	1	シリアル入力	Enter Serial
+20	8	2	武 将	Officers
+20	8	3	オプション	Options
+20	9	0	武将顔編集	Edit Portraits
+20	9	1	実 績	Achievements
+20	9	2	武将名鑑	Officer Encyclopedia
+20	9	3	秘策実績	Stratagem Record
+20	10	1	ユーザー認証	User Authentication
+00	0	0	配属 製造所	Assign: Workshop
+00	0	1	配属 求人所	Assign: Recruitment
+00	0	2	献 策	Proposals
+00	0	3	登 用	Employ
+00	1	0	出 陣	Sortie
+00	1	1	迎 撃	Intercept
+00	1	2	援 軍	Reinforcements
+00	1	3	輸 送	Transport
+00	2	0	輸送物資	Transport Supplies
+00	2	1	移 動	Move
+00	2	2	呼 寄	Summon
+00	2	3	秘策開発	Develop Stratagem
+00	3	0	秘策発動	Use Stratagem
+00	3	1	技法研究	Technique Research
+00	3	2	外 交	Diplomacy
+00	3	3	要求提示	Make Demands
+00	4	0	要求返答	Answer Demands
+00	4	1	加 増	Raise Salary
+00	4	2	褒 美	Reward
+00	4	3	官 爵	Titles
+00	5	0	任 命	Appoint
+00	5	1	解 任	Remove
+00	5	2	処 罰	Punish
+00	5	3	軍団新設	Create District
+00	6	0	軍団方針	District Policy
+00	6	1	秘策状況	Stratagem Status
+00	6	2	成 果	Results
+00	6	3	外交情報	Diplomacy Info
+00	7	0	勢力情報	Force Info
+00	7	1	軍団情報	District Info
+00	7	2	都市情報	City Info
+00	7	3	武将情報	Officer Info
+00	8	0	名品情報	Item Info
+00	8	1	官爵情報	Title Info
+00	8	2	兵科情報	Unit Type Info
+00	8	3	戦法情報	Tactic Info
+00	9	0	秘策情報	Stratagem Info
+00	9	1	セーブ	Save
+00	9	2	ロード	Load
+00	9	3	環境設定	Options
+00	10	0	用語辞典	Glossary
+00	10	1	武将確認	View Officers
+00	10	2	名品確認	View Items
+00	10	3	後継者選択	Choose Successor
+00	11	0	国号選択	Choose State Name
+00	11	1	軍 議	Council
+00	11	2	秘策選択	Select Stratagem
+00	11	3	戦闘結果	Battle Results
+00	12	0	軍団編制	Organize District
+00	12	1	捕 虜	Captives
+00	12	2	討 死	Battle Deaths
+00	12	3	配 属	Assign
+00	13	0	処 遇	Captive Handling
+00	13	1	陳 情	Petitions
+p27	0	0	交 渉	Negotiation
+p27	0	1	要求選択	Choose Demand
+p27	0	2	回 答	Reply
+p27	0	3	使者回答	Reply to Envoy
+p27	1	0	条件選択	Choose Conditions
+p27	1	1	貢物選択	Choose Tribute
+p27	1	2	最終回答	Final Reply
+p27	1	3	視察先	Inspection Target
+p27	2	0	部隊配置	Unit Deployment
+p27	2	1	抜擢武将編集	Edit Promoted Officers
+p27	2	2	訓練選択	Choose Training
+p27	2	3	訓練成果	Training Results
+p27	3	0	人物選択	Choose Person
+p27	3	1	旅先選択	Choose Destination
+p27	3	2	戦法兵科選択	Choose Tactic Type
+p27	3	3	修行成果	Study Results
+p27	4	0	育成最終結果	Final Growth Results
+p27	4	1	戦場確認	View Battlefield
+p27	4	2	一括増築	Expand All
+p27	4	3	都市切替	Switch City
+p27	5	0	災害情報	Disaster Info
+p27	5	1	物資入力	Enter Supplies
+p27	5	2	名品選択	Choose Item
+p27	5	3	捕虜選択	Choose Captive
+p27	6	0	技法選択	Choose Technique
+p27	6	1	勢力編集	Edit Forces
+p27	6	2	軍団編集	Edit District
+p27	6	3	都市編集	Edit Cities
+p27	7	0	武将編集	Edit Officers
+p27	7	1	名品編集	Edit Items
+p27	7	2	異民族情報	Tribe Info
+p27	7	3	討 伐	Subjugation
+p27	8	0	異民族外交	Tribal Diplomacy
+p27	8	1	依頼選択	Choose Request
+p27	8	2	都市技術	City Technology
+p27	8	3	輸送物資一括	Transport All Supplies
+p27	9	0	増 築	Expand
+p32	0	0	プレイレコード	Play Record
+p32	0	1	編 集	Edit
+p32	1	0	新名品登録	Register New Item
+p32	1	1	名品編集	Edit Items
+p32	2	0	名品画像編集	Edit Item Images
+p32	2	1	武将編集	Edit Officers
+p32	3	0	しばちゅうさん	Shibachuu-san
+p32	3	1	画像選択	Choose Image
+p32	4	0	戦法編集	Edit Tactics
+p32	4	1	名品変更	Change Item
+p32	5	0	名品削除	Delete Item
+p32	5	1	コラボ作品	Collab Works
