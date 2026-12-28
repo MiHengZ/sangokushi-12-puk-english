@@ -1,0 +1,3 @@
+# git clone --depth 1 -b n6.1.2 https://github.com/FFmpeg/FFmpeg.git ff && cd ff, then:
+./configure --arch=x86_32 --cpu=i686 --target-os=mingw32 --cross-prefix=i686-w64-mingw32- --enable-cross-compile --disable-everything --disable-autodetect --disable-programs --disable-doc --disable-network --disable-pthreads --disable-w32threads --disable-avdevice --disable-avfilter --disable-swscale --disable-swresample --disable-postproc --disable-debug --enable-small --enable-static --disable-shared --enable-decoder=wmv3,wmav2,adpcm_ima_wav --enable-demuxer=asf,avi --enable-protocol=file --extra-cflags=-mstackrealign --prefix=/tmp/ffsrc/out
+make -j3 && make install

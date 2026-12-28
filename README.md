@@ -68,6 +68,31 @@ If the patcher says a file differs from the Steam version, run Steam's
 **Uninstalling:** run `San12WPK_EN_Patcher.exe`, press **Uninstall**, and clear the Launch Options
 in Steam.
 
+**Updating from 1.0:** close the game, run the new patcher and press **Install**. You don't need to
+uninstall first, and the Launch Options stay the same.
+
+## Graphics and audio output
+
+The original game draws its picture in a way that overlays and game recorders cannot see. Since
+version 1.1, the English version shows it through Direct3D 11 instead, so the Steam overlay and
+recorders such as the Nvidia app work with it. The picture itself looks the same.
+
+You can change the output under **Startup Settings** in the launcher, with **English** selected:
+
+| Graphics output | |
+|---|---|
+| **Direct3D 11** (default) | For the Steam overlay and game recording |
+| **Direct3D 9** | Try this if Direct3D 11 causes problems |
+| **Classic Windows (GDI)** | The way the original game draws |
+
+| Audio output | |
+|---|---|
+| **Direct** (default) | Skips the sound effects of Windows and the sound driver. On some laptops, call noise cancelling spoils the music while a recorder uses the microphone; this avoids it |
+| **Normal** | Keeps those effects, such as an equalizer |
+
+These settings only affect the English version. If something goes wrong, `RTK12_EN.log` in the game
+folder shows which output was used; please attach it to your report.
+
 ## Save games
 
 Both versions use the same save folder. Use separate slots for each: saves made in the English
@@ -82,6 +107,7 @@ The patcher adds new files next to the game and changes none of the originals:
 
 - `San12WPK_EN.exe` — the English game program, rebuilt from your own `San12WPK.exe`
 - `RTK12_EN.dat` — English graphics
+- `RTK12_EN.dll` — graphics, video and audio output of the English version
 - `PK\EN\` — English messages and scenarios
 - `San12WPK_EN_Launcher.exe` — the bilingual launcher
 
@@ -93,8 +119,8 @@ plus the new English data, so no Koei file is distributed.
 - Sizes other than 1920 pixels wide, and window mode, are untested (see above).
 - Not translated: the title logo, the text inside videos (such as the ones played by gambits), the
   Collab Works pages, and the manual opened from the launcher.
-- Windows Security (Defender) may report the launcher or the patcher as a trojan, because they are
-  small unsigned programs. Their source code is in every release zip and in this repository. If
+- Windows Security (Defender) may report the launcher, the patcher or `RTK12_EN.dll` as a
+  trojan, because they are small and unsigned. Their source code is in every release zip and in this repository. If
   one gets quarantined, restore it under Windows Security > Virus & threat protection >
   Protection history.
 
@@ -110,6 +136,7 @@ not contain the game, its program or its data files.
 |---|---|
 | `tr/` | Translation tables: interface, dialogue, events, biographies, item and scenario names |
 | `glossary/` | Glossary of game terms |
+| `src/` | Source of `RTK12_EN.dll` (C): Direct3D output, video player, sound |
 | `tools/` | Python tools: archive codecs, message and font builders, EXE patches, graphics, patch builder |
 | `release/San12WPK_EN_Patch_<version>/source/` | Source of the patcher and launcher of the current release, with `build_release.bat` |
 | `NOTES.md` | Technical notes: file formats and how the parts fit together |
@@ -119,6 +146,8 @@ not contain the game, its program or its data files.
 - Translation and hacking: **Motrini**, made with Claude
 - English text is drawn with [EB Garamond](https://github.com/octaviopardo/EBGaramond12) by Georg
   Duffner and Octavio Pardo (SIL Open Font License)
+- Videos are played with [FFmpeg](https://ffmpeg.org) 6.1.2, used under the GNU LGPL 2.1 (license and
+  build steps in `src/`)
 - Romance of the Three Kingdoms XII with Power Up Kit © Koei Tecmo. This is an unofficial fan
   project, not affiliated with or endorsed by Koei Tecmo. 三國志 and Romance of the Three Kingdoms
   are trademarks of Koei Tecmo Games Co., Ltd. You need your own copy of the game to use this patch.

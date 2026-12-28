@@ -43,6 +43,7 @@ def main(exe,out,ver):
         F.append(('PK\\EN\\'+n,'PK\\Msg\\'+n,s,open(q,'rb').read() if os.path.exists(q) else s))
     for n in sorted(os.listdir(G+'PK/Scenario')):
         F.append(('PK\\EN\\'+n,'PK\\Scenario\\'+n,open(G+'PK/Scenario/'+n,'rb').read(),open('out/PK/Scenario/'+n,'rb').read()))
+    F.append(('RTK12_EN.dll','San12WPK.exe',F[0][2],open('src/RTK12_EN.dll','rb').read()))      # our own add-on (src/)
     body.append(var(len(F)))
     for t,s,a,b in F:
         o=ops(a,b,1 if len(a)<2e6 else 4); body+=[st(t),st(s),sha(a),var(len(b)),sha(b),o]; print('%-28s %9d %9d'%(t,len(b),len(o)))

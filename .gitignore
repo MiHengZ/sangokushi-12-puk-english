@@ -1,5 +1,6 @@
 # Game executables: Koei's code (unpacked copy, test builds) - rebuildable, never shared
 *.exe
+*.dll
 work/
 
 # Koei's files: extracted game data, backups, text dumps (regenerate locally with the tools; never published)
@@ -17,9 +18,9 @@ out/PK/
 # Release packages go under GitHub Releases, not in the repo.
 # Only the source code of the current release is kept.
 release/*
-!release/San12WPK_EN_Patch_1.0/
-release/San12WPK_EN_Patch_1.0/*
-!release/San12WPK_EN_Patch_1.0/source/
+!release/San12WPK_EN_Patch_1.1/
+release/San12WPK_EN_Patch_1.1/*
+!release/San12WPK_EN_Patch_1.1/source/
 
 # Leftovers from development, not part of the patch
 mock/

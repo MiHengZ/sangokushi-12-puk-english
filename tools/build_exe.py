@@ -4714,6 +4714,16 @@ pa_r:
     pt(0x1e8a358,(24,65,210,36),(24,65,262,36)); sty(0x1e8a468,4,(8,114,2,142,110,0,2))
     pt(0x1e8a368,(224,65,250,36),(276,65,290,36)); sty(0x1e8a468,5,(8,168,2,196,76,1,0))
     pt(0x1ebc7c0,(474,65,100,36),(590,65,100,36)); pt(0x1ebc7d0,(574,65,100,36),(690,65,100,36)); pt(0x1ebc820,(474,65,200,36),(590,65,200,36))
+    # ==== 1.1 ====
+    # load the add-on (src/rtk12_en.c: Direct3D output, films, Steam overlay, raw sound) before the game looks at the monitors and makes its window
+    assert S==0x371a0000; q=S+0x82000
+    patch(e,q,b'RTK12_EN.dll\0'); patch(e,q+0x20,asm(f'push {q}; call dword ptr [0x1df4174]; jmp 0x528670',q+0x20))
+    codebytes(0x67dca3,'e8c8a9eaff',asm(f'call {q+0x20}',0x67dca3).hex())
+    # city view, name plates over the buildings (parts table 0x1f30f48, 20 x (x,y,w,h)): plate and name wider (sprites 196/197 are 84 wide),
+    # level marks centred under the name again
+    rect(0x1f30f58,(38,16,72,28),(38,16,100,28)); rect(0x1f30fd8,(50,17,48,18),(46,17,84,18)); rect(0x1f30fe8,(50,20,48,18),(46,20,84,18))
+    rect(0x1f30f78,(54,35,44,8),(66,35,44,8))
+    for k_ in range(5): rect(0x1f30f88+16*k_,(54+8*k_,35,12,8),(66+8*k_,35,12,8))
     # minimap city/corps pop-up (type 11, size table 0x1f367b0): 216x84 -> 316x84, rows re-spaced
     o=e.va2o(0x1f367b0+8*11); assert struct.unpack_from('<2i',e.d,o)==(216,84); struct.pack_into('<i',e.d,o,316)
     for va,off,old,new in [(0x71dab5,3,0xc3,295),(0x71dae1,3,0x7a,228),(0x71db05,3,0x48,100),(0x71db1b,2,0x5c,124),(0x71db24,3,0x70,180),
